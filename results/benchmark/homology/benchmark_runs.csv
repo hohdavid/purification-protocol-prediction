@@ -1,0 +1,1681 @@
+step,split,fraction,method,band,seed,metric,value,n
+desalting,homology,1.0,clip_multi,<30%,0,class Hit@1,42.857142857142854,182
+desalting,homology,1.0,clip_multi,<30%,0,class Hit@5,76.92307692307693,182
+desalting,homology,1.0,clip_multi,<30%,0,class Hit@10,86.81318681318682,182
+desalting,homology,1.0,clip_multi,<30%,0,pH@1,71.09375,128
+desalting,homology,1.0,clip_multi,<30%,0,NaCl@1,55.73770491803278,183
+desalting,homology,1.0,clip_multi,<30%,0,reducing@1,65.57377049180327,183
+desalting,homology,1.0,clip_multi,<30%,0,macro-F1,29.935013467033812,182
+desalting,homology,1.0,clip_multi,<30%,1,class Hit@1,37.03703703703704,189
+desalting,homology,1.0,clip_multi,<30%,1,class Hit@5,69.31216931216932,189
+desalting,homology,1.0,clip_multi,<30%,1,class Hit@10,81.48148148148148,189
+desalting,homology,1.0,clip_multi,<30%,1,pH@1,70.07874015748031,127
+desalting,homology,1.0,clip_multi,<30%,1,NaCl@1,62.88659793814433,194
+desalting,homology,1.0,clip_multi,<30%,1,reducing@1,73.19587628865979,194
+desalting,homology,1.0,clip_multi,<30%,1,macro-F1,30.392482643390085,189
+desalting,homology,1.0,clip_multi,<30%,2,class Hit@1,37.93103448275862,348
+desalting,homology,1.0,clip_multi,<30%,2,class Hit@5,72.70114942528735,348
+desalting,homology,1.0,clip_multi,<30%,2,class Hit@10,85.0574712643678,348
+desalting,homology,1.0,clip_multi,<30%,2,pH@1,69.5852534562212,217
+desalting,homology,1.0,clip_multi,<30%,2,NaCl@1,58.98876404494382,356
+desalting,homology,1.0,clip_multi,<30%,2,reducing@1,66.29213483146067,356
+desalting,homology,1.0,clip_multi,<30%,2,macro-F1,24.9000481645064,348
+desalting,homology,1.0,clip_multi,<30%,3,class Hit@1,38.91891891891892,185
+desalting,homology,1.0,clip_multi,<30%,3,class Hit@5,70.27027027027027,185
+desalting,homology,1.0,clip_multi,<30%,3,class Hit@10,85.4054054054054,185
+desalting,homology,1.0,clip_multi,<30%,3,pH@1,70.16129032258065,124
+desalting,homology,1.0,clip_multi,<30%,3,NaCl@1,57.97872340425532,188
+desalting,homology,1.0,clip_multi,<30%,3,reducing@1,70.74468085106383,188
+desalting,homology,1.0,clip_multi,<30%,3,macro-F1,28.357985120954627,185
+desalting,homology,1.0,clip_multi,<30%,4,class Hit@1,36.17021276595745,188
+desalting,homology,1.0,clip_multi,<30%,4,class Hit@5,72.3404255319149,188
+desalting,homology,1.0,clip_multi,<30%,4,class Hit@10,82.4468085106383,188
+desalting,homology,1.0,clip_multi,<30%,4,pH@1,74.10071942446042,139
+desalting,homology,1.0,clip_multi,<30%,4,NaCl@1,60.51282051282051,195
+desalting,homology,1.0,clip_multi,<30%,4,reducing@1,64.61538461538461,195
+desalting,homology,1.0,clip_multi,<30%,4,macro-F1,27.176155899329668,188
+desalting,homology,1.0,clip_multi,all,0,class Hit@1,42.857142857142854,182
+desalting,homology,1.0,clip_multi,all,0,class Hit@5,76.92307692307693,182
+desalting,homology,1.0,clip_multi,all,0,class Hit@10,86.81318681318682,182
+desalting,homology,1.0,clip_multi,all,0,pH@1,71.09375,128
+desalting,homology,1.0,clip_multi,all,0,NaCl@1,55.73770491803278,183
+desalting,homology,1.0,clip_multi,all,0,reducing@1,65.57377049180327,183
+desalting,homology,1.0,clip_multi,all,0,macro-F1,29.935013467033812,182
+desalting,homology,1.0,clip_multi,all,1,class Hit@1,37.03703703703704,189
+desalting,homology,1.0,clip_multi,all,1,class Hit@5,69.31216931216932,189
+desalting,homology,1.0,clip_multi,all,1,class Hit@10,81.48148148148148,189
+desalting,homology,1.0,clip_multi,all,1,pH@1,70.07874015748031,127
+desalting,homology,1.0,clip_multi,all,1,NaCl@1,62.88659793814433,194
+desalting,homology,1.0,clip_multi,all,1,reducing@1,73.19587628865979,194
+desalting,homology,1.0,clip_multi,all,1,macro-F1,30.392482643390085,189
+desalting,homology,1.0,clip_multi,all,2,class Hit@1,37.93103448275862,348
+desalting,homology,1.0,clip_multi,all,2,class Hit@5,72.70114942528735,348
+desalting,homology,1.0,clip_multi,all,2,class Hit@10,85.0574712643678,348
+desalting,homology,1.0,clip_multi,all,2,pH@1,69.5852534562212,217
+desalting,homology,1.0,clip_multi,all,2,NaCl@1,58.98876404494382,356
+desalting,homology,1.0,clip_multi,all,2,reducing@1,66.29213483146067,356
+desalting,homology,1.0,clip_multi,all,2,macro-F1,24.9000481645064,348
+desalting,homology,1.0,clip_multi,all,3,class Hit@1,38.91891891891892,185
+desalting,homology,1.0,clip_multi,all,3,class Hit@5,70.27027027027027,185
+desalting,homology,1.0,clip_multi,all,3,class Hit@10,85.4054054054054,185
+desalting,homology,1.0,clip_multi,all,3,pH@1,70.16129032258065,124
+desalting,homology,1.0,clip_multi,all,3,NaCl@1,57.97872340425532,188
+desalting,homology,1.0,clip_multi,all,3,reducing@1,70.74468085106383,188
+desalting,homology,1.0,clip_multi,all,3,macro-F1,28.357985120954627,185
+desalting,homology,1.0,clip_multi,all,4,class Hit@1,36.17021276595745,188
+desalting,homology,1.0,clip_multi,all,4,class Hit@5,72.3404255319149,188
+desalting,homology,1.0,clip_multi,all,4,class Hit@10,82.4468085106383,188
+desalting,homology,1.0,clip_multi,all,4,pH@1,74.10071942446042,139
+desalting,homology,1.0,clip_multi,all,4,NaCl@1,60.51282051282051,195
+desalting,homology,1.0,clip_multi,all,4,reducing@1,64.61538461538461,195
+desalting,homology,1.0,clip_multi,all,4,macro-F1,27.176155899329668,188
+desalting,homology,1.0,clip_single,<30%,0,class Hit@1,39.56043956043956,182
+desalting,homology,1.0,clip_single,<30%,0,class Hit@5,78.02197802197803,182
+desalting,homology,1.0,clip_single,<30%,0,class Hit@10,88.46153846153845,182
+desalting,homology,1.0,clip_single,<30%,0,pH@1,71.09375,128
+desalting,homology,1.0,clip_single,<30%,0,NaCl@1,54.644808743169406,183
+desalting,homology,1.0,clip_single,<30%,0,reducing@1,65.02732240437157,183
+desalting,homology,1.0,clip_single,<30%,0,macro-F1,26.10845066212298,182
+desalting,homology,1.0,clip_single,<30%,1,class Hit@1,37.03703703703704,189
+desalting,homology,1.0,clip_single,<30%,1,class Hit@5,66.13756613756614,189
+desalting,homology,1.0,clip_single,<30%,1,class Hit@10,79.36507936507937,189
+desalting,homology,1.0,clip_single,<30%,1,pH@1,74.01574803149606,127
+desalting,homology,1.0,clip_single,<30%,1,NaCl@1,58.76288659793815,194
+desalting,homology,1.0,clip_single,<30%,1,reducing@1,68.04123711340206,194
+desalting,homology,1.0,clip_single,<30%,1,macro-F1,31.508225108225112,189
+desalting,homology,1.0,clip_single,<30%,2,class Hit@1,39.94252873563218,348
+desalting,homology,1.0,clip_single,<30%,2,class Hit@5,72.98850574712644,348
+desalting,homology,1.0,clip_single,<30%,2,class Hit@10,84.77011494252874,348
+desalting,homology,1.0,clip_single,<30%,2,pH@1,70.50691244239631,217
+desalting,homology,1.0,clip_single,<30%,2,NaCl@1,57.58426966292135,356
+desalting,homology,1.0,clip_single,<30%,2,reducing@1,63.76404494382022,356
+desalting,homology,1.0,clip_single,<30%,2,macro-F1,28.17801611114848,348
+desalting,homology,1.0,clip_single,<30%,3,class Hit@1,36.75675675675676,185
+desalting,homology,1.0,clip_single,<30%,3,class Hit@5,69.1891891891892,185
+desalting,homology,1.0,clip_single,<30%,3,class Hit@10,85.4054054054054,185
+desalting,homology,1.0,clip_single,<30%,3,pH@1,72.58064516129032,124
+desalting,homology,1.0,clip_single,<30%,3,NaCl@1,59.04255319148937,188
+desalting,homology,1.0,clip_single,<30%,3,reducing@1,72.3404255319149,188
+desalting,homology,1.0,clip_single,<30%,3,macro-F1,26.04302859355124,185
+desalting,homology,1.0,clip_single,<30%,4,class Hit@1,40.95744680851064,188
+desalting,homology,1.0,clip_single,<30%,4,class Hit@5,73.40425531914893,188
+desalting,homology,1.0,clip_single,<30%,4,class Hit@10,85.63829787234043,188
+desalting,homology,1.0,clip_single,<30%,4,pH@1,71.94244604316546,139
+desalting,homology,1.0,clip_single,<30%,4,NaCl@1,56.41025641025641,195
+desalting,homology,1.0,clip_single,<30%,4,reducing@1,63.589743589743584,195
+desalting,homology,1.0,clip_single,<30%,4,macro-F1,33.35434935586689,188
+desalting,homology,1.0,clip_single,all,0,class Hit@1,39.56043956043956,182
+desalting,homology,1.0,clip_single,all,0,class Hit@5,78.02197802197803,182
+desalting,homology,1.0,clip_single,all,0,class Hit@10,88.46153846153845,182
+desalting,homology,1.0,clip_single,all,0,pH@1,71.09375,128
+desalting,homology,1.0,clip_single,all,0,NaCl@1,54.644808743169406,183
+desalting,homology,1.0,clip_single,all,0,reducing@1,65.02732240437157,183
+desalting,homology,1.0,clip_single,all,0,macro-F1,26.10845066212298,182
+desalting,homology,1.0,clip_single,all,1,class Hit@1,37.03703703703704,189
+desalting,homology,1.0,clip_single,all,1,class Hit@5,66.13756613756614,189
+desalting,homology,1.0,clip_single,all,1,class Hit@10,79.36507936507937,189
+desalting,homology,1.0,clip_single,all,1,pH@1,74.01574803149606,127
+desalting,homology,1.0,clip_single,all,1,NaCl@1,58.76288659793815,194
+desalting,homology,1.0,clip_single,all,1,reducing@1,68.04123711340206,194
+desalting,homology,1.0,clip_single,all,1,macro-F1,31.508225108225112,189
+desalting,homology,1.0,clip_single,all,2,class Hit@1,39.94252873563218,348
+desalting,homology,1.0,clip_single,all,2,class Hit@5,72.98850574712644,348
+desalting,homology,1.0,clip_single,all,2,class Hit@10,84.77011494252874,348
+desalting,homology,1.0,clip_single,all,2,pH@1,70.50691244239631,217
+desalting,homology,1.0,clip_single,all,2,NaCl@1,57.58426966292135,356
+desalting,homology,1.0,clip_single,all,2,reducing@1,63.76404494382022,356
+desalting,homology,1.0,clip_single,all,2,macro-F1,28.17801611114848,348
+desalting,homology,1.0,clip_single,all,3,class Hit@1,36.75675675675676,185
+desalting,homology,1.0,clip_single,all,3,class Hit@5,69.1891891891892,185
+desalting,homology,1.0,clip_single,all,3,class Hit@10,85.4054054054054,185
+desalting,homology,1.0,clip_single,all,3,pH@1,72.58064516129032,124
+desalting,homology,1.0,clip_single,all,3,NaCl@1,59.04255319148937,188
+desalting,homology,1.0,clip_single,all,3,reducing@1,72.3404255319149,188
+desalting,homology,1.0,clip_single,all,3,macro-F1,26.04302859355124,185
+desalting,homology,1.0,clip_single,all,4,class Hit@1,40.95744680851064,188
+desalting,homology,1.0,clip_single,all,4,class Hit@5,73.40425531914893,188
+desalting,homology,1.0,clip_single,all,4,class Hit@10,85.63829787234043,188
+desalting,homology,1.0,clip_single,all,4,pH@1,71.94244604316546,139
+desalting,homology,1.0,clip_single,all,4,NaCl@1,56.41025641025641,195
+desalting,homology,1.0,clip_single,all,4,reducing@1,63.589743589743584,195
+desalting,homology,1.0,clip_single,all,4,macro-F1,33.35434935586689,188
+desalting,homology,1.0,majority,<30%,0,class Hit@1,52.74725274725275,182
+desalting,homology,1.0,majority,<30%,0,class Hit@5,52.74725274725275,182
+desalting,homology,1.0,majority,<30%,0,class Hit@10,52.74725274725275,182
+desalting,homology,1.0,majority,<30%,0,pH@1,76.5625,128
+desalting,homology,1.0,majority,<30%,0,NaCl@1,67.75956284153006,183
+desalting,homology,1.0,majority,<30%,0,reducing@1,75.40983606557377,183
+desalting,homology,1.0,majority,<30%,0,macro-F1,13.81294964028777,182
+desalting,homology,1.0,majority,<30%,1,class Hit@1,49.735449735449734,189
+desalting,homology,1.0,majority,<30%,1,class Hit@5,49.735449735449734,189
+desalting,homology,1.0,majority,<30%,1,class Hit@10,49.735449735449734,189
+desalting,homology,1.0,majority,<30%,1,pH@1,73.22834645669292,127
+desalting,homology,1.0,majority,<30%,1,NaCl@1,75.77319587628865,194
+desalting,homology,1.0,majority,<30%,1,reducing@1,86.08247422680412,194
+desalting,homology,1.0,majority,<30%,1,macro-F1,13.286219081272083,189
+desalting,homology,1.0,majority,<30%,2,class Hit@1,48.85057471264368,348
+desalting,homology,1.0,majority,<30%,2,class Hit@5,48.85057471264368,348
+desalting,homology,1.0,majority,<30%,2,class Hit@10,48.85057471264368,348
+desalting,homology,1.0,majority,<30%,2,pH@1,70.50691244239631,217
+desalting,homology,1.0,majority,<30%,2,NaCl@1,75.28089887640449,356
+desalting,homology,1.0,majority,<30%,2,reducing@1,79.7752808988764,356
+desalting,homology,1.0,majority,<30%,2,macro-F1,13.12741312741313,348
+desalting,homology,1.0,majority,<30%,3,class Hit@1,48.10810810810811,185
+desalting,homology,1.0,majority,<30%,3,class Hit@5,48.10810810810811,185
+desalting,homology,1.0,majority,<30%,3,class Hit@10,48.10810810810811,185
+desalting,homology,1.0,majority,<30%,3,pH@1,77.41935483870968,124
+desalting,homology,1.0,majority,<30%,3,NaCl@1,75.0,188
+desalting,homology,1.0,majority,<30%,3,reducing@1,79.7872340425532,188
+desalting,homology,1.0,majority,<30%,3,macro-F1,12.992700729927007,185
+desalting,homology,1.0,majority,<30%,4,class Hit@1,48.93617021276596,188
+desalting,homology,1.0,majority,<30%,4,class Hit@5,48.93617021276596,188
+desalting,homology,1.0,majority,<30%,4,class Hit@10,48.93617021276596,188
+desalting,homology,1.0,majority,<30%,4,pH@1,72.66187050359713,139
+desalting,homology,1.0,majority,<30%,4,NaCl@1,76.41025641025641,195
+desalting,homology,1.0,majority,<30%,4,reducing@1,76.92307692307693,195
+desalting,homology,1.0,majority,<30%,4,macro-F1,13.142857142857142,188
+desalting,homology,1.0,majority,all,0,class Hit@1,52.74725274725275,182
+desalting,homology,1.0,majority,all,0,class Hit@5,52.74725274725275,182
+desalting,homology,1.0,majority,all,0,class Hit@10,52.74725274725275,182
+desalting,homology,1.0,majority,all,0,pH@1,76.5625,128
+desalting,homology,1.0,majority,all,0,NaCl@1,67.75956284153006,183
+desalting,homology,1.0,majority,all,0,reducing@1,75.40983606557377,183
+desalting,homology,1.0,majority,all,0,macro-F1,13.81294964028777,182
+desalting,homology,1.0,majority,all,1,class Hit@1,49.735449735449734,189
+desalting,homology,1.0,majority,all,1,class Hit@5,49.735449735449734,189
+desalting,homology,1.0,majority,all,1,class Hit@10,49.735449735449734,189
+desalting,homology,1.0,majority,all,1,pH@1,73.22834645669292,127
+desalting,homology,1.0,majority,all,1,NaCl@1,75.77319587628865,194
+desalting,homology,1.0,majority,all,1,reducing@1,86.08247422680412,194
+desalting,homology,1.0,majority,all,1,macro-F1,13.286219081272083,189
+desalting,homology,1.0,majority,all,2,class Hit@1,48.85057471264368,348
+desalting,homology,1.0,majority,all,2,class Hit@5,48.85057471264368,348
+desalting,homology,1.0,majority,all,2,class Hit@10,48.85057471264368,348
+desalting,homology,1.0,majority,all,2,pH@1,70.50691244239631,217
+desalting,homology,1.0,majority,all,2,NaCl@1,75.28089887640449,356
+desalting,homology,1.0,majority,all,2,reducing@1,79.7752808988764,356
+desalting,homology,1.0,majority,all,2,macro-F1,13.12741312741313,348
+desalting,homology,1.0,majority,all,3,class Hit@1,48.10810810810811,185
+desalting,homology,1.0,majority,all,3,class Hit@5,48.10810810810811,185
+desalting,homology,1.0,majority,all,3,class Hit@10,48.10810810810811,185
+desalting,homology,1.0,majority,all,3,pH@1,77.41935483870968,124
+desalting,homology,1.0,majority,all,3,NaCl@1,75.0,188
+desalting,homology,1.0,majority,all,3,reducing@1,79.7872340425532,188
+desalting,homology,1.0,majority,all,3,macro-F1,12.992700729927007,185
+desalting,homology,1.0,majority,all,4,class Hit@1,48.93617021276596,188
+desalting,homology,1.0,majority,all,4,class Hit@5,48.93617021276596,188
+desalting,homology,1.0,majority,all,4,class Hit@10,48.93617021276596,188
+desalting,homology,1.0,majority,all,4,pH@1,72.66187050359713,139
+desalting,homology,1.0,majority,all,4,NaCl@1,76.41025641025641,195
+desalting,homology,1.0,majority,all,4,reducing@1,76.92307692307693,195
+desalting,homology,1.0,majority,all,4,macro-F1,13.142857142857142,188
+desalting,homology,1.0,mmseqs_nn,<30%,0,class Hit@1,41.75824175824176,182
+desalting,homology,1.0,mmseqs_nn,<30%,0,class Hit@5,77.47252747252747,182
+desalting,homology,1.0,mmseqs_nn,<30%,0,class Hit@10,89.01098901098901,182
+desalting,homology,1.0,mmseqs_nn,<30%,0,pH@1,80.46875,128
+desalting,homology,1.0,mmseqs_nn,<30%,0,NaCl@1,55.73770491803278,183
+desalting,homology,1.0,mmseqs_nn,<30%,0,reducing@1,66.12021857923497,183
+desalting,homology,1.0,mmseqs_nn,<30%,0,macro-F1,29.12271273795775,182
+desalting,homology,1.0,mmseqs_nn,<30%,1,class Hit@1,40.74074074074074,189
+desalting,homology,1.0,mmseqs_nn,<30%,1,class Hit@5,75.66137566137566,189
+desalting,homology,1.0,mmseqs_nn,<30%,1,class Hit@10,88.35978835978835,189
+desalting,homology,1.0,mmseqs_nn,<30%,1,pH@1,68.50393700787401,127
+desalting,homology,1.0,mmseqs_nn,<30%,1,NaCl@1,59.27835051546392,194
+desalting,homology,1.0,mmseqs_nn,<30%,1,reducing@1,73.71134020618557,194
+desalting,homology,1.0,mmseqs_nn,<30%,1,macro-F1,26.923852359534518,189
+desalting,homology,1.0,mmseqs_nn,<30%,2,class Hit@1,39.6551724137931,348
+desalting,homology,1.0,mmseqs_nn,<30%,2,class Hit@5,73.5632183908046,348
+desalting,homology,1.0,mmseqs_nn,<30%,2,class Hit@10,84.48275862068965,348
+desalting,homology,1.0,mmseqs_nn,<30%,2,pH@1,58.06451612903226,217
+desalting,homology,1.0,mmseqs_nn,<30%,2,NaCl@1,61.23595505617978,356
+desalting,homology,1.0,mmseqs_nn,<30%,2,reducing@1,61.51685393258427,356
+desalting,homology,1.0,mmseqs_nn,<30%,2,macro-F1,24.047801620913802,348
+desalting,homology,1.0,mmseqs_nn,<30%,3,class Hit@1,38.91891891891892,185
+desalting,homology,1.0,mmseqs_nn,<30%,3,class Hit@5,73.51351351351352,185
+desalting,homology,1.0,mmseqs_nn,<30%,3,class Hit@10,86.48648648648648,185
+desalting,homology,1.0,mmseqs_nn,<30%,3,pH@1,70.96774193548387,124
+desalting,homology,1.0,mmseqs_nn,<30%,3,NaCl@1,59.04255319148937,188
+desalting,homology,1.0,mmseqs_nn,<30%,3,reducing@1,69.68085106382979,188
+desalting,homology,1.0,mmseqs_nn,<30%,3,macro-F1,30.231643435139645,185
+desalting,homology,1.0,mmseqs_nn,<30%,4,class Hit@1,36.702127659574465,188
+desalting,homology,1.0,mmseqs_nn,<30%,4,class Hit@5,77.12765957446808,188
+desalting,homology,1.0,mmseqs_nn,<30%,4,class Hit@10,89.36170212765957,188
+desalting,homology,1.0,mmseqs_nn,<30%,4,pH@1,72.66187050359713,139
+desalting,homology,1.0,mmseqs_nn,<30%,4,NaCl@1,59.48717948717949,195
+desalting,homology,1.0,mmseqs_nn,<30%,4,reducing@1,60.51282051282051,195
+desalting,homology,1.0,mmseqs_nn,<30%,4,macro-F1,23.386216566896508,188
+desalting,homology,1.0,mmseqs_nn,all,0,class Hit@1,41.75824175824176,182
+desalting,homology,1.0,mmseqs_nn,all,0,class Hit@5,77.47252747252747,182
+desalting,homology,1.0,mmseqs_nn,all,0,class Hit@10,89.01098901098901,182
+desalting,homology,1.0,mmseqs_nn,all,0,pH@1,80.46875,128
+desalting,homology,1.0,mmseqs_nn,all,0,NaCl@1,55.73770491803278,183
+desalting,homology,1.0,mmseqs_nn,all,0,reducing@1,66.12021857923497,183
+desalting,homology,1.0,mmseqs_nn,all,0,macro-F1,29.12271273795775,182
+desalting,homology,1.0,mmseqs_nn,all,1,class Hit@1,40.74074074074074,189
+desalting,homology,1.0,mmseqs_nn,all,1,class Hit@5,75.66137566137566,189
+desalting,homology,1.0,mmseqs_nn,all,1,class Hit@10,88.35978835978835,189
+desalting,homology,1.0,mmseqs_nn,all,1,pH@1,68.50393700787401,127
+desalting,homology,1.0,mmseqs_nn,all,1,NaCl@1,59.27835051546392,194
+desalting,homology,1.0,mmseqs_nn,all,1,reducing@1,73.71134020618557,194
+desalting,homology,1.0,mmseqs_nn,all,1,macro-F1,26.923852359534518,189
+desalting,homology,1.0,mmseqs_nn,all,2,class Hit@1,39.6551724137931,348
+desalting,homology,1.0,mmseqs_nn,all,2,class Hit@5,73.5632183908046,348
+desalting,homology,1.0,mmseqs_nn,all,2,class Hit@10,84.48275862068965,348
+desalting,homology,1.0,mmseqs_nn,all,2,pH@1,58.06451612903226,217
+desalting,homology,1.0,mmseqs_nn,all,2,NaCl@1,61.23595505617978,356
+desalting,homology,1.0,mmseqs_nn,all,2,reducing@1,61.51685393258427,356
+desalting,homology,1.0,mmseqs_nn,all,2,macro-F1,24.047801620913802,348
+desalting,homology,1.0,mmseqs_nn,all,3,class Hit@1,38.91891891891892,185
+desalting,homology,1.0,mmseqs_nn,all,3,class Hit@5,73.51351351351352,185
+desalting,homology,1.0,mmseqs_nn,all,3,class Hit@10,86.48648648648648,185
+desalting,homology,1.0,mmseqs_nn,all,3,pH@1,70.96774193548387,124
+desalting,homology,1.0,mmseqs_nn,all,3,NaCl@1,59.04255319148937,188
+desalting,homology,1.0,mmseqs_nn,all,3,reducing@1,69.68085106382979,188
+desalting,homology,1.0,mmseqs_nn,all,3,macro-F1,30.231643435139645,185
+desalting,homology,1.0,mmseqs_nn,all,4,class Hit@1,36.702127659574465,188
+desalting,homology,1.0,mmseqs_nn,all,4,class Hit@5,77.12765957446808,188
+desalting,homology,1.0,mmseqs_nn,all,4,class Hit@10,89.36170212765957,188
+desalting,homology,1.0,mmseqs_nn,all,4,pH@1,72.66187050359713,139
+desalting,homology,1.0,mmseqs_nn,all,4,NaCl@1,59.48717948717949,195
+desalting,homology,1.0,mmseqs_nn,all,4,reducing@1,60.51282051282051,195
+desalting,homology,1.0,mmseqs_nn,all,4,macro-F1,23.386216566896508,188
+desalting,homology,1.0,nearest_seq,<30%,0,class Hit@1,39.56043956043956,182
+desalting,homology,1.0,nearest_seq,<30%,0,class Hit@5,76.37362637362637,182
+desalting,homology,1.0,nearest_seq,<30%,0,class Hit@10,88.46153846153845,182
+desalting,homology,1.0,nearest_seq,<30%,0,pH@1,81.25,128
+desalting,homology,1.0,nearest_seq,<30%,0,NaCl@1,54.644808743169406,183
+desalting,homology,1.0,nearest_seq,<30%,0,reducing@1,61.74863387978142,183
+desalting,homology,1.0,nearest_seq,<30%,0,macro-F1,27.367433930093775,182
+desalting,homology,1.0,nearest_seq,<30%,1,class Hit@1,41.269841269841265,189
+desalting,homology,1.0,nearest_seq,<30%,1,class Hit@5,75.13227513227513,189
+desalting,homology,1.0,nearest_seq,<30%,1,class Hit@10,87.3015873015873,189
+desalting,homology,1.0,nearest_seq,<30%,1,pH@1,73.22834645669292,127
+desalting,homology,1.0,nearest_seq,<30%,1,NaCl@1,59.79381443298969,194
+desalting,homology,1.0,nearest_seq,<30%,1,reducing@1,73.19587628865979,194
+desalting,homology,1.0,nearest_seq,<30%,1,macro-F1,26.124431492835082,189
+desalting,homology,1.0,nearest_seq,<30%,2,class Hit@1,43.39080459770115,348
+desalting,homology,1.0,nearest_seq,<30%,2,class Hit@5,74.13793103448276,348
+desalting,homology,1.0,nearest_seq,<30%,2,class Hit@10,84.48275862068965,348
+desalting,homology,1.0,nearest_seq,<30%,2,pH@1,57.14285714285714,217
+desalting,homology,1.0,nearest_seq,<30%,2,NaCl@1,59.8314606741573,356
+desalting,homology,1.0,nearest_seq,<30%,2,reducing@1,61.79775280898876,356
+desalting,homology,1.0,nearest_seq,<30%,2,macro-F1,22.89467591134405,348
+desalting,homology,1.0,nearest_seq,<30%,3,class Hit@1,35.67567567567568,185
+desalting,homology,1.0,nearest_seq,<30%,3,class Hit@5,70.8108108108108,185
+desalting,homology,1.0,nearest_seq,<30%,3,class Hit@10,83.78378378378379,185
+desalting,homology,1.0,nearest_seq,<30%,3,pH@1,74.19354838709677,124
+desalting,homology,1.0,nearest_seq,<30%,3,NaCl@1,62.23404255319149,188
+desalting,homology,1.0,nearest_seq,<30%,3,reducing@1,69.14893617021278,188
+desalting,homology,1.0,nearest_seq,<30%,3,macro-F1,23.725956420453578,185
+desalting,homology,1.0,nearest_seq,<30%,4,class Hit@1,38.82978723404255,188
+desalting,homology,1.0,nearest_seq,<30%,4,class Hit@5,75.53191489361703,188
+desalting,homology,1.0,nearest_seq,<30%,4,class Hit@10,87.7659574468085,188
+desalting,homology,1.0,nearest_seq,<30%,4,pH@1,75.53956834532374,139
+desalting,homology,1.0,nearest_seq,<30%,4,NaCl@1,57.948717948717956,195
+desalting,homology,1.0,nearest_seq,<30%,4,reducing@1,66.66666666666666,195
+desalting,homology,1.0,nearest_seq,<30%,4,macro-F1,24.033755274261605,188
+desalting,homology,1.0,nearest_seq,all,0,class Hit@1,39.56043956043956,182
+desalting,homology,1.0,nearest_seq,all,0,class Hit@5,76.37362637362637,182
+desalting,homology,1.0,nearest_seq,all,0,class Hit@10,88.46153846153845,182
+desalting,homology,1.0,nearest_seq,all,0,pH@1,81.25,128
+desalting,homology,1.0,nearest_seq,all,0,NaCl@1,54.644808743169406,183
+desalting,homology,1.0,nearest_seq,all,0,reducing@1,61.74863387978142,183
+desalting,homology,1.0,nearest_seq,all,0,macro-F1,27.367433930093775,182
+desalting,homology,1.0,nearest_seq,all,1,class Hit@1,41.269841269841265,189
+desalting,homology,1.0,nearest_seq,all,1,class Hit@5,75.13227513227513,189
+desalting,homology,1.0,nearest_seq,all,1,class Hit@10,87.3015873015873,189
+desalting,homology,1.0,nearest_seq,all,1,pH@1,73.22834645669292,127
+desalting,homology,1.0,nearest_seq,all,1,NaCl@1,59.79381443298969,194
+desalting,homology,1.0,nearest_seq,all,1,reducing@1,73.19587628865979,194
+desalting,homology,1.0,nearest_seq,all,1,macro-F1,26.124431492835082,189
+desalting,homology,1.0,nearest_seq,all,2,class Hit@1,43.39080459770115,348
+desalting,homology,1.0,nearest_seq,all,2,class Hit@5,74.13793103448276,348
+desalting,homology,1.0,nearest_seq,all,2,class Hit@10,84.48275862068965,348
+desalting,homology,1.0,nearest_seq,all,2,pH@1,57.14285714285714,217
+desalting,homology,1.0,nearest_seq,all,2,NaCl@1,59.8314606741573,356
+desalting,homology,1.0,nearest_seq,all,2,reducing@1,61.79775280898876,356
+desalting,homology,1.0,nearest_seq,all,2,macro-F1,22.89467591134405,348
+desalting,homology,1.0,nearest_seq,all,3,class Hit@1,35.67567567567568,185
+desalting,homology,1.0,nearest_seq,all,3,class Hit@5,70.8108108108108,185
+desalting,homology,1.0,nearest_seq,all,3,class Hit@10,83.78378378378379,185
+desalting,homology,1.0,nearest_seq,all,3,pH@1,74.19354838709677,124
+desalting,homology,1.0,nearest_seq,all,3,NaCl@1,62.23404255319149,188
+desalting,homology,1.0,nearest_seq,all,3,reducing@1,69.14893617021278,188
+desalting,homology,1.0,nearest_seq,all,3,macro-F1,23.725956420453578,185
+desalting,homology,1.0,nearest_seq,all,4,class Hit@1,38.82978723404255,188
+desalting,homology,1.0,nearest_seq,all,4,class Hit@5,75.53191489361703,188
+desalting,homology,1.0,nearest_seq,all,4,class Hit@10,87.7659574468085,188
+desalting,homology,1.0,nearest_seq,all,4,pH@1,75.53956834532374,139
+desalting,homology,1.0,nearest_seq,all,4,NaCl@1,57.948717948717956,195
+desalting,homology,1.0,nearest_seq,all,4,reducing@1,66.66666666666666,195
+desalting,homology,1.0,nearest_seq,all,4,macro-F1,24.033755274261605,188
+desalting,homology,1.0,random,<30%,0,class Hit@1,38.90109890109889,182
+desalting,homology,1.0,random,<30%,0,class Hit@5,82.69230769230771,182
+desalting,homology,1.0,random,<30%,0,class Hit@10,90.87912087912088,182
+desalting,homology,1.0,random,<30%,0,pH@1,71.40625,128
+desalting,homology,1.0,random,<30%,0,NaCl@1,51.25683060109291,183
+desalting,homology,1.0,random,<30%,0,reducing@1,60.983606557377044,183
+desalting,homology,1.0,random,<30%,0,macro-F1,24.75851031292036,182
+desalting,homology,1.0,random,<30%,1,class Hit@1,36.031746031746046,189
+desalting,homology,1.0,random,<30%,1,class Hit@5,79.20634920634922,189
+desalting,homology,1.0,random,<30%,1,class Hit@10,89.25925925925925,189
+desalting,homology,1.0,random,<30%,1,pH@1,69.21259842519686,127
+desalting,homology,1.0,random,<30%,1,NaCl@1,55.36082474226804,194
+desalting,homology,1.0,random,<30%,1,reducing@1,65.0,194
+desalting,homology,1.0,random,<30%,1,macro-F1,24.6329033285555,189
+desalting,homology,1.0,random,<30%,2,class Hit@1,35.97701149425288,348
+desalting,homology,1.0,random,<30%,2,class Hit@5,78.33333333333334,348
+desalting,homology,1.0,random,<30%,2,class Hit@10,89.22413793103449,348
+desalting,homology,1.0,random,<30%,2,pH@1,69.76958525345623,217
+desalting,homology,1.0,random,<30%,2,NaCl@1,53.988764044943814,356
+desalting,homology,1.0,random,<30%,2,reducing@1,61.573033707865164,356
+desalting,homology,1.0,random,<30%,2,macro-F1,21.875273943049418,348
+desalting,homology,1.0,random,<30%,3,class Hit@1,36.432432432432435,185
+desalting,homology,1.0,random,<30%,3,class Hit@5,80.8108108108108,185
+desalting,homology,1.0,random,<30%,3,class Hit@10,90.27027027027027,185
+desalting,homology,1.0,random,<30%,3,pH@1,69.27419354838709,124
+desalting,homology,1.0,random,<30%,3,NaCl@1,52.18085106382978,188
+desalting,homology,1.0,random,<30%,3,reducing@1,61.80851063829786,188
+desalting,homology,1.0,random,<30%,3,macro-F1,23.464285714285715,185
+desalting,homology,1.0,random,<30%,4,class Hit@1,38.67021276595744,188
+desalting,homology,1.0,random,<30%,4,class Hit@5,79.84042553191489,188
+desalting,homology,1.0,random,<30%,4,class Hit@10,89.09574468085107,188
+desalting,homology,1.0,random,<30%,4,pH@1,71.00719424460432,139
+desalting,homology,1.0,random,<30%,4,NaCl@1,54.51282051282051,195
+desalting,homology,1.0,random,<30%,4,reducing@1,62.717948717948715,195
+desalting,homology,1.0,random,<30%,4,macro-F1,24.505598931580025,188
+desalting,homology,1.0,random,all,0,class Hit@1,38.90109890109889,182
+desalting,homology,1.0,random,all,0,class Hit@5,82.69230769230771,182
+desalting,homology,1.0,random,all,0,class Hit@10,90.87912087912088,182
+desalting,homology,1.0,random,all,0,pH@1,71.40625,128
+desalting,homology,1.0,random,all,0,NaCl@1,51.25683060109291,183
+desalting,homology,1.0,random,all,0,reducing@1,60.983606557377044,183
+desalting,homology,1.0,random,all,0,macro-F1,24.75851031292036,182
+desalting,homology,1.0,random,all,1,class Hit@1,36.031746031746046,189
+desalting,homology,1.0,random,all,1,class Hit@5,79.20634920634922,189
+desalting,homology,1.0,random,all,1,class Hit@10,89.25925925925925,189
+desalting,homology,1.0,random,all,1,pH@1,69.21259842519686,127
+desalting,homology,1.0,random,all,1,NaCl@1,55.36082474226804,194
+desalting,homology,1.0,random,all,1,reducing@1,65.0,194
+desalting,homology,1.0,random,all,1,macro-F1,24.6329033285555,189
+desalting,homology,1.0,random,all,2,class Hit@1,35.97701149425288,348
+desalting,homology,1.0,random,all,2,class Hit@5,78.33333333333334,348
+desalting,homology,1.0,random,all,2,class Hit@10,89.22413793103449,348
+desalting,homology,1.0,random,all,2,pH@1,69.76958525345623,217
+desalting,homology,1.0,random,all,2,NaCl@1,53.988764044943814,356
+desalting,homology,1.0,random,all,2,reducing@1,61.573033707865164,356
+desalting,homology,1.0,random,all,2,macro-F1,21.875273943049418,348
+desalting,homology,1.0,random,all,3,class Hit@1,36.432432432432435,185
+desalting,homology,1.0,random,all,3,class Hit@5,80.8108108108108,185
+desalting,homology,1.0,random,all,3,class Hit@10,90.27027027027027,185
+desalting,homology,1.0,random,all,3,pH@1,69.27419354838709,124
+desalting,homology,1.0,random,all,3,NaCl@1,52.18085106382978,188
+desalting,homology,1.0,random,all,3,reducing@1,61.80851063829786,188
+desalting,homology,1.0,random,all,3,macro-F1,23.464285714285715,185
+desalting,homology,1.0,random,all,4,class Hit@1,38.67021276595744,188
+desalting,homology,1.0,random,all,4,class Hit@5,79.84042553191489,188
+desalting,homology,1.0,random,all,4,class Hit@10,89.09574468085107,188
+desalting,homology,1.0,random,all,4,pH@1,71.00719424460432,139
+desalting,homology,1.0,random,all,4,NaCl@1,54.51282051282051,195
+desalting,homology,1.0,random,all,4,reducing@1,62.717948717948715,195
+desalting,homology,1.0,random,all,4,macro-F1,24.505598931580025,188
+desalting,homology,1.0,supervised,<30%,0,class Hit@1,34.065934065934066,182
+desalting,homology,1.0,supervised,<30%,0,class Hit@5,34.065934065934066,182
+desalting,homology,1.0,supervised,<30%,0,class Hit@10,34.065934065934066,182
+desalting,homology,1.0,supervised,<30%,0,pH@1,70.3125,128
+desalting,homology,1.0,supervised,<30%,0,NaCl@1,51.91256830601093,183
+desalting,homology,1.0,supervised,<30%,0,reducing@1,61.74863387978142,183
+desalting,homology,1.0,supervised,<30%,0,macro-F1,26.446094693165335,182
+desalting,homology,1.0,supervised,<30%,1,class Hit@1,33.33333333333333,189
+desalting,homology,1.0,supervised,<30%,1,class Hit@5,33.33333333333333,189
+desalting,homology,1.0,supervised,<30%,1,class Hit@10,33.33333333333333,189
+desalting,homology,1.0,supervised,<30%,1,pH@1,66.92913385826772,127
+desalting,homology,1.0,supervised,<30%,1,NaCl@1,52.0618556701031,194
+desalting,homology,1.0,supervised,<30%,1,reducing@1,65.4639175257732,194
+desalting,homology,1.0,supervised,<30%,1,macro-F1,27.96047750536915,189
+desalting,homology,1.0,supervised,<30%,2,class Hit@1,33.90804597701149,348
+desalting,homology,1.0,supervised,<30%,2,class Hit@5,33.90804597701149,348
+desalting,homology,1.0,supervised,<30%,2,class Hit@10,33.90804597701149,348
+desalting,homology,1.0,supervised,<30%,2,pH@1,65.89861751152074,217
+desalting,homology,1.0,supervised,<30%,2,NaCl@1,63.20224719101124,356
+desalting,homology,1.0,supervised,<30%,2,reducing@1,68.25842696629213,356
+desalting,homology,1.0,supervised,<30%,2,macro-F1,28.12252997083472,348
+desalting,homology,1.0,supervised,<30%,3,class Hit@1,30.270270270270274,185
+desalting,homology,1.0,supervised,<30%,3,class Hit@5,30.270270270270274,185
+desalting,homology,1.0,supervised,<30%,3,class Hit@10,30.270270270270274,185
+desalting,homology,1.0,supervised,<30%,3,pH@1,74.19354838709677,124
+desalting,homology,1.0,supervised,<30%,3,NaCl@1,60.1063829787234,188
+desalting,homology,1.0,supervised,<30%,3,reducing@1,64.36170212765957,188
+desalting,homology,1.0,supervised,<30%,3,macro-F1,24.58421100673755,185
+desalting,homology,1.0,supervised,<30%,4,class Hit@1,43.61702127659575,188
+desalting,homology,1.0,supervised,<30%,4,class Hit@5,43.61702127659575,188
+desalting,homology,1.0,supervised,<30%,4,class Hit@10,43.61702127659575,188
+desalting,homology,1.0,supervised,<30%,4,pH@1,76.97841726618705,139
+desalting,homology,1.0,supervised,<30%,4,NaCl@1,58.97435897435898,195
+desalting,homology,1.0,supervised,<30%,4,reducing@1,60.51282051282051,195
+desalting,homology,1.0,supervised,<30%,4,macro-F1,36.84858150886859,188
+desalting,homology,1.0,supervised,all,0,class Hit@1,34.065934065934066,182
+desalting,homology,1.0,supervised,all,0,class Hit@5,34.065934065934066,182
+desalting,homology,1.0,supervised,all,0,class Hit@10,34.065934065934066,182
+desalting,homology,1.0,supervised,all,0,pH@1,70.3125,128
+desalting,homology,1.0,supervised,all,0,NaCl@1,51.91256830601093,183
+desalting,homology,1.0,supervised,all,0,reducing@1,61.74863387978142,183
+desalting,homology,1.0,supervised,all,0,macro-F1,26.446094693165335,182
+desalting,homology,1.0,supervised,all,1,class Hit@1,33.33333333333333,189
+desalting,homology,1.0,supervised,all,1,class Hit@5,33.33333333333333,189
+desalting,homology,1.0,supervised,all,1,class Hit@10,33.33333333333333,189
+desalting,homology,1.0,supervised,all,1,pH@1,66.92913385826772,127
+desalting,homology,1.0,supervised,all,1,NaCl@1,52.0618556701031,194
+desalting,homology,1.0,supervised,all,1,reducing@1,65.4639175257732,194
+desalting,homology,1.0,supervised,all,1,macro-F1,27.96047750536915,189
+desalting,homology,1.0,supervised,all,2,class Hit@1,33.90804597701149,348
+desalting,homology,1.0,supervised,all,2,class Hit@5,33.90804597701149,348
+desalting,homology,1.0,supervised,all,2,class Hit@10,33.90804597701149,348
+desalting,homology,1.0,supervised,all,2,pH@1,65.89861751152074,217
+desalting,homology,1.0,supervised,all,2,NaCl@1,63.20224719101124,356
+desalting,homology,1.0,supervised,all,2,reducing@1,68.25842696629213,356
+desalting,homology,1.0,supervised,all,2,macro-F1,28.12252997083472,348
+desalting,homology,1.0,supervised,all,3,class Hit@1,30.270270270270274,185
+desalting,homology,1.0,supervised,all,3,class Hit@5,30.270270270270274,185
+desalting,homology,1.0,supervised,all,3,class Hit@10,30.270270270270274,185
+desalting,homology,1.0,supervised,all,3,pH@1,74.19354838709677,124
+desalting,homology,1.0,supervised,all,3,NaCl@1,60.1063829787234,188
+desalting,homology,1.0,supervised,all,3,reducing@1,64.36170212765957,188
+desalting,homology,1.0,supervised,all,3,macro-F1,24.58421100673755,185
+desalting,homology,1.0,supervised,all,4,class Hit@1,43.61702127659575,188
+desalting,homology,1.0,supervised,all,4,class Hit@5,43.61702127659575,188
+desalting,homology,1.0,supervised,all,4,class Hit@10,43.61702127659575,188
+desalting,homology,1.0,supervised,all,4,pH@1,76.97841726618705,139
+desalting,homology,1.0,supervised,all,4,NaCl@1,58.97435897435898,195
+desalting,homology,1.0,supervised,all,4,reducing@1,60.51282051282051,195
+desalting,homology,1.0,supervised,all,4,macro-F1,36.84858150886859,188
+desalting,homology,1.0,supervised_unbalanced,<30%,0,class Hit@1,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,<30%,0,class Hit@5,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,<30%,0,class Hit@10,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,<30%,0,pH@1,73.4375,128
+desalting,homology,1.0,supervised_unbalanced,<30%,0,NaCl@1,49.18032786885246,183
+desalting,homology,1.0,supervised_unbalanced,<30%,0,reducing@1,51.91256830601093,183
+desalting,homology,1.0,supervised_unbalanced,<30%,0,macro-F1,23.11021233569262,182
+desalting,homology,1.0,supervised_unbalanced,<30%,1,class Hit@1,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,<30%,1,class Hit@5,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,<30%,1,class Hit@10,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,<30%,1,pH@1,74.80314960629921,127
+desalting,homology,1.0,supervised_unbalanced,<30%,1,NaCl@1,52.57731958762887,194
+desalting,homology,1.0,supervised_unbalanced,<30%,1,reducing@1,69.0721649484536,194
+desalting,homology,1.0,supervised_unbalanced,<30%,1,macro-F1,20.90539441583085,189
+desalting,homology,1.0,supervised_unbalanced,<30%,2,class Hit@1,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,<30%,2,class Hit@5,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,<30%,2,class Hit@10,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,<30%,2,pH@1,64.97695852534562,217
+desalting,homology,1.0,supervised_unbalanced,<30%,2,NaCl@1,59.269662921348306,356
+desalting,homology,1.0,supervised_unbalanced,<30%,2,reducing@1,65.73033707865169,356
+desalting,homology,1.0,supervised_unbalanced,<30%,2,macro-F1,20.9049160581194,348
+desalting,homology,1.0,supervised_unbalanced,<30%,3,class Hit@1,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,<30%,3,class Hit@5,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,<30%,3,class Hit@10,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,<30%,3,pH@1,70.16129032258065,124
+desalting,homology,1.0,supervised_unbalanced,<30%,3,NaCl@1,50.0,188
+desalting,homology,1.0,supervised_unbalanced,<30%,3,reducing@1,59.57446808510638,188
+desalting,homology,1.0,supervised_unbalanced,<30%,3,macro-F1,19.069962295768747,185
+desalting,homology,1.0,supervised_unbalanced,<30%,4,class Hit@1,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,<30%,4,class Hit@5,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,<30%,4,class Hit@10,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,<30%,4,pH@1,73.38129496402878,139
+desalting,homology,1.0,supervised_unbalanced,<30%,4,NaCl@1,56.92307692307692,195
+desalting,homology,1.0,supervised_unbalanced,<30%,4,reducing@1,62.56410256410256,195
+desalting,homology,1.0,supervised_unbalanced,<30%,4,macro-F1,22.658730158730158,188
+desalting,homology,1.0,supervised_unbalanced,all,0,class Hit@1,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,all,0,class Hit@5,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,all,0,class Hit@10,54.395604395604394,182
+desalting,homology,1.0,supervised_unbalanced,all,0,pH@1,73.4375,128
+desalting,homology,1.0,supervised_unbalanced,all,0,NaCl@1,49.18032786885246,183
+desalting,homology,1.0,supervised_unbalanced,all,0,reducing@1,51.91256830601093,183
+desalting,homology,1.0,supervised_unbalanced,all,0,macro-F1,23.11021233569262,182
+desalting,homology,1.0,supervised_unbalanced,all,1,class Hit@1,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,all,1,class Hit@5,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,all,1,class Hit@10,48.67724867724868,189
+desalting,homology,1.0,supervised_unbalanced,all,1,pH@1,74.80314960629921,127
+desalting,homology,1.0,supervised_unbalanced,all,1,NaCl@1,52.57731958762887,194
+desalting,homology,1.0,supervised_unbalanced,all,1,reducing@1,69.0721649484536,194
+desalting,homology,1.0,supervised_unbalanced,all,1,macro-F1,20.90539441583085,189
+desalting,homology,1.0,supervised_unbalanced,all,2,class Hit@1,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,all,2,class Hit@5,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,all,2,class Hit@10,47.701149425287355,348
+desalting,homology,1.0,supervised_unbalanced,all,2,pH@1,64.97695852534562,217
+desalting,homology,1.0,supervised_unbalanced,all,2,NaCl@1,59.269662921348306,356
+desalting,homology,1.0,supervised_unbalanced,all,2,reducing@1,65.73033707865169,356
+desalting,homology,1.0,supervised_unbalanced,all,2,macro-F1,20.9049160581194,348
+desalting,homology,1.0,supervised_unbalanced,all,3,class Hit@1,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,all,3,class Hit@5,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,all,3,class Hit@10,45.40540540540541,185
+desalting,homology,1.0,supervised_unbalanced,all,3,pH@1,70.16129032258065,124
+desalting,homology,1.0,supervised_unbalanced,all,3,NaCl@1,50.0,188
+desalting,homology,1.0,supervised_unbalanced,all,3,reducing@1,59.57446808510638,188
+desalting,homology,1.0,supervised_unbalanced,all,3,macro-F1,19.069962295768747,185
+desalting,homology,1.0,supervised_unbalanced,all,4,class Hit@1,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,all,4,class Hit@5,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,all,4,class Hit@10,51.59574468085106,188
+desalting,homology,1.0,supervised_unbalanced,all,4,pH@1,73.38129496402878,139
+desalting,homology,1.0,supervised_unbalanced,all,4,NaCl@1,56.92307692307692,195
+desalting,homology,1.0,supervised_unbalanced,all,4,reducing@1,62.56410256410256,195
+desalting,homology,1.0,supervised_unbalanced,all,4,macro-F1,22.658730158730158,188
+elution,homology,1.0,clip_multi,<30%,0,class Hit@1,49.32432432432432,148
+elution,homology,1.0,clip_multi,<30%,0,class Hit@5,81.75675675675676,148
+elution,homology,1.0,clip_multi,<30%,0,class Hit@10,90.54054054054053,148
+elution,homology,1.0,clip_multi,<30%,0,pH@1,65.45454545454545,110
+elution,homology,1.0,clip_multi,<30%,0,NaCl@1,47.5609756097561,164
+elution,homology,1.0,clip_multi,<30%,0,reducing@1,73.17073170731707,164
+elution,homology,1.0,clip_multi,<30%,0,macro-F1,17.00455668829163,148
+elution,homology,1.0,clip_multi,<30%,1,class Hit@1,38.88888888888889,144
+elution,homology,1.0,clip_multi,<30%,1,class Hit@5,77.77777777777779,144
+elution,homology,1.0,clip_multi,<30%,1,class Hit@10,84.72222222222221,144
+elution,homology,1.0,clip_multi,<30%,1,pH@1,55.96330275229357,109
+elution,homology,1.0,clip_multi,<30%,1,NaCl@1,44.370860927152314,151
+elution,homology,1.0,clip_multi,<30%,1,reducing@1,73.50993377483444,151
+elution,homology,1.0,clip_multi,<30%,1,macro-F1,11.52340497833659,144
+elution,homology,1.0,clip_multi,<30%,2,class Hit@1,42.24598930481284,187
+elution,homology,1.0,clip_multi,<30%,2,class Hit@5,75.40106951871658,187
+elution,homology,1.0,clip_multi,<30%,2,class Hit@10,85.56149732620321,187
+elution,homology,1.0,clip_multi,<30%,2,pH@1,63.013698630136986,146
+elution,homology,1.0,clip_multi,<30%,2,NaCl@1,39.59390862944163,197
+elution,homology,1.0,clip_multi,<30%,2,reducing@1,70.55837563451777,197
+elution,homology,1.0,clip_multi,<30%,2,macro-F1,10.312675461272049,187
+elution,homology,1.0,clip_multi,<30%,3,class Hit@1,42.592592592592595,162
+elution,homology,1.0,clip_multi,<30%,3,class Hit@5,72.8395061728395,162
+elution,homology,1.0,clip_multi,<30%,3,class Hit@10,85.80246913580247,162
+elution,homology,1.0,clip_multi,<30%,3,pH@1,65.0,120
+elution,homology,1.0,clip_multi,<30%,3,NaCl@1,46.85714285714286,175
+elution,homology,1.0,clip_multi,<30%,3,reducing@1,73.14285714285714,175
+elution,homology,1.0,clip_multi,<30%,3,macro-F1,9.564663023679417,162
+elution,homology,1.0,clip_multi,<30%,4,class Hit@1,46.89655172413793,145
+elution,homology,1.0,clip_multi,<30%,4,class Hit@5,77.93103448275862,145
+elution,homology,1.0,clip_multi,<30%,4,class Hit@10,87.58620689655172,145
+elution,homology,1.0,clip_multi,<30%,4,pH@1,69.74789915966386,119
+elution,homology,1.0,clip_multi,<30%,4,NaCl@1,44.0251572327044,159
+elution,homology,1.0,clip_multi,<30%,4,reducing@1,75.47169811320755,159
+elution,homology,1.0,clip_multi,<30%,4,macro-F1,19.168078298513077,145
+elution,homology,1.0,clip_multi,all,0,class Hit@1,49.32432432432432,148
+elution,homology,1.0,clip_multi,all,0,class Hit@5,81.75675675675676,148
+elution,homology,1.0,clip_multi,all,0,class Hit@10,90.54054054054053,148
+elution,homology,1.0,clip_multi,all,0,pH@1,65.45454545454545,110
+elution,homology,1.0,clip_multi,all,0,NaCl@1,47.5609756097561,164
+elution,homology,1.0,clip_multi,all,0,reducing@1,73.17073170731707,164
+elution,homology,1.0,clip_multi,all,0,macro-F1,17.00455668829163,148
+elution,homology,1.0,clip_multi,all,1,class Hit@1,38.88888888888889,144
+elution,homology,1.0,clip_multi,all,1,class Hit@5,77.77777777777779,144
+elution,homology,1.0,clip_multi,all,1,class Hit@10,84.72222222222221,144
+elution,homology,1.0,clip_multi,all,1,pH@1,55.96330275229357,109
+elution,homology,1.0,clip_multi,all,1,NaCl@1,44.370860927152314,151
+elution,homology,1.0,clip_multi,all,1,reducing@1,73.50993377483444,151
+elution,homology,1.0,clip_multi,all,1,macro-F1,11.52340497833659,144
+elution,homology,1.0,clip_multi,all,2,class Hit@1,42.24598930481284,187
+elution,homology,1.0,clip_multi,all,2,class Hit@5,75.40106951871658,187
+elution,homology,1.0,clip_multi,all,2,class Hit@10,85.56149732620321,187
+elution,homology,1.0,clip_multi,all,2,pH@1,63.013698630136986,146
+elution,homology,1.0,clip_multi,all,2,NaCl@1,39.59390862944163,197
+elution,homology,1.0,clip_multi,all,2,reducing@1,70.55837563451777,197
+elution,homology,1.0,clip_multi,all,2,macro-F1,10.312675461272049,187
+elution,homology,1.0,clip_multi,all,3,class Hit@1,42.592592592592595,162
+elution,homology,1.0,clip_multi,all,3,class Hit@5,72.8395061728395,162
+elution,homology,1.0,clip_multi,all,3,class Hit@10,85.80246913580247,162
+elution,homology,1.0,clip_multi,all,3,pH@1,65.0,120
+elution,homology,1.0,clip_multi,all,3,NaCl@1,46.85714285714286,175
+elution,homology,1.0,clip_multi,all,3,reducing@1,73.14285714285714,175
+elution,homology,1.0,clip_multi,all,3,macro-F1,9.564663023679417,162
+elution,homology,1.0,clip_multi,all,4,class Hit@1,46.89655172413793,145
+elution,homology,1.0,clip_multi,all,4,class Hit@5,77.93103448275862,145
+elution,homology,1.0,clip_multi,all,4,class Hit@10,87.58620689655172,145
+elution,homology,1.0,clip_multi,all,4,pH@1,69.74789915966386,119
+elution,homology,1.0,clip_multi,all,4,NaCl@1,44.0251572327044,159
+elution,homology,1.0,clip_multi,all,4,reducing@1,75.47169811320755,159
+elution,homology,1.0,clip_multi,all,4,macro-F1,19.168078298513077,145
+elution,homology,1.0,clip_single,<30%,0,class Hit@1,46.62162162162162,148
+elution,homology,1.0,clip_single,<30%,0,class Hit@5,79.72972972972973,148
+elution,homology,1.0,clip_single,<30%,0,class Hit@10,89.1891891891892,148
+elution,homology,1.0,clip_single,<30%,0,pH@1,56.36363636363636,110
+elution,homology,1.0,clip_single,<30%,0,NaCl@1,48.170731707317074,164
+elution,homology,1.0,clip_single,<30%,0,reducing@1,69.51219512195121,164
+elution,homology,1.0,clip_single,<30%,0,macro-F1,16.8815987933635,148
+elution,homology,1.0,clip_single,<30%,1,class Hit@1,38.88888888888889,144
+elution,homology,1.0,clip_single,<30%,1,class Hit@5,75.69444444444444,144
+elution,homology,1.0,clip_single,<30%,1,class Hit@10,82.63888888888889,144
+elution,homology,1.0,clip_single,<30%,1,pH@1,55.04587155963303,109
+elution,homology,1.0,clip_single,<30%,1,NaCl@1,41.05960264900662,151
+elution,homology,1.0,clip_single,<30%,1,reducing@1,72.18543046357617,151
+elution,homology,1.0,clip_single,<30%,1,macro-F1,9.244380679100908,144
+elution,homology,1.0,clip_single,<30%,2,class Hit@1,40.106951871657756,187
+elution,homology,1.0,clip_single,<30%,2,class Hit@5,73.2620320855615,187
+elution,homology,1.0,clip_single,<30%,2,class Hit@10,84.49197860962568,187
+elution,homology,1.0,clip_single,<30%,2,pH@1,63.6986301369863,146
+elution,homology,1.0,clip_single,<30%,2,NaCl@1,43.65482233502538,197
+elution,homology,1.0,clip_single,<30%,2,reducing@1,69.03553299492386,197
+elution,homology,1.0,clip_single,<30%,2,macro-F1,9.691708008504607,187
+elution,homology,1.0,clip_single,<30%,3,class Hit@1,43.82716049382716,162
+elution,homology,1.0,clip_single,<30%,3,class Hit@5,75.30864197530865,162
+elution,homology,1.0,clip_single,<30%,3,class Hit@10,83.33333333333334,162
+elution,homology,1.0,clip_single,<30%,3,pH@1,69.16666666666667,120
+elution,homology,1.0,clip_single,<30%,3,NaCl@1,42.857142857142854,175
+elution,homology,1.0,clip_single,<30%,3,reducing@1,74.28571428571429,175
+elution,homology,1.0,clip_single,<30%,3,macro-F1,9.480102767774001,162
+elution,homology,1.0,clip_single,<30%,4,class Hit@1,48.275862068965516,145
+elution,homology,1.0,clip_single,<30%,4,class Hit@5,77.24137931034483,145
+elution,homology,1.0,clip_single,<30%,4,class Hit@10,86.20689655172413,145
+elution,homology,1.0,clip_single,<30%,4,pH@1,66.38655462184873,119
+elution,homology,1.0,clip_single,<30%,4,NaCl@1,47.16981132075472,159
+elution,homology,1.0,clip_single,<30%,4,reducing@1,71.0691823899371,159
+elution,homology,1.0,clip_single,<30%,4,macro-F1,20.17819706498952,145
+elution,homology,1.0,clip_single,all,0,class Hit@1,46.62162162162162,148
+elution,homology,1.0,clip_single,all,0,class Hit@5,79.72972972972973,148
+elution,homology,1.0,clip_single,all,0,class Hit@10,89.1891891891892,148
+elution,homology,1.0,clip_single,all,0,pH@1,56.36363636363636,110
+elution,homology,1.0,clip_single,all,0,NaCl@1,48.170731707317074,164
+elution,homology,1.0,clip_single,all,0,reducing@1,69.51219512195121,164
+elution,homology,1.0,clip_single,all,0,macro-F1,16.8815987933635,148
+elution,homology,1.0,clip_single,all,1,class Hit@1,38.88888888888889,144
+elution,homology,1.0,clip_single,all,1,class Hit@5,75.69444444444444,144
+elution,homology,1.0,clip_single,all,1,class Hit@10,82.63888888888889,144
+elution,homology,1.0,clip_single,all,1,pH@1,55.04587155963303,109
+elution,homology,1.0,clip_single,all,1,NaCl@1,41.05960264900662,151
+elution,homology,1.0,clip_single,all,1,reducing@1,72.18543046357617,151
+elution,homology,1.0,clip_single,all,1,macro-F1,9.244380679100908,144
+elution,homology,1.0,clip_single,all,2,class Hit@1,40.106951871657756,187
+elution,homology,1.0,clip_single,all,2,class Hit@5,73.2620320855615,187
+elution,homology,1.0,clip_single,all,2,class Hit@10,84.49197860962568,187
+elution,homology,1.0,clip_single,all,2,pH@1,63.6986301369863,146
+elution,homology,1.0,clip_single,all,2,NaCl@1,43.65482233502538,197
+elution,homology,1.0,clip_single,all,2,reducing@1,69.03553299492386,197
+elution,homology,1.0,clip_single,all,2,macro-F1,9.691708008504607,187
+elution,homology,1.0,clip_single,all,3,class Hit@1,43.82716049382716,162
+elution,homology,1.0,clip_single,all,3,class Hit@5,75.30864197530865,162
+elution,homology,1.0,clip_single,all,3,class Hit@10,83.33333333333334,162
+elution,homology,1.0,clip_single,all,3,pH@1,69.16666666666667,120
+elution,homology,1.0,clip_single,all,3,NaCl@1,42.857142857142854,175
+elution,homology,1.0,clip_single,all,3,reducing@1,74.28571428571429,175
+elution,homology,1.0,clip_single,all,3,macro-F1,9.480102767774001,162
+elution,homology,1.0,clip_single,all,4,class Hit@1,48.275862068965516,145
+elution,homology,1.0,clip_single,all,4,class Hit@5,77.24137931034483,145
+elution,homology,1.0,clip_single,all,4,class Hit@10,86.20689655172413,145
+elution,homology,1.0,clip_single,all,4,pH@1,66.38655462184873,119
+elution,homology,1.0,clip_single,all,4,NaCl@1,47.16981132075472,159
+elution,homology,1.0,clip_single,all,4,reducing@1,71.0691823899371,159
+elution,homology,1.0,clip_single,all,4,macro-F1,20.17819706498952,145
+elution,homology,1.0,majority,<30%,0,class Hit@1,68.24324324324324,148
+elution,homology,1.0,majority,<30%,0,class Hit@5,68.24324324324324,148
+elution,homology,1.0,majority,<30%,0,class Hit@10,68.24324324324324,148
+elution,homology,1.0,majority,<30%,0,pH@1,71.81818181818181,110
+elution,homology,1.0,majority,<30%,0,NaCl@1,60.36585365853659,164
+elution,homology,1.0,majority,<30%,0,reducing@1,85.36585365853658,164
+elution,homology,1.0,majority,<30%,0,macro-F1,9.013833110218652,148
+elution,homology,1.0,majority,<30%,1,class Hit@1,70.83333333333334,144
+elution,homology,1.0,majority,<30%,1,class Hit@5,70.83333333333334,144
+elution,homology,1.0,majority,<30%,1,class Hit@10,70.83333333333334,144
+elution,homology,1.0,majority,<30%,1,pH@1,77.98165137614679,109
+elution,homology,1.0,majority,<30%,1,NaCl@1,54.966887417218544,151
+elution,homology,1.0,majority,<30%,1,reducing@1,88.0794701986755,151
+elution,homology,1.0,majority,<30%,1,macro-F1,8.292682926829267,144
+elution,homology,1.0,majority,<30%,2,class Hit@1,62.56684491978609,187
+elution,homology,1.0,majority,<30%,2,class Hit@5,62.56684491978609,187
+elution,homology,1.0,majority,<30%,2,class Hit@10,62.56684491978609,187
+elution,homology,1.0,majority,<30%,2,pH@1,71.23287671232876,146
+elution,homology,1.0,majority,<30%,2,NaCl@1,53.80710659898477,197
+elution,homology,1.0,majority,<30%,2,reducing@1,85.27918781725889,197
+elution,homology,1.0,majority,<30%,2,macro-F1,6.997607655502393,187
+elution,homology,1.0,majority,<30%,3,class Hit@1,62.96296296296296,162
+elution,homology,1.0,majority,<30%,3,class Hit@5,62.96296296296296,162
+elution,homology,1.0,majority,<30%,3,class Hit@10,62.96296296296296,162
+elution,homology,1.0,majority,<30%,3,pH@1,76.66666666666667,120
+elution,homology,1.0,majority,<30%,3,NaCl@1,52.57142857142857,175
+elution,homology,1.0,majority,<30%,3,reducing@1,86.85714285714286,175
+elution,homology,1.0,majority,<30%,3,macro-F1,6.4393939393939394,162
+elution,homology,1.0,majority,<30%,4,class Hit@1,63.44827586206897,145
+elution,homology,1.0,majority,<30%,4,class Hit@5,63.44827586206897,145
+elution,homology,1.0,majority,<30%,4,class Hit@10,63.44827586206897,145
+elution,homology,1.0,majority,<30%,4,pH@1,74.78991596638656,119
+elution,homology,1.0,majority,<30%,4,NaCl@1,52.20125786163522,159
+elution,homology,1.0,majority,<30%,4,reducing@1,86.79245283018868,159
+elution,homology,1.0,majority,<30%,4,macro-F1,7.763713080168776,145
+elution,homology,1.0,majority,all,0,class Hit@1,68.24324324324324,148
+elution,homology,1.0,majority,all,0,class Hit@5,68.24324324324324,148
+elution,homology,1.0,majority,all,0,class Hit@10,68.24324324324324,148
+elution,homology,1.0,majority,all,0,pH@1,71.81818181818181,110
+elution,homology,1.0,majority,all,0,NaCl@1,60.36585365853659,164
+elution,homology,1.0,majority,all,0,reducing@1,85.36585365853658,164
+elution,homology,1.0,majority,all,0,macro-F1,9.013833110218652,148
+elution,homology,1.0,majority,all,1,class Hit@1,70.83333333333334,144
+elution,homology,1.0,majority,all,1,class Hit@5,70.83333333333334,144
+elution,homology,1.0,majority,all,1,class Hit@10,70.83333333333334,144
+elution,homology,1.0,majority,all,1,pH@1,77.98165137614679,109
+elution,homology,1.0,majority,all,1,NaCl@1,54.966887417218544,151
+elution,homology,1.0,majority,all,1,reducing@1,88.0794701986755,151
+elution,homology,1.0,majority,all,1,macro-F1,8.292682926829267,144
+elution,homology,1.0,majority,all,2,class Hit@1,62.56684491978609,187
+elution,homology,1.0,majority,all,2,class Hit@5,62.56684491978609,187
+elution,homology,1.0,majority,all,2,class Hit@10,62.56684491978609,187
+elution,homology,1.0,majority,all,2,pH@1,71.23287671232876,146
+elution,homology,1.0,majority,all,2,NaCl@1,53.80710659898477,197
+elution,homology,1.0,majority,all,2,reducing@1,85.27918781725889,197
+elution,homology,1.0,majority,all,2,macro-F1,6.997607655502393,187
+elution,homology,1.0,majority,all,3,class Hit@1,62.96296296296296,162
+elution,homology,1.0,majority,all,3,class Hit@5,62.96296296296296,162
+elution,homology,1.0,majority,all,3,class Hit@10,62.96296296296296,162
+elution,homology,1.0,majority,all,3,pH@1,76.66666666666667,120
+elution,homology,1.0,majority,all,3,NaCl@1,52.57142857142857,175
+elution,homology,1.0,majority,all,3,reducing@1,86.85714285714286,175
+elution,homology,1.0,majority,all,3,macro-F1,6.4393939393939394,162
+elution,homology,1.0,majority,all,4,class Hit@1,63.44827586206897,145
+elution,homology,1.0,majority,all,4,class Hit@5,63.44827586206897,145
+elution,homology,1.0,majority,all,4,class Hit@10,63.44827586206897,145
+elution,homology,1.0,majority,all,4,pH@1,74.78991596638656,119
+elution,homology,1.0,majority,all,4,NaCl@1,52.20125786163522,159
+elution,homology,1.0,majority,all,4,reducing@1,86.79245283018868,159
+elution,homology,1.0,majority,all,4,macro-F1,7.763713080168776,145
+elution,homology,1.0,mmseqs_nn,<30%,0,class Hit@1,45.94594594594595,148
+elution,homology,1.0,mmseqs_nn,<30%,0,class Hit@5,82.43243243243244,148
+elution,homology,1.0,mmseqs_nn,<30%,0,class Hit@10,91.21621621621621,148
+elution,homology,1.0,mmseqs_nn,<30%,0,pH@1,56.36363636363636,110
+elution,homology,1.0,mmseqs_nn,<30%,0,NaCl@1,48.170731707317074,164
+elution,homology,1.0,mmseqs_nn,<30%,0,reducing@1,70.73170731707317,164
+elution,homology,1.0,mmseqs_nn,<30%,0,macro-F1,12.665683883383243,148
+elution,homology,1.0,mmseqs_nn,<30%,1,class Hit@1,50.0,144
+elution,homology,1.0,mmseqs_nn,<30%,1,class Hit@5,82.63888888888889,144
+elution,homology,1.0,mmseqs_nn,<30%,1,class Hit@10,92.36111111111111,144
+elution,homology,1.0,mmseqs_nn,<30%,1,pH@1,71.55963302752293,109
+elution,homology,1.0,mmseqs_nn,<30%,1,NaCl@1,52.317880794701985,151
+elution,homology,1.0,mmseqs_nn,<30%,1,reducing@1,70.19867549668875,151
+elution,homology,1.0,mmseqs_nn,<30%,1,macro-F1,10.423881673881674,144
+elution,homology,1.0,mmseqs_nn,<30%,2,class Hit@1,46.524064171122994,187
+elution,homology,1.0,mmseqs_nn,<30%,2,class Hit@5,78.6096256684492,187
+elution,homology,1.0,mmseqs_nn,<30%,2,class Hit@10,87.70053475935828,187
+elution,homology,1.0,mmseqs_nn,<30%,2,pH@1,65.06849315068493,146
+elution,homology,1.0,mmseqs_nn,<30%,2,NaCl@1,50.25380710659898,197
+elution,homology,1.0,mmseqs_nn,<30%,2,reducing@1,70.05076142131979,197
+elution,homology,1.0,mmseqs_nn,<30%,2,macro-F1,10.610146276013415,187
+elution,homology,1.0,mmseqs_nn,<30%,3,class Hit@1,44.44444444444444,162
+elution,homology,1.0,mmseqs_nn,<30%,3,class Hit@5,82.71604938271605,162
+elution,homology,1.0,mmseqs_nn,<30%,3,class Hit@10,90.12345679012346,162
+elution,homology,1.0,mmseqs_nn,<30%,3,pH@1,67.5,120
+elution,homology,1.0,mmseqs_nn,<30%,3,NaCl@1,50.28571428571429,175
+elution,homology,1.0,mmseqs_nn,<30%,3,reducing@1,74.85714285714286,175
+elution,homology,1.0,mmseqs_nn,<30%,3,macro-F1,8.026849037487334,162
+elution,homology,1.0,mmseqs_nn,<30%,4,class Hit@1,48.96551724137931,145
+elution,homology,1.0,mmseqs_nn,<30%,4,class Hit@5,83.44827586206897,145
+elution,homology,1.0,mmseqs_nn,<30%,4,class Hit@10,92.41379310344827,145
+elution,homology,1.0,mmseqs_nn,<30%,4,pH@1,62.18487394957983,119
+elution,homology,1.0,mmseqs_nn,<30%,4,NaCl@1,54.088050314465406,159
+elution,homology,1.0,mmseqs_nn,<30%,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,mmseqs_nn,<30%,4,macro-F1,16.63413638219681,145
+elution,homology,1.0,mmseqs_nn,all,0,class Hit@1,45.94594594594595,148
+elution,homology,1.0,mmseqs_nn,all,0,class Hit@5,82.43243243243244,148
+elution,homology,1.0,mmseqs_nn,all,0,class Hit@10,91.21621621621621,148
+elution,homology,1.0,mmseqs_nn,all,0,pH@1,56.36363636363636,110
+elution,homology,1.0,mmseqs_nn,all,0,NaCl@1,48.170731707317074,164
+elution,homology,1.0,mmseqs_nn,all,0,reducing@1,70.73170731707317,164
+elution,homology,1.0,mmseqs_nn,all,0,macro-F1,12.665683883383243,148
+elution,homology,1.0,mmseqs_nn,all,1,class Hit@1,50.0,144
+elution,homology,1.0,mmseqs_nn,all,1,class Hit@5,82.63888888888889,144
+elution,homology,1.0,mmseqs_nn,all,1,class Hit@10,92.36111111111111,144
+elution,homology,1.0,mmseqs_nn,all,1,pH@1,71.55963302752293,109
+elution,homology,1.0,mmseqs_nn,all,1,NaCl@1,52.317880794701985,151
+elution,homology,1.0,mmseqs_nn,all,1,reducing@1,70.19867549668875,151
+elution,homology,1.0,mmseqs_nn,all,1,macro-F1,10.423881673881674,144
+elution,homology,1.0,mmseqs_nn,all,2,class Hit@1,46.524064171122994,187
+elution,homology,1.0,mmseqs_nn,all,2,class Hit@5,78.6096256684492,187
+elution,homology,1.0,mmseqs_nn,all,2,class Hit@10,87.70053475935828,187
+elution,homology,1.0,mmseqs_nn,all,2,pH@1,65.06849315068493,146
+elution,homology,1.0,mmseqs_nn,all,2,NaCl@1,50.25380710659898,197
+elution,homology,1.0,mmseqs_nn,all,2,reducing@1,70.05076142131979,197
+elution,homology,1.0,mmseqs_nn,all,2,macro-F1,10.610146276013415,187
+elution,homology,1.0,mmseqs_nn,all,3,class Hit@1,44.44444444444444,162
+elution,homology,1.0,mmseqs_nn,all,3,class Hit@5,82.71604938271605,162
+elution,homology,1.0,mmseqs_nn,all,3,class Hit@10,90.12345679012346,162
+elution,homology,1.0,mmseqs_nn,all,3,pH@1,67.5,120
+elution,homology,1.0,mmseqs_nn,all,3,NaCl@1,50.28571428571429,175
+elution,homology,1.0,mmseqs_nn,all,3,reducing@1,74.85714285714286,175
+elution,homology,1.0,mmseqs_nn,all,3,macro-F1,8.026849037487334,162
+elution,homology,1.0,mmseqs_nn,all,4,class Hit@1,48.96551724137931,145
+elution,homology,1.0,mmseqs_nn,all,4,class Hit@5,83.44827586206897,145
+elution,homology,1.0,mmseqs_nn,all,4,class Hit@10,92.41379310344827,145
+elution,homology,1.0,mmseqs_nn,all,4,pH@1,62.18487394957983,119
+elution,homology,1.0,mmseqs_nn,all,4,NaCl@1,54.088050314465406,159
+elution,homology,1.0,mmseqs_nn,all,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,mmseqs_nn,all,4,macro-F1,16.63413638219681,145
+elution,homology,1.0,nearest_seq,<30%,0,class Hit@1,50.67567567567568,148
+elution,homology,1.0,nearest_seq,<30%,0,class Hit@5,85.13513513513513,148
+elution,homology,1.0,nearest_seq,<30%,0,class Hit@10,91.8918918918919,148
+elution,homology,1.0,nearest_seq,<30%,0,pH@1,59.09090909090909,110
+elution,homology,1.0,nearest_seq,<30%,0,NaCl@1,47.5609756097561,164
+elution,homology,1.0,nearest_seq,<30%,0,reducing@1,70.1219512195122,164
+elution,homology,1.0,nearest_seq,<30%,0,macro-F1,15.415789002455105,148
+elution,homology,1.0,nearest_seq,<30%,1,class Hit@1,57.638888888888886,144
+elution,homology,1.0,nearest_seq,<30%,1,class Hit@5,83.33333333333334,144
+elution,homology,1.0,nearest_seq,<30%,1,class Hit@10,90.97222222222221,144
+elution,homology,1.0,nearest_seq,<30%,1,pH@1,71.55963302752293,109
+elution,homology,1.0,nearest_seq,<30%,1,NaCl@1,46.35761589403973,151
+elution,homology,1.0,nearest_seq,<30%,1,reducing@1,68.21192052980133,151
+elution,homology,1.0,nearest_seq,<30%,1,macro-F1,17.408402540302884,144
+elution,homology,1.0,nearest_seq,<30%,2,class Hit@1,49.73262032085562,187
+elution,homology,1.0,nearest_seq,<30%,2,class Hit@5,80.21390374331551,187
+elution,homology,1.0,nearest_seq,<30%,2,class Hit@10,86.63101604278076,187
+elution,homology,1.0,nearest_seq,<30%,2,pH@1,64.38356164383562,146
+elution,homology,1.0,nearest_seq,<30%,2,NaCl@1,50.25380710659898,197
+elution,homology,1.0,nearest_seq,<30%,2,reducing@1,70.55837563451777,197
+elution,homology,1.0,nearest_seq,<30%,2,macro-F1,12.646802957807743,187
+elution,homology,1.0,nearest_seq,<30%,3,class Hit@1,51.85185185185185,162
+elution,homology,1.0,nearest_seq,<30%,3,class Hit@5,83.33333333333334,162
+elution,homology,1.0,nearest_seq,<30%,3,class Hit@10,90.74074074074075,162
+elution,homology,1.0,nearest_seq,<30%,3,pH@1,74.16666666666667,120
+elution,homology,1.0,nearest_seq,<30%,3,NaCl@1,49.714285714285715,175
+elution,homology,1.0,nearest_seq,<30%,3,reducing@1,75.42857142857143,175
+elution,homology,1.0,nearest_seq,<30%,3,macro-F1,11.175137903861309,162
+elution,homology,1.0,nearest_seq,<30%,4,class Hit@1,53.103448275862064,145
+elution,homology,1.0,nearest_seq,<30%,4,class Hit@5,84.82758620689656,145
+elution,homology,1.0,nearest_seq,<30%,4,class Hit@10,91.0344827586207,145
+elution,homology,1.0,nearest_seq,<30%,4,pH@1,68.0672268907563,119
+elution,homology,1.0,nearest_seq,<30%,4,NaCl@1,53.459119496855344,159
+elution,homology,1.0,nearest_seq,<30%,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,nearest_seq,<30%,4,macro-F1,17.633477633477632,145
+elution,homology,1.0,nearest_seq,all,0,class Hit@1,50.67567567567568,148
+elution,homology,1.0,nearest_seq,all,0,class Hit@5,85.13513513513513,148
+elution,homology,1.0,nearest_seq,all,0,class Hit@10,91.8918918918919,148
+elution,homology,1.0,nearest_seq,all,0,pH@1,59.09090909090909,110
+elution,homology,1.0,nearest_seq,all,0,NaCl@1,47.5609756097561,164
+elution,homology,1.0,nearest_seq,all,0,reducing@1,70.1219512195122,164
+elution,homology,1.0,nearest_seq,all,0,macro-F1,15.415789002455105,148
+elution,homology,1.0,nearest_seq,all,1,class Hit@1,57.638888888888886,144
+elution,homology,1.0,nearest_seq,all,1,class Hit@5,83.33333333333334,144
+elution,homology,1.0,nearest_seq,all,1,class Hit@10,90.97222222222221,144
+elution,homology,1.0,nearest_seq,all,1,pH@1,71.55963302752293,109
+elution,homology,1.0,nearest_seq,all,1,NaCl@1,46.35761589403973,151
+elution,homology,1.0,nearest_seq,all,1,reducing@1,68.21192052980133,151
+elution,homology,1.0,nearest_seq,all,1,macro-F1,17.408402540302884,144
+elution,homology,1.0,nearest_seq,all,2,class Hit@1,49.73262032085562,187
+elution,homology,1.0,nearest_seq,all,2,class Hit@5,80.21390374331551,187
+elution,homology,1.0,nearest_seq,all,2,class Hit@10,86.63101604278076,187
+elution,homology,1.0,nearest_seq,all,2,pH@1,64.38356164383562,146
+elution,homology,1.0,nearest_seq,all,2,NaCl@1,50.25380710659898,197
+elution,homology,1.0,nearest_seq,all,2,reducing@1,70.55837563451777,197
+elution,homology,1.0,nearest_seq,all,2,macro-F1,12.646802957807743,187
+elution,homology,1.0,nearest_seq,all,3,class Hit@1,51.85185185185185,162
+elution,homology,1.0,nearest_seq,all,3,class Hit@5,83.33333333333334,162
+elution,homology,1.0,nearest_seq,all,3,class Hit@10,90.74074074074075,162
+elution,homology,1.0,nearest_seq,all,3,pH@1,74.16666666666667,120
+elution,homology,1.0,nearest_seq,all,3,NaCl@1,49.714285714285715,175
+elution,homology,1.0,nearest_seq,all,3,reducing@1,75.42857142857143,175
+elution,homology,1.0,nearest_seq,all,3,macro-F1,11.175137903861309,162
+elution,homology,1.0,nearest_seq,all,4,class Hit@1,53.103448275862064,145
+elution,homology,1.0,nearest_seq,all,4,class Hit@5,84.82758620689656,145
+elution,homology,1.0,nearest_seq,all,4,class Hit@10,91.0344827586207,145
+elution,homology,1.0,nearest_seq,all,4,pH@1,68.0672268907563,119
+elution,homology,1.0,nearest_seq,all,4,NaCl@1,53.459119496855344,159
+elution,homology,1.0,nearest_seq,all,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,nearest_seq,all,4,macro-F1,17.633477633477632,145
+elution,homology,1.0,random,<30%,0,class Hit@1,41.418918918918926,148
+elution,homology,1.0,random,<30%,0,class Hit@5,82.2972972972973,148
+elution,homology,1.0,random,<30%,0,class Hit@10,91.55405405405406,148
+elution,homology,1.0,random,<30%,0,pH@1,66.45454545454544,110
+elution,homology,1.0,random,<30%,0,NaCl@1,43.53658536585366,164
+elution,homology,1.0,random,<30%,0,reducing@1,72.3780487804878,164
+elution,homology,1.0,random,<30%,0,macro-F1,17.043142043142044,148
+elution,homology,1.0,random,<30%,1,class Hit@1,42.63888888888889,144
+elution,homology,1.0,random,<30%,1,class Hit@5,83.68055555555556,144
+elution,homology,1.0,random,<30%,1,class Hit@10,90.1388888888889,144
+elution,homology,1.0,random,<30%,1,pH@1,67.61467889908256,109
+elution,homology,1.0,random,<30%,1,NaCl@1,44.10596026490066,151
+elution,homology,1.0,random,<30%,1,reducing@1,74.23841059602648,151
+elution,homology,1.0,random,<30%,1,macro-F1,9.187211093990754,144
+elution,homology,1.0,random,<30%,2,class Hit@1,40.6951871657754,187
+elution,homology,1.0,random,<30%,2,class Hit@5,80.10695187165776,187
+elution,homology,1.0,random,<30%,2,class Hit@10,87.86096256684492,187
+elution,homology,1.0,random,<30%,2,pH@1,64.10958904109589,146
+elution,homology,1.0,random,<30%,2,NaCl@1,43.55329949238578,197
+elution,homology,1.0,random,<30%,2,reducing@1,70.45685279187818,197
+elution,homology,1.0,random,<30%,2,macro-F1,13.394566521317708,187
+elution,homology,1.0,random,<30%,3,class Hit@1,40.80246913580247,162
+elution,homology,1.0,random,<30%,3,class Hit@5,80.55555555555556,162
+elution,homology,1.0,random,<30%,3,class Hit@10,88.51851851851855,162
+elution,homology,1.0,random,<30%,3,pH@1,66.08333333333333,120
+elution,homology,1.0,random,<30%,3,NaCl@1,43.08571428571429,175
+elution,homology,1.0,random,<30%,3,reducing@1,71.94285714285715,175
+elution,homology,1.0,random,<30%,3,macro-F1,8.045934202358785,162
+elution,homology,1.0,random,<30%,4,class Hit@1,40.55172413793103,145
+elution,homology,1.0,random,<30%,4,class Hit@5,81.3103448275862,145
+elution,homology,1.0,random,<30%,4,class Hit@10,88.55172413793102,145
+elution,homology,1.0,random,<30%,4,pH@1,64.87394957983193,119
+elution,homology,1.0,random,<30%,4,NaCl@1,45.534591194968556,159
+elution,homology,1.0,random,<30%,4,reducing@1,71.9496855345912,159
+elution,homology,1.0,random,<30%,4,macro-F1,11.874660633484162,145
+elution,homology,1.0,random,all,0,class Hit@1,41.418918918918926,148
+elution,homology,1.0,random,all,0,class Hit@5,82.2972972972973,148
+elution,homology,1.0,random,all,0,class Hit@10,91.55405405405406,148
+elution,homology,1.0,random,all,0,pH@1,66.45454545454544,110
+elution,homology,1.0,random,all,0,NaCl@1,43.53658536585366,164
+elution,homology,1.0,random,all,0,reducing@1,72.3780487804878,164
+elution,homology,1.0,random,all,0,macro-F1,17.043142043142044,148
+elution,homology,1.0,random,all,1,class Hit@1,42.63888888888889,144
+elution,homology,1.0,random,all,1,class Hit@5,83.68055555555556,144
+elution,homology,1.0,random,all,1,class Hit@10,90.1388888888889,144
+elution,homology,1.0,random,all,1,pH@1,67.61467889908256,109
+elution,homology,1.0,random,all,1,NaCl@1,44.10596026490066,151
+elution,homology,1.0,random,all,1,reducing@1,74.23841059602648,151
+elution,homology,1.0,random,all,1,macro-F1,9.187211093990754,144
+elution,homology,1.0,random,all,2,class Hit@1,40.6951871657754,187
+elution,homology,1.0,random,all,2,class Hit@5,80.10695187165776,187
+elution,homology,1.0,random,all,2,class Hit@10,87.86096256684492,187
+elution,homology,1.0,random,all,2,pH@1,64.10958904109589,146
+elution,homology,1.0,random,all,2,NaCl@1,43.55329949238578,197
+elution,homology,1.0,random,all,2,reducing@1,70.45685279187818,197
+elution,homology,1.0,random,all,2,macro-F1,13.394566521317708,187
+elution,homology,1.0,random,all,3,class Hit@1,40.80246913580247,162
+elution,homology,1.0,random,all,3,class Hit@5,80.55555555555556,162
+elution,homology,1.0,random,all,3,class Hit@10,88.51851851851855,162
+elution,homology,1.0,random,all,3,pH@1,66.08333333333333,120
+elution,homology,1.0,random,all,3,NaCl@1,43.08571428571429,175
+elution,homology,1.0,random,all,3,reducing@1,71.94285714285715,175
+elution,homology,1.0,random,all,3,macro-F1,8.045934202358785,162
+elution,homology,1.0,random,all,4,class Hit@1,40.55172413793103,145
+elution,homology,1.0,random,all,4,class Hit@5,81.3103448275862,145
+elution,homology,1.0,random,all,4,class Hit@10,88.55172413793102,145
+elution,homology,1.0,random,all,4,pH@1,64.87394957983193,119
+elution,homology,1.0,random,all,4,NaCl@1,45.534591194968556,159
+elution,homology,1.0,random,all,4,reducing@1,71.9496855345912,159
+elution,homology,1.0,random,all,4,macro-F1,11.874660633484162,145
+elution,homology,1.0,supervised,<30%,0,class Hit@1,27.7027027027027,148
+elution,homology,1.0,supervised,<30%,0,class Hit@5,28.37837837837838,148
+elution,homology,1.0,supervised,<30%,0,class Hit@10,28.37837837837838,148
+elution,homology,1.0,supervised,<30%,0,pH@1,70.0,110
+elution,homology,1.0,supervised,<30%,0,NaCl@1,43.90243902439025,164
+elution,homology,1.0,supervised,<30%,0,reducing@1,70.1219512195122,164
+elution,homology,1.0,supervised,<30%,0,macro-F1,13.512029971631053,148
+elution,homology,1.0,supervised,<30%,1,class Hit@1,17.36111111111111,144
+elution,homology,1.0,supervised,<30%,1,class Hit@5,17.36111111111111,144
+elution,homology,1.0,supervised,<30%,1,class Hit@10,22.22222222222222,144
+elution,homology,1.0,supervised,<30%,1,pH@1,75.22935779816514,109
+elution,homology,1.0,supervised,<30%,1,NaCl@1,45.6953642384106,151
+elution,homology,1.0,supervised,<30%,1,reducing@1,68.87417218543047,151
+elution,homology,1.0,supervised,<30%,1,macro-F1,11.962962962962962,144
+elution,homology,1.0,supervised,<30%,2,class Hit@1,26.737967914438503,187
+elution,homology,1.0,supervised,<30%,2,class Hit@5,26.737967914438503,187
+elution,homology,1.0,supervised,<30%,2,class Hit@10,30.481283422459892,187
+elution,homology,1.0,supervised,<30%,2,pH@1,67.8082191780822,146
+elution,homology,1.0,supervised,<30%,2,NaCl@1,44.67005076142132,197
+elution,homology,1.0,supervised,<30%,2,reducing@1,74.61928934010153,197
+elution,homology,1.0,supervised,<30%,2,macro-F1,13.167901775919901,187
+elution,homology,1.0,supervised,<30%,3,class Hit@1,23.456790123456788,162
+elution,homology,1.0,supervised,<30%,3,class Hit@5,25.925925925925924,162
+elution,homology,1.0,supervised,<30%,3,class Hit@10,27.160493827160494,162
+elution,homology,1.0,supervised,<30%,3,pH@1,67.5,120
+elution,homology,1.0,supervised,<30%,3,NaCl@1,46.285714285714285,175
+elution,homology,1.0,supervised,<30%,3,reducing@1,76.57142857142857,175
+elution,homology,1.0,supervised,<30%,3,macro-F1,14.653169930714085,162
+elution,homology,1.0,supervised,<30%,4,class Hit@1,24.137931034482758,145
+elution,homology,1.0,supervised,<30%,4,class Hit@5,26.89655172413793,145
+elution,homology,1.0,supervised,<30%,4,class Hit@10,26.89655172413793,145
+elution,homology,1.0,supervised,<30%,4,pH@1,70.58823529411765,119
+elution,homology,1.0,supervised,<30%,4,NaCl@1,43.39622641509434,159
+elution,homology,1.0,supervised,<30%,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,supervised,<30%,4,macro-F1,17.56759906759907,145
+elution,homology,1.0,supervised,all,0,class Hit@1,27.7027027027027,148
+elution,homology,1.0,supervised,all,0,class Hit@5,28.37837837837838,148
+elution,homology,1.0,supervised,all,0,class Hit@10,28.37837837837838,148
+elution,homology,1.0,supervised,all,0,pH@1,70.0,110
+elution,homology,1.0,supervised,all,0,NaCl@1,43.90243902439025,164
+elution,homology,1.0,supervised,all,0,reducing@1,70.1219512195122,164
+elution,homology,1.0,supervised,all,0,macro-F1,13.512029971631053,148
+elution,homology,1.0,supervised,all,1,class Hit@1,17.36111111111111,144
+elution,homology,1.0,supervised,all,1,class Hit@5,17.36111111111111,144
+elution,homology,1.0,supervised,all,1,class Hit@10,22.22222222222222,144
+elution,homology,1.0,supervised,all,1,pH@1,75.22935779816514,109
+elution,homology,1.0,supervised,all,1,NaCl@1,45.6953642384106,151
+elution,homology,1.0,supervised,all,1,reducing@1,68.87417218543047,151
+elution,homology,1.0,supervised,all,1,macro-F1,11.962962962962962,144
+elution,homology,1.0,supervised,all,2,class Hit@1,26.737967914438503,187
+elution,homology,1.0,supervised,all,2,class Hit@5,26.737967914438503,187
+elution,homology,1.0,supervised,all,2,class Hit@10,30.481283422459892,187
+elution,homology,1.0,supervised,all,2,pH@1,67.8082191780822,146
+elution,homology,1.0,supervised,all,2,NaCl@1,44.67005076142132,197
+elution,homology,1.0,supervised,all,2,reducing@1,74.61928934010153,197
+elution,homology,1.0,supervised,all,2,macro-F1,13.167901775919901,187
+elution,homology,1.0,supervised,all,3,class Hit@1,23.456790123456788,162
+elution,homology,1.0,supervised,all,3,class Hit@5,25.925925925925924,162
+elution,homology,1.0,supervised,all,3,class Hit@10,27.160493827160494,162
+elution,homology,1.0,supervised,all,3,pH@1,67.5,120
+elution,homology,1.0,supervised,all,3,NaCl@1,46.285714285714285,175
+elution,homology,1.0,supervised,all,3,reducing@1,76.57142857142857,175
+elution,homology,1.0,supervised,all,3,macro-F1,14.653169930714085,162
+elution,homology,1.0,supervised,all,4,class Hit@1,24.137931034482758,145
+elution,homology,1.0,supervised,all,4,class Hit@5,26.89655172413793,145
+elution,homology,1.0,supervised,all,4,class Hit@10,26.89655172413793,145
+elution,homology,1.0,supervised,all,4,pH@1,70.58823529411765,119
+elution,homology,1.0,supervised,all,4,NaCl@1,43.39622641509434,159
+elution,homology,1.0,supervised,all,4,reducing@1,71.69811320754717,159
+elution,homology,1.0,supervised,all,4,macro-F1,17.56759906759907,145
+elution,homology,1.0,supervised_unbalanced,<30%,0,class Hit@1,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,<30%,0,class Hit@5,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,<30%,0,class Hit@10,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,<30%,0,pH@1,69.0909090909091,110
+elution,homology,1.0,supervised_unbalanced,<30%,0,NaCl@1,41.46341463414634,164
+elution,homology,1.0,supervised_unbalanced,<30%,0,reducing@1,69.51219512195121,164
+elution,homology,1.0,supervised_unbalanced,<30%,0,macro-F1,19.30004894762604,148
+elution,homology,1.0,supervised_unbalanced,<30%,1,class Hit@1,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,<30%,1,class Hit@5,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,<30%,1,class Hit@10,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,<30%,1,pH@1,77.98165137614679,109
+elution,homology,1.0,supervised_unbalanced,<30%,1,NaCl@1,45.033112582781456,151
+elution,homology,1.0,supervised_unbalanced,<30%,1,reducing@1,71.52317880794702,151
+elution,homology,1.0,supervised_unbalanced,<30%,1,macro-F1,12.894736842105264,144
+elution,homology,1.0,supervised_unbalanced,<30%,2,class Hit@1,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,<30%,2,class Hit@5,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,<30%,2,class Hit@10,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,<30%,2,pH@1,69.86301369863014,146
+elution,homology,1.0,supervised_unbalanced,<30%,2,NaCl@1,46.7005076142132,197
+elution,homology,1.0,supervised_unbalanced,<30%,2,reducing@1,69.54314720812182,197
+elution,homology,1.0,supervised_unbalanced,<30%,2,macro-F1,11.627511065713314,187
+elution,homology,1.0,supervised_unbalanced,<30%,3,class Hit@1,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,<30%,3,class Hit@5,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,<30%,3,class Hit@10,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,<30%,3,pH@1,79.16666666666666,120
+elution,homology,1.0,supervised_unbalanced,<30%,3,NaCl@1,48.57142857142857,175
+elution,homology,1.0,supervised_unbalanced,<30%,3,reducing@1,69.71428571428572,175
+elution,homology,1.0,supervised_unbalanced,<30%,3,macro-F1,10.22437781697041,162
+elution,homology,1.0,supervised_unbalanced,<30%,4,class Hit@1,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,<30%,4,class Hit@5,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,<30%,4,class Hit@10,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,<30%,4,pH@1,73.10924369747899,119
+elution,homology,1.0,supervised_unbalanced,<30%,4,NaCl@1,45.28301886792453,159
+elution,homology,1.0,supervised_unbalanced,<30%,4,reducing@1,69.81132075471697,159
+elution,homology,1.0,supervised_unbalanced,<30%,4,macro-F1,13.825775284400809,145
+elution,homology,1.0,supervised_unbalanced,all,0,class Hit@1,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,all,0,class Hit@5,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,all,0,class Hit@10,72.97297297297297,148
+elution,homology,1.0,supervised_unbalanced,all,0,pH@1,69.0909090909091,110
+elution,homology,1.0,supervised_unbalanced,all,0,NaCl@1,41.46341463414634,164
+elution,homology,1.0,supervised_unbalanced,all,0,reducing@1,69.51219512195121,164
+elution,homology,1.0,supervised_unbalanced,all,0,macro-F1,19.30004894762604,148
+elution,homology,1.0,supervised_unbalanced,all,1,class Hit@1,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,all,1,class Hit@5,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,all,1,class Hit@10,71.52777777777779,144
+elution,homology,1.0,supervised_unbalanced,all,1,pH@1,77.98165137614679,109
+elution,homology,1.0,supervised_unbalanced,all,1,NaCl@1,45.033112582781456,151
+elution,homology,1.0,supervised_unbalanced,all,1,reducing@1,71.52317880794702,151
+elution,homology,1.0,supervised_unbalanced,all,1,macro-F1,12.894736842105264,144
+elution,homology,1.0,supervised_unbalanced,all,2,class Hit@1,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,all,2,class Hit@5,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,all,2,class Hit@10,66.31016042780749,187
+elution,homology,1.0,supervised_unbalanced,all,2,pH@1,69.86301369863014,146
+elution,homology,1.0,supervised_unbalanced,all,2,NaCl@1,46.7005076142132,197
+elution,homology,1.0,supervised_unbalanced,all,2,reducing@1,69.54314720812182,197
+elution,homology,1.0,supervised_unbalanced,all,2,macro-F1,11.627511065713314,187
+elution,homology,1.0,supervised_unbalanced,all,3,class Hit@1,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,all,3,class Hit@5,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,all,3,class Hit@10,67.28395061728395,162
+elution,homology,1.0,supervised_unbalanced,all,3,pH@1,79.16666666666666,120
+elution,homology,1.0,supervised_unbalanced,all,3,NaCl@1,48.57142857142857,175
+elution,homology,1.0,supervised_unbalanced,all,3,reducing@1,69.71428571428572,175
+elution,homology,1.0,supervised_unbalanced,all,3,macro-F1,10.22437781697041,162
+elution,homology,1.0,supervised_unbalanced,all,4,class Hit@1,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,all,4,class Hit@5,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,all,4,class Hit@10,69.6551724137931,145
+elution,homology,1.0,supervised_unbalanced,all,4,pH@1,73.10924369747899,119
+elution,homology,1.0,supervised_unbalanced,all,4,NaCl@1,45.28301886792453,159
+elution,homology,1.0,supervised_unbalanced,all,4,reducing@1,69.81132075471697,159
+elution,homology,1.0,supervised_unbalanced,all,4,macro-F1,13.825775284400809,145
+lysis,homology,1.0,clip_multi,<30%,0,class Hit@1,46.783625730994146,171
+lysis,homology,1.0,clip_multi,<30%,0,class Hit@5,80.11695906432749,171
+lysis,homology,1.0,clip_multi,<30%,0,class Hit@10,90.05847953216374,171
+lysis,homology,1.0,clip_multi,<30%,0,pH@1,74.13793103448276,174
+lysis,homology,1.0,clip_multi,<30%,0,NaCl@1,48.924731182795696,186
+lysis,homology,1.0,clip_multi,<30%,0,reducing@1,53.2258064516129,186
+lysis,homology,1.0,clip_multi,<30%,0,macro-F1,30.913583512102417,171
+lysis,homology,1.0,clip_multi,<30%,1,class Hit@1,44.97206703910614,358
+lysis,homology,1.0,clip_multi,<30%,1,class Hit@5,74.86033519553072,358
+lysis,homology,1.0,clip_multi,<30%,1,class Hit@10,87.15083798882681,358
+lysis,homology,1.0,clip_multi,<30%,1,pH@1,74.57142857142857,350
+lysis,homology,1.0,clip_multi,<30%,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,clip_multi,<30%,1,reducing@1,54.40806045340051,397
+lysis,homology,1.0,clip_multi,<30%,1,macro-F1,24.931764212212823,358
+lysis,homology,1.0,clip_multi,<30%,2,class Hit@1,47.82608695652174,184
+lysis,homology,1.0,clip_multi,<30%,2,class Hit@5,75.54347826086956,184
+lysis,homology,1.0,clip_multi,<30%,2,class Hit@10,84.78260869565217,184
+lysis,homology,1.0,clip_multi,<30%,2,pH@1,80.0,175
+lysis,homology,1.0,clip_multi,<30%,2,NaCl@1,46.7005076142132,197
+lysis,homology,1.0,clip_multi,<30%,2,reducing@1,53.80710659898477,197
+lysis,homology,1.0,clip_multi,<30%,2,macro-F1,22.308986439898877,184
+lysis,homology,1.0,clip_multi,<30%,3,class Hit@1,41.37931034482759,174
+lysis,homology,1.0,clip_multi,<30%,3,class Hit@5,73.5632183908046,174
+lysis,homology,1.0,clip_multi,<30%,3,class Hit@10,84.48275862068965,174
+lysis,homology,1.0,clip_multi,<30%,3,pH@1,70.1219512195122,164
+lysis,homology,1.0,clip_multi,<30%,3,NaCl@1,47.91666666666667,192
+lysis,homology,1.0,clip_multi,<30%,3,reducing@1,51.041666666666664,192
+lysis,homology,1.0,clip_multi,<30%,3,macro-F1,27.808499743983617,174
+lysis,homology,1.0,clip_multi,<30%,4,class Hit@1,54.871794871794876,195
+lysis,homology,1.0,clip_multi,<30%,4,class Hit@5,81.53846153846153,195
+lysis,homology,1.0,clip_multi,<30%,4,class Hit@10,89.74358974358975,195
+lysis,homology,1.0,clip_multi,<30%,4,pH@1,81.95876288659794,194
+lysis,homology,1.0,clip_multi,<30%,4,NaCl@1,40.93023255813954,215
+lysis,homology,1.0,clip_multi,<30%,4,reducing@1,57.674418604651166,215
+lysis,homology,1.0,clip_multi,<30%,4,macro-F1,34.79104577347143,195
+lysis,homology,1.0,clip_multi,all,0,class Hit@1,46.783625730994146,171
+lysis,homology,1.0,clip_multi,all,0,class Hit@5,80.11695906432749,171
+lysis,homology,1.0,clip_multi,all,0,class Hit@10,90.05847953216374,171
+lysis,homology,1.0,clip_multi,all,0,pH@1,74.13793103448276,174
+lysis,homology,1.0,clip_multi,all,0,NaCl@1,48.924731182795696,186
+lysis,homology,1.0,clip_multi,all,0,reducing@1,53.2258064516129,186
+lysis,homology,1.0,clip_multi,all,0,macro-F1,30.913583512102417,171
+lysis,homology,1.0,clip_multi,all,1,class Hit@1,44.97206703910614,358
+lysis,homology,1.0,clip_multi,all,1,class Hit@5,74.86033519553072,358
+lysis,homology,1.0,clip_multi,all,1,class Hit@10,87.15083798882681,358
+lysis,homology,1.0,clip_multi,all,1,pH@1,74.57142857142857,350
+lysis,homology,1.0,clip_multi,all,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,clip_multi,all,1,reducing@1,54.40806045340051,397
+lysis,homology,1.0,clip_multi,all,1,macro-F1,24.931764212212823,358
+lysis,homology,1.0,clip_multi,all,2,class Hit@1,47.82608695652174,184
+lysis,homology,1.0,clip_multi,all,2,class Hit@5,75.54347826086956,184
+lysis,homology,1.0,clip_multi,all,2,class Hit@10,84.78260869565217,184
+lysis,homology,1.0,clip_multi,all,2,pH@1,80.0,175
+lysis,homology,1.0,clip_multi,all,2,NaCl@1,46.7005076142132,197
+lysis,homology,1.0,clip_multi,all,2,reducing@1,53.80710659898477,197
+lysis,homology,1.0,clip_multi,all,2,macro-F1,22.308986439898877,184
+lysis,homology,1.0,clip_multi,all,3,class Hit@1,41.37931034482759,174
+lysis,homology,1.0,clip_multi,all,3,class Hit@5,73.5632183908046,174
+lysis,homology,1.0,clip_multi,all,3,class Hit@10,84.48275862068965,174
+lysis,homology,1.0,clip_multi,all,3,pH@1,70.1219512195122,164
+lysis,homology,1.0,clip_multi,all,3,NaCl@1,47.91666666666667,192
+lysis,homology,1.0,clip_multi,all,3,reducing@1,51.041666666666664,192
+lysis,homology,1.0,clip_multi,all,3,macro-F1,27.808499743983617,174
+lysis,homology,1.0,clip_multi,all,4,class Hit@1,54.871794871794876,195
+lysis,homology,1.0,clip_multi,all,4,class Hit@5,81.53846153846153,195
+lysis,homology,1.0,clip_multi,all,4,class Hit@10,89.74358974358975,195
+lysis,homology,1.0,clip_multi,all,4,pH@1,81.95876288659794,194
+lysis,homology,1.0,clip_multi,all,4,NaCl@1,40.93023255813954,215
+lysis,homology,1.0,clip_multi,all,4,reducing@1,57.674418604651166,215
+lysis,homology,1.0,clip_multi,all,4,macro-F1,34.79104577347143,195
+lysis,homology,1.0,clip_single,<30%,0,class Hit@1,49.707602339181285,171
+lysis,homology,1.0,clip_single,<30%,0,class Hit@5,78.3625730994152,171
+lysis,homology,1.0,clip_single,<30%,0,class Hit@10,89.47368421052632,171
+lysis,homology,1.0,clip_single,<30%,0,pH@1,74.71264367816092,174
+lysis,homology,1.0,clip_single,<30%,0,NaCl@1,44.086021505376344,186
+lysis,homology,1.0,clip_single,<30%,0,reducing@1,52.1505376344086,186
+lysis,homology,1.0,clip_single,<30%,0,macro-F1,31.258250825082506,171
+lysis,homology,1.0,clip_single,<30%,1,class Hit@1,43.575418994413404,358
+lysis,homology,1.0,clip_single,<30%,1,class Hit@5,79.60893854748603,358
+lysis,homology,1.0,clip_single,<30%,1,class Hit@10,87.15083798882681,358
+lysis,homology,1.0,clip_single,<30%,1,pH@1,78.0,350
+lysis,homology,1.0,clip_single,<30%,1,NaCl@1,44.584382871536526,397
+lysis,homology,1.0,clip_single,<30%,1,reducing@1,54.15617128463476,397
+lysis,homology,1.0,clip_single,<30%,1,macro-F1,23.79678383556784,358
+lysis,homology,1.0,clip_single,<30%,2,class Hit@1,44.02173913043478,184
+lysis,homology,1.0,clip_single,<30%,2,class Hit@5,76.63043478260869,184
+lysis,homology,1.0,clip_single,<30%,2,class Hit@10,85.86956521739131,184
+lysis,homology,1.0,clip_single,<30%,2,pH@1,79.42857142857143,175
+lysis,homology,1.0,clip_single,<30%,2,NaCl@1,44.16243654822335,197
+lysis,homology,1.0,clip_single,<30%,2,reducing@1,52.79187817258884,197
+lysis,homology,1.0,clip_single,<30%,2,macro-F1,27.737278444825613,184
+lysis,homology,1.0,clip_single,<30%,3,class Hit@1,45.40229885057471,174
+lysis,homology,1.0,clip_single,<30%,3,class Hit@5,74.71264367816092,174
+lysis,homology,1.0,clip_single,<30%,3,class Hit@10,85.0574712643678,174
+lysis,homology,1.0,clip_single,<30%,3,pH@1,73.17073170731707,164
+lysis,homology,1.0,clip_single,<30%,3,NaCl@1,46.35416666666667,192
+lysis,homology,1.0,clip_single,<30%,3,reducing@1,54.6875,192
+lysis,homology,1.0,clip_single,<30%,3,macro-F1,30.473044397463,174
+lysis,homology,1.0,clip_single,<30%,4,class Hit@1,53.333333333333336,195
+lysis,homology,1.0,clip_single,<30%,4,class Hit@5,76.92307692307693,195
+lysis,homology,1.0,clip_single,<30%,4,class Hit@10,87.17948717948718,195
+lysis,homology,1.0,clip_single,<30%,4,pH@1,83.50515463917526,194
+lysis,homology,1.0,clip_single,<30%,4,NaCl@1,41.86046511627907,215
+lysis,homology,1.0,clip_single,<30%,4,reducing@1,53.48837209302325,215
+lysis,homology,1.0,clip_single,<30%,4,macro-F1,25.530000239331784,195
+lysis,homology,1.0,clip_single,all,0,class Hit@1,49.707602339181285,171
+lysis,homology,1.0,clip_single,all,0,class Hit@5,78.3625730994152,171
+lysis,homology,1.0,clip_single,all,0,class Hit@10,89.47368421052632,171
+lysis,homology,1.0,clip_single,all,0,pH@1,74.71264367816092,174
+lysis,homology,1.0,clip_single,all,0,NaCl@1,44.086021505376344,186
+lysis,homology,1.0,clip_single,all,0,reducing@1,52.1505376344086,186
+lysis,homology,1.0,clip_single,all,0,macro-F1,31.258250825082506,171
+lysis,homology,1.0,clip_single,all,1,class Hit@1,43.575418994413404,358
+lysis,homology,1.0,clip_single,all,1,class Hit@5,79.60893854748603,358
+lysis,homology,1.0,clip_single,all,1,class Hit@10,87.15083798882681,358
+lysis,homology,1.0,clip_single,all,1,pH@1,78.0,350
+lysis,homology,1.0,clip_single,all,1,NaCl@1,44.584382871536526,397
+lysis,homology,1.0,clip_single,all,1,reducing@1,54.15617128463476,397
+lysis,homology,1.0,clip_single,all,1,macro-F1,23.79678383556784,358
+lysis,homology,1.0,clip_single,all,2,class Hit@1,44.02173913043478,184
+lysis,homology,1.0,clip_single,all,2,class Hit@5,76.63043478260869,184
+lysis,homology,1.0,clip_single,all,2,class Hit@10,85.86956521739131,184
+lysis,homology,1.0,clip_single,all,2,pH@1,79.42857142857143,175
+lysis,homology,1.0,clip_single,all,2,NaCl@1,44.16243654822335,197
+lysis,homology,1.0,clip_single,all,2,reducing@1,52.79187817258884,197
+lysis,homology,1.0,clip_single,all,2,macro-F1,27.737278444825613,184
+lysis,homology,1.0,clip_single,all,3,class Hit@1,45.40229885057471,174
+lysis,homology,1.0,clip_single,all,3,class Hit@5,74.71264367816092,174
+lysis,homology,1.0,clip_single,all,3,class Hit@10,85.0574712643678,174
+lysis,homology,1.0,clip_single,all,3,pH@1,73.17073170731707,164
+lysis,homology,1.0,clip_single,all,3,NaCl@1,46.35416666666667,192
+lysis,homology,1.0,clip_single,all,3,reducing@1,54.6875,192
+lysis,homology,1.0,clip_single,all,3,macro-F1,30.473044397463,174
+lysis,homology,1.0,clip_single,all,4,class Hit@1,53.333333333333336,195
+lysis,homology,1.0,clip_single,all,4,class Hit@5,76.92307692307693,195
+lysis,homology,1.0,clip_single,all,4,class Hit@10,87.17948717948718,195
+lysis,homology,1.0,clip_single,all,4,pH@1,83.50515463917526,194
+lysis,homology,1.0,clip_single,all,4,NaCl@1,41.86046511627907,215
+lysis,homology,1.0,clip_single,all,4,reducing@1,53.48837209302325,215
+lysis,homology,1.0,clip_single,all,4,macro-F1,25.530000239331784,195
+lysis,homology,1.0,majority,<30%,0,class Hit@1,66.66666666666666,171
+lysis,homology,1.0,majority,<30%,0,class Hit@5,66.66666666666666,171
+lysis,homology,1.0,majority,<30%,0,class Hit@10,66.66666666666666,171
+lysis,homology,1.0,majority,<30%,0,pH@1,79.88505747126436,174
+lysis,homology,1.0,majority,<30%,0,NaCl@1,56.98924731182796,186
+lysis,homology,1.0,majority,<30%,0,reducing@1,72.04301075268818,186
+lysis,homology,1.0,majority,<30%,0,macro-F1,20.0,171
+lysis,homology,1.0,majority,<30%,1,class Hit@1,64.80446927374301,358
+lysis,homology,1.0,majority,<30%,1,class Hit@5,64.80446927374301,358
+lysis,homology,1.0,majority,<30%,1,class Hit@10,64.80446927374301,358
+lysis,homology,1.0,majority,<30%,1,pH@1,71.14285714285714,350
+lysis,homology,1.0,majority,<30%,1,NaCl@1,58.69017632241813,397
+lysis,homology,1.0,majority,<30%,1,reducing@1,69.26952141057934,397
+lysis,homology,1.0,majority,<30%,1,macro-F1,15.728813559322036,358
+lysis,homology,1.0,majority,<30%,2,class Hit@1,65.21739130434783,184
+lysis,homology,1.0,majority,<30%,2,class Hit@5,65.21739130434783,184
+lysis,homology,1.0,majority,<30%,2,class Hit@10,65.21739130434783,184
+lysis,homology,1.0,majority,<30%,2,pH@1,85.71428571428571,175
+lysis,homology,1.0,majority,<30%,2,NaCl@1,59.390862944162436,197
+lysis,homology,1.0,majority,<30%,2,reducing@1,68.52791878172589,197
+lysis,homology,1.0,majority,<30%,2,macro-F1,15.789473684210526,184
+lysis,homology,1.0,majority,<30%,3,class Hit@1,62.06896551724138,174
+lysis,homology,1.0,majority,<30%,3,class Hit@5,62.06896551724138,174
+lysis,homology,1.0,majority,<30%,3,class Hit@10,62.06896551724138,174
+lysis,homology,1.0,majority,<30%,3,pH@1,79.26829268292683,164
+lysis,homology,1.0,majority,<30%,3,NaCl@1,57.8125,192
+lysis,homology,1.0,majority,<30%,3,reducing@1,75.0,192
+lysis,homology,1.0,majority,<30%,3,macro-F1,19.148936170212767,174
+lysis,homology,1.0,majority,<30%,4,class Hit@1,72.3076923076923,195
+lysis,homology,1.0,majority,<30%,4,class Hit@5,72.3076923076923,195
+lysis,homology,1.0,majority,<30%,4,class Hit@10,72.3076923076923,195
+lysis,homology,1.0,majority,<30%,4,pH@1,81.95876288659794,194
+lysis,homology,1.0,majority,<30%,4,NaCl@1,49.30232558139535,215
+lysis,homology,1.0,majority,<30%,4,reducing@1,71.62790697674419,215
+lysis,homology,1.0,majority,<30%,4,macro-F1,16.78571428571429,195
+lysis,homology,1.0,majority,all,0,class Hit@1,66.66666666666666,171
+lysis,homology,1.0,majority,all,0,class Hit@5,66.66666666666666,171
+lysis,homology,1.0,majority,all,0,class Hit@10,66.66666666666666,171
+lysis,homology,1.0,majority,all,0,pH@1,79.88505747126436,174
+lysis,homology,1.0,majority,all,0,NaCl@1,56.98924731182796,186
+lysis,homology,1.0,majority,all,0,reducing@1,72.04301075268818,186
+lysis,homology,1.0,majority,all,0,macro-F1,20.0,171
+lysis,homology,1.0,majority,all,1,class Hit@1,64.80446927374301,358
+lysis,homology,1.0,majority,all,1,class Hit@5,64.80446927374301,358
+lysis,homology,1.0,majority,all,1,class Hit@10,64.80446927374301,358
+lysis,homology,1.0,majority,all,1,pH@1,71.14285714285714,350
+lysis,homology,1.0,majority,all,1,NaCl@1,58.69017632241813,397
+lysis,homology,1.0,majority,all,1,reducing@1,69.26952141057934,397
+lysis,homology,1.0,majority,all,1,macro-F1,15.728813559322036,358
+lysis,homology,1.0,majority,all,2,class Hit@1,65.21739130434783,184
+lysis,homology,1.0,majority,all,2,class Hit@5,65.21739130434783,184
+lysis,homology,1.0,majority,all,2,class Hit@10,65.21739130434783,184
+lysis,homology,1.0,majority,all,2,pH@1,85.71428571428571,175
+lysis,homology,1.0,majority,all,2,NaCl@1,59.390862944162436,197
+lysis,homology,1.0,majority,all,2,reducing@1,68.52791878172589,197
+lysis,homology,1.0,majority,all,2,macro-F1,15.789473684210526,184
+lysis,homology,1.0,majority,all,3,class Hit@1,62.06896551724138,174
+lysis,homology,1.0,majority,all,3,class Hit@5,62.06896551724138,174
+lysis,homology,1.0,majority,all,3,class Hit@10,62.06896551724138,174
+lysis,homology,1.0,majority,all,3,pH@1,79.26829268292683,164
+lysis,homology,1.0,majority,all,3,NaCl@1,57.8125,192
+lysis,homology,1.0,majority,all,3,reducing@1,75.0,192
+lysis,homology,1.0,majority,all,3,macro-F1,19.148936170212767,174
+lysis,homology,1.0,majority,all,4,class Hit@1,72.3076923076923,195
+lysis,homology,1.0,majority,all,4,class Hit@5,72.3076923076923,195
+lysis,homology,1.0,majority,all,4,class Hit@10,72.3076923076923,195
+lysis,homology,1.0,majority,all,4,pH@1,81.95876288659794,194
+lysis,homology,1.0,majority,all,4,NaCl@1,49.30232558139535,215
+lysis,homology,1.0,majority,all,4,reducing@1,71.62790697674419,215
+lysis,homology,1.0,majority,all,4,macro-F1,16.78571428571429,195
+lysis,homology,1.0,mmseqs_nn,<30%,0,class Hit@1,49.707602339181285,171
+lysis,homology,1.0,mmseqs_nn,<30%,0,class Hit@5,83.62573099415205,171
+lysis,homology,1.0,mmseqs_nn,<30%,0,class Hit@10,90.64327485380117,171
+lysis,homology,1.0,mmseqs_nn,<30%,0,pH@1,77.01149425287356,174
+lysis,homology,1.0,mmseqs_nn,<30%,0,NaCl@1,51.075268817204304,186
+lysis,homology,1.0,mmseqs_nn,<30%,0,reducing@1,54.3010752688172,186
+lysis,homology,1.0,mmseqs_nn,<30%,0,macro-F1,31.889122225407228,171
+lysis,homology,1.0,mmseqs_nn,<30%,1,class Hit@1,43.296089385474865,358
+lysis,homology,1.0,mmseqs_nn,<30%,1,class Hit@5,78.2122905027933,358
+lysis,homology,1.0,mmseqs_nn,<30%,1,class Hit@10,91.06145251396647,358
+lysis,homology,1.0,mmseqs_nn,<30%,1,pH@1,76.57142857142857,350
+lysis,homology,1.0,mmseqs_nn,<30%,1,NaCl@1,45.5919395465995,397
+lysis,homology,1.0,mmseqs_nn,<30%,1,reducing@1,56.42317380352645,397
+lysis,homology,1.0,mmseqs_nn,<30%,1,macro-F1,21.656489435986835,358
+lysis,homology,1.0,mmseqs_nn,<30%,2,class Hit@1,51.08695652173913,184
+lysis,homology,1.0,mmseqs_nn,<30%,2,class Hit@5,79.34782608695652,184
+lysis,homology,1.0,mmseqs_nn,<30%,2,class Hit@10,90.21739130434783,184
+lysis,homology,1.0,mmseqs_nn,<30%,2,pH@1,78.28571428571428,175
+lysis,homology,1.0,mmseqs_nn,<30%,2,NaCl@1,44.67005076142132,197
+lysis,homology,1.0,mmseqs_nn,<30%,2,reducing@1,56.34517766497462,197
+lysis,homology,1.0,mmseqs_nn,<30%,2,macro-F1,35.14553990610329,184
+lysis,homology,1.0,mmseqs_nn,<30%,3,class Hit@1,47.12643678160919,174
+lysis,homology,1.0,mmseqs_nn,<30%,3,class Hit@5,81.03448275862068,174
+lysis,homology,1.0,mmseqs_nn,<30%,3,class Hit@10,88.50574712643679,174
+lysis,homology,1.0,mmseqs_nn,<30%,3,pH@1,75.0,164
+lysis,homology,1.0,mmseqs_nn,<30%,3,NaCl@1,36.97916666666667,192
+lysis,homology,1.0,mmseqs_nn,<30%,3,reducing@1,56.25,192
+lysis,homology,1.0,mmseqs_nn,<30%,3,macro-F1,29.211382113821138,174
+lysis,homology,1.0,mmseqs_nn,<30%,4,class Hit@1,48.205128205128204,195
+lysis,homology,1.0,mmseqs_nn,<30%,4,class Hit@5,76.92307692307693,195
+lysis,homology,1.0,mmseqs_nn,<30%,4,class Hit@10,90.25641025641026,195
+lysis,homology,1.0,mmseqs_nn,<30%,4,pH@1,81.44329896907216,194
+lysis,homology,1.0,mmseqs_nn,<30%,4,NaCl@1,40.0,215
+lysis,homology,1.0,mmseqs_nn,<30%,4,reducing@1,58.139534883720934,215
+lysis,homology,1.0,mmseqs_nn,<30%,4,macro-F1,20.571300044984255,195
+lysis,homology,1.0,mmseqs_nn,all,0,class Hit@1,49.707602339181285,171
+lysis,homology,1.0,mmseqs_nn,all,0,class Hit@5,83.62573099415205,171
+lysis,homology,1.0,mmseqs_nn,all,0,class Hit@10,90.64327485380117,171
+lysis,homology,1.0,mmseqs_nn,all,0,pH@1,77.01149425287356,174
+lysis,homology,1.0,mmseqs_nn,all,0,NaCl@1,51.075268817204304,186
+lysis,homology,1.0,mmseqs_nn,all,0,reducing@1,54.3010752688172,186
+lysis,homology,1.0,mmseqs_nn,all,0,macro-F1,31.889122225407228,171
+lysis,homology,1.0,mmseqs_nn,all,1,class Hit@1,43.296089385474865,358
+lysis,homology,1.0,mmseqs_nn,all,1,class Hit@5,78.2122905027933,358
+lysis,homology,1.0,mmseqs_nn,all,1,class Hit@10,91.06145251396647,358
+lysis,homology,1.0,mmseqs_nn,all,1,pH@1,76.57142857142857,350
+lysis,homology,1.0,mmseqs_nn,all,1,NaCl@1,45.5919395465995,397
+lysis,homology,1.0,mmseqs_nn,all,1,reducing@1,56.42317380352645,397
+lysis,homology,1.0,mmseqs_nn,all,1,macro-F1,21.656489435986835,358
+lysis,homology,1.0,mmseqs_nn,all,2,class Hit@1,51.08695652173913,184
+lysis,homology,1.0,mmseqs_nn,all,2,class Hit@5,79.34782608695652,184
+lysis,homology,1.0,mmseqs_nn,all,2,class Hit@10,90.21739130434783,184
+lysis,homology,1.0,mmseqs_nn,all,2,pH@1,78.28571428571428,175
+lysis,homology,1.0,mmseqs_nn,all,2,NaCl@1,44.67005076142132,197
+lysis,homology,1.0,mmseqs_nn,all,2,reducing@1,56.34517766497462,197
+lysis,homology,1.0,mmseqs_nn,all,2,macro-F1,35.14553990610329,184
+lysis,homology,1.0,mmseqs_nn,all,3,class Hit@1,47.12643678160919,174
+lysis,homology,1.0,mmseqs_nn,all,3,class Hit@5,81.03448275862068,174
+lysis,homology,1.0,mmseqs_nn,all,3,class Hit@10,88.50574712643679,174
+lysis,homology,1.0,mmseqs_nn,all,3,pH@1,75.0,164
+lysis,homology,1.0,mmseqs_nn,all,3,NaCl@1,36.97916666666667,192
+lysis,homology,1.0,mmseqs_nn,all,3,reducing@1,56.25,192
+lysis,homology,1.0,mmseqs_nn,all,3,macro-F1,29.211382113821138,174
+lysis,homology,1.0,mmseqs_nn,all,4,class Hit@1,48.205128205128204,195
+lysis,homology,1.0,mmseqs_nn,all,4,class Hit@5,76.92307692307693,195
+lysis,homology,1.0,mmseqs_nn,all,4,class Hit@10,90.25641025641026,195
+lysis,homology,1.0,mmseqs_nn,all,4,pH@1,81.44329896907216,194
+lysis,homology,1.0,mmseqs_nn,all,4,NaCl@1,40.0,215
+lysis,homology,1.0,mmseqs_nn,all,4,reducing@1,58.139534883720934,215
+lysis,homology,1.0,mmseqs_nn,all,4,macro-F1,20.571300044984255,195
+lysis,homology,1.0,nearest_seq,<30%,0,class Hit@1,50.29239766081871,171
+lysis,homology,1.0,nearest_seq,<30%,0,class Hit@5,82.45614035087719,171
+lysis,homology,1.0,nearest_seq,<30%,0,class Hit@10,88.88888888888889,171
+lysis,homology,1.0,nearest_seq,<30%,0,pH@1,79.3103448275862,174
+lysis,homology,1.0,nearest_seq,<30%,0,NaCl@1,48.38709677419355,186
+lysis,homology,1.0,nearest_seq,<30%,0,reducing@1,52.1505376344086,186
+lysis,homology,1.0,nearest_seq,<30%,0,macro-F1,49.687263850145094,171
+lysis,homology,1.0,nearest_seq,<30%,1,class Hit@1,47.486033519553075,358
+lysis,homology,1.0,nearest_seq,<30%,1,class Hit@5,78.49162011173185,358
+lysis,homology,1.0,nearest_seq,<30%,1,class Hit@10,91.89944134078212,358
+lysis,homology,1.0,nearest_seq,<30%,1,pH@1,76.0,350
+lysis,homology,1.0,nearest_seq,<30%,1,NaCl@1,49.622166246851386,397
+lysis,homology,1.0,nearest_seq,<30%,1,reducing@1,58.18639798488665,397
+lysis,homology,1.0,nearest_seq,<30%,1,macro-F1,22.478699216196468,358
+lysis,homology,1.0,nearest_seq,<30%,2,class Hit@1,45.65217391304348,184
+lysis,homology,1.0,nearest_seq,<30%,2,class Hit@5,79.34782608695652,184
+lysis,homology,1.0,nearest_seq,<30%,2,class Hit@10,90.76086956521739,184
+lysis,homology,1.0,nearest_seq,<30%,2,pH@1,81.71428571428572,175
+lysis,homology,1.0,nearest_seq,<30%,2,NaCl@1,46.192893401015226,197
+lysis,homology,1.0,nearest_seq,<30%,2,reducing@1,56.34517766497462,197
+lysis,homology,1.0,nearest_seq,<30%,2,macro-F1,38.53001819982952,184
+lysis,homology,1.0,nearest_seq,<30%,3,class Hit@1,47.701149425287355,174
+lysis,homology,1.0,nearest_seq,<30%,3,class Hit@5,77.01149425287356,174
+lysis,homology,1.0,nearest_seq,<30%,3,class Hit@10,88.50574712643679,174
+lysis,homology,1.0,nearest_seq,<30%,3,pH@1,75.0,164
+lysis,homology,1.0,nearest_seq,<30%,3,NaCl@1,46.875,192
+lysis,homology,1.0,nearest_seq,<30%,3,reducing@1,55.729166666666664,192
+lysis,homology,1.0,nearest_seq,<30%,3,macro-F1,30.423634336677814,174
+lysis,homology,1.0,nearest_seq,<30%,4,class Hit@1,48.717948717948715,195
+lysis,homology,1.0,nearest_seq,<30%,4,class Hit@5,77.94871794871796,195
+lysis,homology,1.0,nearest_seq,<30%,4,class Hit@10,91.28205128205128,195
+lysis,homology,1.0,nearest_seq,<30%,4,pH@1,79.38144329896907,194
+lysis,homology,1.0,nearest_seq,<30%,4,NaCl@1,47.906976744186046,215
+lysis,homology,1.0,nearest_seq,<30%,4,reducing@1,60.93023255813953,215
+lysis,homology,1.0,nearest_seq,<30%,4,macro-F1,22.508482508482512,195
+lysis,homology,1.0,nearest_seq,all,0,class Hit@1,50.29239766081871,171
+lysis,homology,1.0,nearest_seq,all,0,class Hit@5,82.45614035087719,171
+lysis,homology,1.0,nearest_seq,all,0,class Hit@10,88.88888888888889,171
+lysis,homology,1.0,nearest_seq,all,0,pH@1,79.3103448275862,174
+lysis,homology,1.0,nearest_seq,all,0,NaCl@1,48.38709677419355,186
+lysis,homology,1.0,nearest_seq,all,0,reducing@1,52.1505376344086,186
+lysis,homology,1.0,nearest_seq,all,0,macro-F1,49.687263850145094,171
+lysis,homology,1.0,nearest_seq,all,1,class Hit@1,47.486033519553075,358
+lysis,homology,1.0,nearest_seq,all,1,class Hit@5,78.49162011173185,358
+lysis,homology,1.0,nearest_seq,all,1,class Hit@10,91.89944134078212,358
+lysis,homology,1.0,nearest_seq,all,1,pH@1,76.0,350
+lysis,homology,1.0,nearest_seq,all,1,NaCl@1,49.622166246851386,397
+lysis,homology,1.0,nearest_seq,all,1,reducing@1,58.18639798488665,397
+lysis,homology,1.0,nearest_seq,all,1,macro-F1,22.478699216196468,358
+lysis,homology,1.0,nearest_seq,all,2,class Hit@1,45.65217391304348,184
+lysis,homology,1.0,nearest_seq,all,2,class Hit@5,79.34782608695652,184
+lysis,homology,1.0,nearest_seq,all,2,class Hit@10,90.76086956521739,184
+lysis,homology,1.0,nearest_seq,all,2,pH@1,81.71428571428572,175
+lysis,homology,1.0,nearest_seq,all,2,NaCl@1,46.192893401015226,197
+lysis,homology,1.0,nearest_seq,all,2,reducing@1,56.34517766497462,197
+lysis,homology,1.0,nearest_seq,all,2,macro-F1,38.53001819982952,184
+lysis,homology,1.0,nearest_seq,all,3,class Hit@1,47.701149425287355,174
+lysis,homology,1.0,nearest_seq,all,3,class Hit@5,77.01149425287356,174
+lysis,homology,1.0,nearest_seq,all,3,class Hit@10,88.50574712643679,174
+lysis,homology,1.0,nearest_seq,all,3,pH@1,75.0,164
+lysis,homology,1.0,nearest_seq,all,3,NaCl@1,46.875,192
+lysis,homology,1.0,nearest_seq,all,3,reducing@1,55.729166666666664,192
+lysis,homology,1.0,nearest_seq,all,3,macro-F1,30.423634336677814,174
+lysis,homology,1.0,nearest_seq,all,4,class Hit@1,48.717948717948715,195
+lysis,homology,1.0,nearest_seq,all,4,class Hit@5,77.94871794871796,195
+lysis,homology,1.0,nearest_seq,all,4,class Hit@10,91.28205128205128,195
+lysis,homology,1.0,nearest_seq,all,4,pH@1,79.38144329896907,194
+lysis,homology,1.0,nearest_seq,all,4,NaCl@1,47.906976744186046,215
+lysis,homology,1.0,nearest_seq,all,4,reducing@1,60.93023255813953,215
+lysis,homology,1.0,nearest_seq,all,4,macro-F1,22.508482508482512,195
+lysis,homology,1.0,random,<30%,0,class Hit@1,43.45029239766082,171
+lysis,homology,1.0,random,<30%,0,class Hit@5,86.66666666666666,171
+lysis,homology,1.0,random,<30%,0,class Hit@10,95.02923976608187,171
+lysis,homology,1.0,random,<30%,0,pH@1,77.52873563218394,174
+lysis,homology,1.0,random,<30%,0,NaCl@1,43.118279569892465,186
+lysis,homology,1.0,random,<30%,0,reducing@1,53.70967741935484,186
+lysis,homology,1.0,random,<30%,0,macro-F1,23.683241618160267,171
+lysis,homology,1.0,random,<30%,1,class Hit@1,43.15642458100559,358
+lysis,homology,1.0,random,<30%,1,class Hit@5,85.16759776536313,358
+lysis,homology,1.0,random,<30%,1,class Hit@10,93.15642458100558,358
+lysis,homology,1.0,random,<30%,1,pH@1,74.60000000000001,350
+lysis,homology,1.0,random,<30%,1,NaCl@1,40.20151133501259,397
+lysis,homology,1.0,random,<30%,1,reducing@1,52.29219143576827,397
+lysis,homology,1.0,random,<30%,1,macro-F1,19.76540499980594,358
+lysis,homology,1.0,random,<30%,2,class Hit@1,41.79347826086957,184
+lysis,homology,1.0,random,<30%,2,class Hit@5,85.6521739130435,184
+lysis,homology,1.0,random,<30%,2,class Hit@10,94.02173913043478,184
+lysis,homology,1.0,random,<30%,2,pH@1,77.48571428571428,175
+lysis,homology,1.0,random,<30%,2,NaCl@1,39.99999999999999,197
+lysis,homology,1.0,random,<30%,2,reducing@1,50.20304568527919,197
+lysis,homology,1.0,random,<30%,2,macro-F1,24.46281440793503,184
+lysis,homology,1.0,random,<30%,3,class Hit@1,43.79310344827587,174
+lysis,homology,1.0,random,<30%,3,class Hit@5,83.44827586206895,174
+lysis,homology,1.0,random,<30%,3,class Hit@10,93.10344827586206,174
+lysis,homology,1.0,random,<30%,3,pH@1,73.41463414634146,164
+lysis,homology,1.0,random,<30%,3,NaCl@1,39.21875,192
+lysis,homology,1.0,random,<30%,3,reducing@1,52.70833333333334,192
+lysis,homology,1.0,random,<30%,3,macro-F1,30.833658961796267,174
+lysis,homology,1.0,random,<30%,4,class Hit@1,44.25641025641025,195
+lysis,homology,1.0,random,<30%,4,class Hit@5,87.33333333333334,195
+lysis,homology,1.0,random,<30%,4,class Hit@10,94.1025641025641,195
+lysis,homology,1.0,random,<30%,4,pH@1,77.26804123711341,194
+lysis,homology,1.0,random,<30%,4,NaCl@1,39.76744186046511,215
+lysis,homology,1.0,random,<30%,4,reducing@1,53.39534883720931,215
+lysis,homology,1.0,random,<30%,4,macro-F1,17.549603174603174,195
+lysis,homology,1.0,random,all,0,class Hit@1,43.45029239766082,171
+lysis,homology,1.0,random,all,0,class Hit@5,86.66666666666666,171
+lysis,homology,1.0,random,all,0,class Hit@10,95.02923976608187,171
+lysis,homology,1.0,random,all,0,pH@1,77.52873563218394,174
+lysis,homology,1.0,random,all,0,NaCl@1,43.118279569892465,186
+lysis,homology,1.0,random,all,0,reducing@1,53.70967741935484,186
+lysis,homology,1.0,random,all,0,macro-F1,23.683241618160267,171
+lysis,homology,1.0,random,all,1,class Hit@1,43.15642458100559,358
+lysis,homology,1.0,random,all,1,class Hit@5,85.16759776536313,358
+lysis,homology,1.0,random,all,1,class Hit@10,93.15642458100558,358
+lysis,homology,1.0,random,all,1,pH@1,74.60000000000001,350
+lysis,homology,1.0,random,all,1,NaCl@1,40.20151133501259,397
+lysis,homology,1.0,random,all,1,reducing@1,52.29219143576827,397
+lysis,homology,1.0,random,all,1,macro-F1,19.76540499980594,358
+lysis,homology,1.0,random,all,2,class Hit@1,41.79347826086957,184
+lysis,homology,1.0,random,all,2,class Hit@5,85.6521739130435,184
+lysis,homology,1.0,random,all,2,class Hit@10,94.02173913043478,184
+lysis,homology,1.0,random,all,2,pH@1,77.48571428571428,175
+lysis,homology,1.0,random,all,2,NaCl@1,39.99999999999999,197
+lysis,homology,1.0,random,all,2,reducing@1,50.20304568527919,197
+lysis,homology,1.0,random,all,2,macro-F1,24.46281440793503,184
+lysis,homology,1.0,random,all,3,class Hit@1,43.79310344827587,174
+lysis,homology,1.0,random,all,3,class Hit@5,83.44827586206895,174
+lysis,homology,1.0,random,all,3,class Hit@10,93.10344827586206,174
+lysis,homology,1.0,random,all,3,pH@1,73.41463414634146,164
+lysis,homology,1.0,random,all,3,NaCl@1,39.21875,192
+lysis,homology,1.0,random,all,3,reducing@1,52.70833333333334,192
+lysis,homology,1.0,random,all,3,macro-F1,30.833658961796267,174
+lysis,homology,1.0,random,all,4,class Hit@1,44.25641025641025,195
+lysis,homology,1.0,random,all,4,class Hit@5,87.33333333333334,195
+lysis,homology,1.0,random,all,4,class Hit@10,94.1025641025641,195
+lysis,homology,1.0,random,all,4,pH@1,77.26804123711341,194
+lysis,homology,1.0,random,all,4,NaCl@1,39.76744186046511,215
+lysis,homology,1.0,random,all,4,reducing@1,53.39534883720931,215
+lysis,homology,1.0,random,all,4,macro-F1,17.549603174603174,195
+lysis,homology,1.0,supervised,<30%,0,class Hit@1,47.368421052631575,171
+lysis,homology,1.0,supervised,<30%,0,class Hit@5,47.368421052631575,171
+lysis,homology,1.0,supervised,<30%,0,class Hit@10,47.368421052631575,171
+lysis,homology,1.0,supervised,<30%,0,pH@1,74.13793103448276,174
+lysis,homology,1.0,supervised,<30%,0,NaCl@1,48.924731182795696,186
+lysis,homology,1.0,supervised,<30%,0,reducing@1,51.075268817204304,186
+lysis,homology,1.0,supervised,<30%,0,macro-F1,40.43498150058498,171
+lysis,homology,1.0,supervised,<30%,1,class Hit@1,41.899441340782126,358
+lysis,homology,1.0,supervised,<30%,1,class Hit@5,41.899441340782126,358
+lysis,homology,1.0,supervised,<30%,1,class Hit@10,42.17877094972067,358
+lysis,homology,1.0,supervised,<30%,1,pH@1,71.71428571428572,350
+lysis,homology,1.0,supervised,<30%,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,supervised,<30%,1,reducing@1,46.34760705289673,397
+lysis,homology,1.0,supervised,<30%,1,macro-F1,28.88724418857033,358
+lysis,homology,1.0,supervised,<30%,2,class Hit@1,48.369565217391305,184
+lysis,homology,1.0,supervised,<30%,2,class Hit@5,48.369565217391305,184
+lysis,homology,1.0,supervised,<30%,2,class Hit@10,48.369565217391305,184
+lysis,homology,1.0,supervised,<30%,2,pH@1,76.0,175
+lysis,homology,1.0,supervised,<30%,2,NaCl@1,51.26903553299492,197
+lysis,homology,1.0,supervised,<30%,2,reducing@1,48.73096446700508,197
+lysis,homology,1.0,supervised,<30%,2,macro-F1,38.873500063155234,184
+lysis,homology,1.0,supervised,<30%,3,class Hit@1,37.93103448275862,174
+lysis,homology,1.0,supervised,<30%,3,class Hit@5,37.93103448275862,174
+lysis,homology,1.0,supervised,<30%,3,class Hit@10,37.93103448275862,174
+lysis,homology,1.0,supervised,<30%,3,pH@1,70.73170731707317,164
+lysis,homology,1.0,supervised,<30%,3,NaCl@1,47.91666666666667,192
+lysis,homology,1.0,supervised,<30%,3,reducing@1,53.645833333333336,192
+lysis,homology,1.0,supervised,<30%,3,macro-F1,26.494741351128948,174
+lysis,homology,1.0,supervised,<30%,4,class Hit@1,45.12820512820513,195
+lysis,homology,1.0,supervised,<30%,4,class Hit@5,45.12820512820513,195
+lysis,homology,1.0,supervised,<30%,4,class Hit@10,45.12820512820513,195
+lysis,homology,1.0,supervised,<30%,4,pH@1,75.25773195876289,194
+lysis,homology,1.0,supervised,<30%,4,NaCl@1,45.11627906976744,215
+lysis,homology,1.0,supervised,<30%,4,reducing@1,61.395348837209305,215
+lysis,homology,1.0,supervised,<30%,4,macro-F1,21.335923490735205,195
+lysis,homology,1.0,supervised,all,0,class Hit@1,47.368421052631575,171
+lysis,homology,1.0,supervised,all,0,class Hit@5,47.368421052631575,171
+lysis,homology,1.0,supervised,all,0,class Hit@10,47.368421052631575,171
+lysis,homology,1.0,supervised,all,0,pH@1,74.13793103448276,174
+lysis,homology,1.0,supervised,all,0,NaCl@1,48.924731182795696,186
+lysis,homology,1.0,supervised,all,0,reducing@1,51.075268817204304,186
+lysis,homology,1.0,supervised,all,0,macro-F1,40.43498150058498,171
+lysis,homology,1.0,supervised,all,1,class Hit@1,41.899441340782126,358
+lysis,homology,1.0,supervised,all,1,class Hit@5,41.899441340782126,358
+lysis,homology,1.0,supervised,all,1,class Hit@10,42.17877094972067,358
+lysis,homology,1.0,supervised,all,1,pH@1,71.71428571428572,350
+lysis,homology,1.0,supervised,all,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,supervised,all,1,reducing@1,46.34760705289673,397
+lysis,homology,1.0,supervised,all,1,macro-F1,28.88724418857033,358
+lysis,homology,1.0,supervised,all,2,class Hit@1,48.369565217391305,184
+lysis,homology,1.0,supervised,all,2,class Hit@5,48.369565217391305,184
+lysis,homology,1.0,supervised,all,2,class Hit@10,48.369565217391305,184
+lysis,homology,1.0,supervised,all,2,pH@1,76.0,175
+lysis,homology,1.0,supervised,all,2,NaCl@1,51.26903553299492,197
+lysis,homology,1.0,supervised,all,2,reducing@1,48.73096446700508,197
+lysis,homology,1.0,supervised,all,2,macro-F1,38.873500063155234,184
+lysis,homology,1.0,supervised,all,3,class Hit@1,37.93103448275862,174
+lysis,homology,1.0,supervised,all,3,class Hit@5,37.93103448275862,174
+lysis,homology,1.0,supervised,all,3,class Hit@10,37.93103448275862,174
+lysis,homology,1.0,supervised,all,3,pH@1,70.73170731707317,164
+lysis,homology,1.0,supervised,all,3,NaCl@1,47.91666666666667,192
+lysis,homology,1.0,supervised,all,3,reducing@1,53.645833333333336,192
+lysis,homology,1.0,supervised,all,3,macro-F1,26.494741351128948,174
+lysis,homology,1.0,supervised,all,4,class Hit@1,45.12820512820513,195
+lysis,homology,1.0,supervised,all,4,class Hit@5,45.12820512820513,195
+lysis,homology,1.0,supervised,all,4,class Hit@10,45.12820512820513,195
+lysis,homology,1.0,supervised,all,4,pH@1,75.25773195876289,194
+lysis,homology,1.0,supervised,all,4,NaCl@1,45.11627906976744,215
+lysis,homology,1.0,supervised,all,4,reducing@1,61.395348837209305,215
+lysis,homology,1.0,supervised,all,4,macro-F1,21.335923490735205,195
+lysis,homology,1.0,supervised_unbalanced,<30%,0,class Hit@1,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,<30%,0,class Hit@5,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,<30%,0,class Hit@10,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,<30%,0,pH@1,78.16091954022988,174
+lysis,homology,1.0,supervised_unbalanced,<30%,0,NaCl@1,44.623655913978496,186
+lysis,homology,1.0,supervised_unbalanced,<30%,0,reducing@1,56.98924731182796,186
+lysis,homology,1.0,supervised_unbalanced,<30%,0,macro-F1,22.650547445255476,171
+lysis,homology,1.0,supervised_unbalanced,<30%,1,class Hit@1,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,<30%,1,class Hit@5,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,<30%,1,class Hit@10,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,<30%,1,pH@1,77.42857142857143,350
+lysis,homology,1.0,supervised_unbalanced,<30%,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,supervised_unbalanced,<30%,1,reducing@1,58.69017632241813,397
+lysis,homology,1.0,supervised_unbalanced,<30%,1,macro-F1,18.40893884651412,358
+lysis,homology,1.0,supervised_unbalanced,<30%,2,class Hit@1,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,<30%,2,class Hit@5,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,<30%,2,class Hit@10,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,<30%,2,pH@1,82.85714285714286,175
+lysis,homology,1.0,supervised_unbalanced,<30%,2,NaCl@1,45.17766497461929,197
+lysis,homology,1.0,supervised_unbalanced,<30%,2,reducing@1,53.299492385786806,197
+lysis,homology,1.0,supervised_unbalanced,<30%,2,macro-F1,15.761589403973511,184
+lysis,homology,1.0,supervised_unbalanced,<30%,3,class Hit@1,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,<30%,3,class Hit@5,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,<30%,3,class Hit@10,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,<30%,3,pH@1,79.8780487804878,164
+lysis,homology,1.0,supervised_unbalanced,<30%,3,NaCl@1,40.10416666666667,192
+lysis,homology,1.0,supervised_unbalanced,<30%,3,reducing@1,54.6875,192
+lysis,homology,1.0,supervised_unbalanced,<30%,3,macro-F1,20.68265068265068,174
+lysis,homology,1.0,supervised_unbalanced,<30%,4,class Hit@1,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,<30%,4,class Hit@5,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,<30%,4,class Hit@10,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,<30%,4,pH@1,80.9278350515464,194
+lysis,homology,1.0,supervised_unbalanced,<30%,4,NaCl@1,44.18604651162791,215
+lysis,homology,1.0,supervised_unbalanced,<30%,4,reducing@1,57.20930232558139,215
+lysis,homology,1.0,supervised_unbalanced,<30%,4,macro-F1,16.506024096385545,195
+lysis,homology,1.0,supervised_unbalanced,all,0,class Hit@1,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,all,0,class Hit@5,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,all,0,class Hit@10,64.32748538011695,171
+lysis,homology,1.0,supervised_unbalanced,all,0,pH@1,78.16091954022988,174
+lysis,homology,1.0,supervised_unbalanced,all,0,NaCl@1,44.623655913978496,186
+lysis,homology,1.0,supervised_unbalanced,all,0,reducing@1,56.98924731182796,186
+lysis,homology,1.0,supervised_unbalanced,all,0,macro-F1,22.650547445255476,171
+lysis,homology,1.0,supervised_unbalanced,all,1,class Hit@1,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,all,1,class Hit@5,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,all,1,class Hit@10,62.849162011173185,358
+lysis,homology,1.0,supervised_unbalanced,all,1,pH@1,77.42857142857143,350
+lysis,homology,1.0,supervised_unbalanced,all,1,NaCl@1,45.08816120906801,397
+lysis,homology,1.0,supervised_unbalanced,all,1,reducing@1,58.69017632241813,397
+lysis,homology,1.0,supervised_unbalanced,all,1,macro-F1,18.40893884651412,358
+lysis,homology,1.0,supervised_unbalanced,all,2,class Hit@1,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,all,2,class Hit@5,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,all,2,class Hit@10,64.67391304347827,184
+lysis,homology,1.0,supervised_unbalanced,all,2,pH@1,82.85714285714286,175
+lysis,homology,1.0,supervised_unbalanced,all,2,NaCl@1,45.17766497461929,197
+lysis,homology,1.0,supervised_unbalanced,all,2,reducing@1,53.299492385786806,197
+lysis,homology,1.0,supervised_unbalanced,all,2,macro-F1,15.761589403973511,184
+lysis,homology,1.0,supervised_unbalanced,all,3,class Hit@1,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,all,3,class Hit@5,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,all,3,class Hit@10,60.3448275862069,174
+lysis,homology,1.0,supervised_unbalanced,all,3,pH@1,79.8780487804878,164
+lysis,homology,1.0,supervised_unbalanced,all,3,NaCl@1,40.10416666666667,192
+lysis,homology,1.0,supervised_unbalanced,all,3,reducing@1,54.6875,192
+lysis,homology,1.0,supervised_unbalanced,all,3,macro-F1,20.68265068265068,174
+lysis,homology,1.0,supervised_unbalanced,all,4,class Hit@1,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,all,4,class Hit@5,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,all,4,class Hit@10,70.25641025641025,195
+lysis,homology,1.0,supervised_unbalanced,all,4,pH@1,80.9278350515464,194
+lysis,homology,1.0,supervised_unbalanced,all,4,NaCl@1,44.18604651162791,215
+lysis,homology,1.0,supervised_unbalanced,all,4,reducing@1,57.20930232558139,215
+lysis,homology,1.0,supervised_unbalanced,all,4,macro-F1,16.506024096385545,195

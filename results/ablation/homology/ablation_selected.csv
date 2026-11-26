@@ -1,0 +1,446 @@
+split,seed,target,method,family,params,tau,margin,inner_acc,inner_f1,inner_base,inner_base_acc,meets_constraint
+homology,0,desalting_method,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",1.0,0.5,48.10659186535764,21.017505239157828,L1,47.896213183730715,True
+homology,0,desalting_method,L3_lr,lr,"{""C"": 0.1}",0.0,0.0,44.95091164095372,23.078862360719423,L1,47.896213183730715,False
+homology,0,desalting_method,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.0,0.0,44.81065918653576,20.574382337709594,L1,47.896213183730715,False
+homology,0,desalting_method,L3_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.213183730715286,20.62054164028458,L1,47.896213183730715,False
+homology,0,desalting_method,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.1,0.5,47.896213183730715,15.927341267067177,L1,47.896213183730715,True
+homology,0,desalting_method,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,46.84431977559607,16.135454435057163,L1,47.896213183730715,False
+homology,0,desalting_method,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,42.56661991584853,19.864333283943562,L1,47.896213183730715,False
+homology,0,desalting_method,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.7,0.4,47.896213183730715,20.8009166446786,L1,47.896213183730715,True
+homology,0,desalting_method,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,44.88078541374474,20.226898074709965,L1,47.896213183730715,False
+homology,0,desalting_method,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,46.07293127629733,20.592629959785487,L1,47.896213183730715,False
+homology,0,desalting_method,L5_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.213183730715286,20.62054164028458,L1,47.896213183730715,False
+homology,2,lysis_buffer,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.4,0.3,63.89099167297502,20.88860671253693,L0,63.66389099167298,True
+homology,2,lysis_buffer,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,56.24526873580621,19.408770949425218,L0,63.66389099167298,False
+homology,2,lysis_buffer,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,62.37698713096139,21.600666962677145,L0,63.66389099167298,False
+homology,2,lysis_buffer,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,63.361090083270255,17.69832997475274,L0,63.66389099167298,False
+homology,2,lysis_buffer,L4,lr,"{""C"": 0.1}",0.3,0.4,63.66389099167298,15.566867191115225,L0,63.66389099167298,True
+homology,2,lysis_buffer,L4_lr,lr,"{""C"": 0.01}",0.1,0.0,63.20968962906889,15.61404745953951,L0,63.66389099167298,False
+homology,2,lysis_buffer,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,57.15367146101439,18.28852589865161,L0,63.66389099167298,False
+homology,2,lysis_buffer,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.9,0.4,63.89099167297502,22.279260255579327,L0,63.66389099167298,True
+homology,2,lysis_buffer,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,57.38077214231643,20.449277868810377,L0,63.66389099167298,False
+homology,2,lysis_buffer,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,63.13398940196821,21.47011497670168,L0,63.66389099167298,False
+homology,2,lysis_buffer,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,63.361090083270255,17.69832997475274,L0,63.66389099167298,False
+homology,2,reducing_agent,L3,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,67.23087339201084,26.041398830385777,L0,67.23087339201084,True
+homology,2,reducing_agent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,67.02775897088694,22.833441177556985,L0,67.23087339201084,False
+homology,2,reducing_agent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.48612051455653,23.7958583409352,L0,67.23087339201084,False
+homology,2,reducing_agent,L3_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,67.23087339201084,26.041398830385777,L0,67.23087339201084,True
+homology,2,reducing_agent,L4,lr,"{""C"": 10}",0.1,0.2,67.23087339201084,25.059053256679093,L0,67.23087339201084,True
+homology,2,reducing_agent,L4_lr,lr,"{""C"": 0.1}",0.1,0.0,67.43398781313473,22.448608053126982,L0,67.23087339201084,True
+homology,2,reducing_agent,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,65.19972918077184,24.33897225443568,L0,67.23087339201084,False
+homology,2,reducing_agent,L5,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,67.23087339201084,26.041398830385777,L0,67.23087339201084,True
+homology,2,reducing_agent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,66.62153012863912,22.51713866618173,L0,67.23087339201084,False
+homology,2,reducing_agent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.82464454976304,25.24022280272283,L0,67.23087339201084,False
+homology,2,reducing_agent,L5_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,67.23087339201084,26.041398830385777,L0,67.23087339201084,True
+homology,2,nacl_bin,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.15,56.12728503723764,42.181811218760274,L1,55.04400812457685,True
+homology,2,nacl_bin,L3_lr,lr,"{""C"": 0.1}",0.1,0.0,53.68991198375085,36.390142754780136,L1,55.04400812457685,False
+homology,2,nacl_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.5,0.0,55.45023696682464,40.071907620120854,L1,55.04400812457685,True
+homology,2,nacl_bin,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,51.32024373730535,35.21501924683329,L1,55.04400812457685,False
+homology,2,nacl_bin,L4,lr,"{""C"": 1}",0.0,0.2,55.04400812457685,36.31918542569228,L1,55.04400812457685,True
+homology,2,nacl_bin,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,54.77318889641164,33.07604364001621,L1,55.04400812457685,False
+homology,2,nacl_bin,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.2,0.0,50.77860528097495,34.432199272946704,L1,55.04400812457685,False
+homology,2,nacl_bin,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",1.0,0.2,55.38253215978335,41.9424932655606,L1,55.04400812457685,True
+homology,2,nacl_bin,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,52.94515910629654,33.80049154630631,L1,55.04400812457685,False
+homology,2,nacl_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.8,0.0,55.04400812457685,40.61376896162317,L1,55.04400812457685,True
+homology,2,nacl_bin,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,51.32024373730535,35.21501924683329,L1,55.04400812457685,False
+homology,2,ph_bin,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",1.0,0.2,58.92857142857143,38.99039338945073,L0,58.307453416149066,True
+homology,2,ph_bin,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,54.7360248447205,35.55531424198236,L0,58.307453416149066,False
+homology,2,ph_bin,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.7,0.0,58.307453416149066,37.473000019816496,L0,58.307453416149066,True
+homology,2,ph_bin,L3_knn,knn,"{""alpha"": 5, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,59.54968944099379,38.920074188565266,L0,58.307453416149066,True
+homology,2,ph_bin,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.6,0.4,58.307453416149066,31.28872366790582,L0,58.307453416149066,True
+homology,2,ph_bin,L4_lr,lr,"{""C"": 0.1}",0.0,0.0,57.453416149068325,36.330293819655516,L0,58.307453416149066,False
+homology,2,ph_bin,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,55.66770186335403,36.03768844111693,L0,58.307453416149066,False
+homology,2,ph_bin,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.6,0.1,58.307453416149066,40.64533568832881,L0,58.307453416149066,True
+homology,2,ph_bin,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,54.891304347826086,35.5343157087197,L0,58.307453416149066,False
+homology,2,ph_bin,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,58.07453416149069,36.741509680450044,L0,58.307453416149066,False
+homology,2,ph_bin,L5_knn,knn,"{""alpha"": 5, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,59.54968944099379,38.920074188565266,L0,58.307453416149066,True
+homology,2,lysis_detergent,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.8,0.75,82.32904536222073,11.705930018983182,L0,82.32904536222073,True
+homology,2,lysis_detergent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,82.32904536222073,9.69387501552988,L0,82.32904536222073,True
+homology,2,lysis_detergent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,82.46445497630332,11.656247475246193,L0,82.32904536222073,True
+homology,2,lysis_detergent,L3_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,82.05822613405552,10.922771182803286,L0,82.32904536222073,False
+homology,2,lysis_detergent,L4,lr,"{""C"": 0.01}",0.3,0.05,82.39675016926202,9.313177528790913,L0,82.32904536222073,True
+homology,2,lysis_detergent,L4_lr,lr,"{""C"": 0.01}",0.1,0.0,82.39675016926202,9.177032477181065,L0,82.32904536222073,True
+homology,2,lysis_detergent,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,81.04265402843602,12.717535918097884,L0,82.32904536222073,False
+homology,2,lysis_detergent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.3,0.4,82.39675016926202,11.502033264594216,L0,82.32904536222073,True
+homology,2,lysis_detergent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,82.05822613405552,9.412299664554604,L0,82.32904536222073,False
+homology,2,lysis_detergent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.2,0.0,82.12593094109681,10.657000959826371,L0,82.32904536222073,False
+homology,2,lysis_detergent,L5_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,82.05822613405552,10.922771182803286,L0,82.32904536222073,False
+homology,3,lysis_buffer,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.7,0.5,64.4411102775694,25.611549295475655,L0,64.4411102775694,True
+homology,3,lysis_buffer,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,61.66541635408852,19.962473867130797,L0,64.4411102775694,False
+homology,3,lysis_buffer,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,63.69092273068267,23.154883474491044,L0,64.4411102775694,False
+homology,3,lysis_buffer,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,63.540885221305324,16.977302709784627,L0,64.4411102775694,False
+homology,3,lysis_buffer,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.5,0.75,64.4411102775694,18.870261052079236,L0,64.4411102775694,True
+homology,3,lysis_buffer,L4_lr,lr,"{""C"": 0.01}",0.2,0.0,64.29107276819205,16.04392737410387,L0,64.4411102775694,False
+homology,3,lysis_buffer,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,61.44036009002251,21.989856986617482,L0,64.4411102775694,False
+homology,3,lysis_buffer,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.9,0.5,64.4411102775694,26.212040653075775,L0,64.4411102775694,True
+homology,3,lysis_buffer,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,61.9654913728432,18.94840162378672,L0,64.4411102775694,False
+homology,3,lysis_buffer,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,63.465866466616646,20.50649270408075,L0,64.4411102775694,False
+homology,3,lysis_buffer,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,63.540885221305324,16.977302709784627,L0,64.4411102775694,False
+homology,3,reducing_agent,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.2,0.2,66.77897574123989,27.198347882384983,L0,66.71159029649596,True
+homology,3,reducing_agent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,66.0377358490566,24.01055058620695,L0,66.71159029649596,False
+homology,3,reducing_agent,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.77897574123989,26.41208658469674,L0,66.71159029649596,True
+homology,3,reducing_agent,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,66.30727762803235,21.639561751626996,L0,66.71159029649596,False
+homology,3,reducing_agent,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.1,0.4,66.77897574123989,22.518308875769353,L0,66.71159029649596,True
+homology,3,reducing_agent,L4_lr,lr,"{""C"": 0.1}",0.0,0.0,66.84636118598382,21.310714335987242,L0,66.71159029649596,True
+homology,3,reducing_agent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,64.15094339622641,24.47424282383977,L0,66.71159029649596,False
+homology,3,reducing_agent,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.4,0.2,66.77897574123989,28.42912086613756,L0,66.71159029649596,True
+homology,3,reducing_agent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,66.10512129380054,25.611737989069272,L0,66.71159029649596,False
+homology,3,reducing_agent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.50943396226415,26.97216134074888,L0,66.71159029649596,False
+homology,3,reducing_agent,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,66.30727762803235,21.639561751626996,L0,66.71159029649596,False
+homology,3,nacl_bin,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",1.0,0.1,53.36927223719676,39.74619190546911,L1,52.96495956873315,True
+homology,3,nacl_bin,L3_lr,lr,"{""C"": 0.1}",0.2,0.0,52.088948787061994,34.88023622707881,L1,52.96495956873315,False
+homology,3,nacl_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.6,0.0,53.23450134770889,38.00356752857137,L1,52.96495956873315,True
+homology,3,nacl_bin,L3_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,52.088948787061994,35.84223160575127,L1,52.96495956873315,False
+homology,3,nacl_bin,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.8,0.4,53.03234501347709,38.691747048937316,L1,52.96495956873315,True
+homology,3,nacl_bin,L4_lr,lr,"{""C"": 0.01}",0.3,0.0,52.62803234501347,33.372816173105115,L1,52.96495956873315,False
+homology,3,nacl_bin,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.3,0.0,51.21293800539084,35.8147422517627,L1,52.96495956873315,False
+homology,3,nacl_bin,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.2,53.03234501347709,39.19712877129099,L1,52.96495956873315,True
+homology,3,nacl_bin,L5_lr,lr,"{""C"": 0.1}",0.3,0.0,52.56064690026954,37.073283052533704,L1,52.96495956873315,False
+homology,3,nacl_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,52.2911051212938,35.431562862801336,L1,52.96495956873315,False
+homology,3,nacl_bin,L5_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,52.088948787061994,35.84223160575127,L1,52.96495956873315,False
+homology,3,ph_bin,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.8,0.3,58.39753466872111,38.04227571436583,L0,58.24345146379045,True
+homology,3,ph_bin,L3_lr,lr,"{""C"": 0.01}",0.2,0.0,56.779661016949156,37.25437203698074,L0,58.24345146379045,False
+homology,3,ph_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.4,0.0,58.24345146379045,37.817952625442345,L0,58.24345146379045,True
+homology,3,ph_bin,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,57.93528505392912,36.97794438261843,L0,58.24345146379045,False
+homology,3,ph_bin,L4,lr,"{""C"": 10}",0.2,0.0,58.55161787365177,38.44098790886335,L0,58.24345146379045,True
+homology,3,ph_bin,L4_lr,lr,"{""C"": 10}",0.2,0.0,58.55161787365177,38.44098790886335,L0,58.24345146379045,True
+homology,3,ph_bin,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.4,0.0,54.16024653312789,35.86023718587299,L0,58.24345146379045,False
+homology,3,ph_bin,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.6,0.15,58.32049306625577,37.39740210024448,L0,58.24345146379045,True
+homology,3,ph_bin,L5_lr,lr,"{""C"": 0.01}",0.1,0.0,56.70261941448382,37.17710959519764,L0,58.24345146379045,False
+homology,3,ph_bin,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.2,0.0,57.781201848998464,37.86172250715485,L0,58.24345146379045,False
+homology,3,ph_bin,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,57.93528505392912,36.97794438261843,L0,58.24345146379045,False
+homology,3,lysis_detergent,L3,lr,"{""C"": 0.1}",0.3,0.5,82.81671159029649,11.251760876512847,L0,82.68194070080862,True
+homology,3,lysis_detergent,L3_lr,lr,"{""C"": 0.01}",0.1,0.0,82.47978436657682,9.58735785553542,L0,82.68194070080862,False
+homology,3,lysis_detergent,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.3,0.0,81.8733153638814,12.18584761479548,L0,82.68194070080862,False
+homology,3,lysis_detergent,L3_knn,knn,"{""alpha"": 5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,82.27762803234502,9.456632873660276,L0,82.68194070080862,False
+homology,3,lysis_detergent,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.8,0.75,82.68194070080862,16.21846393600866,L0,82.68194070080862,True
+homology,3,lysis_detergent,L4_lr,lr,"{""C"": 0.01}",0.1,0.0,82.74932614555256,9.20460428484882,L0,82.68194070080862,True
+homology,3,lysis_detergent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,82.21024258760107,16.271905813381586,L0,82.68194070080862,False
+homology,3,lysis_detergent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.9,0.75,82.68194070080862,15.017222893196392,L0,82.68194070080862,True
+homology,3,lysis_detergent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,82.41239892183289,9.185011879312396,L0,82.68194070080862,False
+homology,3,lysis_detergent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.2,0.0,82.21024258760107,13.251626433829825,L0,82.68194070080862,False
+homology,3,lysis_detergent,L5_knn,knn,"{""alpha"": 5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,82.27762803234502,9.456632873660276,L0,82.68194070080862,False
+homology,0,lysis_buffer,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.2,0.5,63.89728096676737,17.466518952726865,L0,63.89728096676737,True
+homology,0,lysis_buffer,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,57.250755287009056,20.001425646505613,L0,63.89728096676737,False
+homology,0,lysis_buffer,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,62.2356495468278,18.232263182285813,L0,63.89728096676737,False
+homology,0,lysis_buffer,L3_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,63.21752265861027,17.824760422010062,L0,63.89728096676737,False
+homology,0,lysis_buffer,L4,lr,"{""C"": 0.01}",0.2,0.05,63.89728096676737,16.099846593589067,L0,63.89728096676737,True
+homology,0,lysis_buffer,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,63.972809667673715,15.987836145727746,L0,63.89728096676737,True
+homology,0,lysis_buffer,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,60.49848942598187,19.270381118712766,L0,63.89728096676737,False
+homology,0,lysis_buffer,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.1,0.5,63.89728096676737,18.741204455867628,L0,63.89728096676737,True
+homology,0,lysis_buffer,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,57.175226586102724,19.78411610045567,L0,63.89728096676737,False
+homology,0,lysis_buffer,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,62.160120845921455,18.97075406840507,L0,63.89728096676737,False
+homology,0,lysis_buffer,L5_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,63.21752265861027,17.824760422010062,L0,63.89728096676737,False
+homology,0,reducing_agent,L3,lr,"{""C"": 1}",0.1,0.5,67.32070365358592,22.31583765673698,L0,67.2530446549391,True
+homology,0,reducing_agent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,66.77943166441138,23.87958486016463,L0,67.2530446549391,False
+homology,0,reducing_agent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,66.37347767253044,23.76342215358556,L0,67.2530446549391,False
+homology,0,reducing_agent,L3_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,66.84709066305818,22.177735743309515,L0,67.2530446549391,False
+homology,0,reducing_agent,L4,lr,"{""C"": 0.1}",0.2,0.05,67.32070365358592,22.42237769094555,L0,67.2530446549391,True
+homology,0,reducing_agent,L4_lr,lr,"{""C"": 0.1}",0.1,0.0,67.32070365358592,22.23113252275978,L0,67.2530446549391,True
+homology,0,reducing_agent,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,65.69688768606224,23.87195484250953,L0,67.2530446549391,False
+homology,0,reducing_agent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.5,0.75,67.2530446549391,22.27563531175949,L0,67.2530446549391,True
+homology,0,reducing_agent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,66.64411366711772,24.028794303840574,L0,67.2530446549391,False
+homology,0,reducing_agent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,66.50879566982408,24.128249759062314,L0,67.2530446549391,False
+homology,0,reducing_agent,L5_knn,knn,"{""alpha"": 2, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,66.84709066305818,22.177735743309515,L0,67.2530446549391,False
+homology,0,nacl_bin,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.15,55.074424898511495,39.48064838262534,L1,53.78890392422192,True
+homology,0,nacl_bin,L3_lr,lr,"{""C"": 0.1}",0.0,0.0,53.78890392422192,34.75245492722049,L1,53.78890392422192,True
+homology,0,nacl_bin,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.6,0.0,53.78890392422192,37.244413805413515,L1,53.78890392422192,True
+homology,0,nacl_bin,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,51.3531799729364,33.82986165213395,L1,53.78890392422192,False
+homology,0,nacl_bin,L4,lr,"{""C"": 0.1}",0.7,0.05,54.05953991880919,37.28575933824716,L1,53.78890392422192,True
+homology,0,nacl_bin,L4_lr,lr,"{""C"": 1}",0.4,0.0,53.78890392422192,37.08631198550554,L1,53.78890392422192,True
+homology,0,nacl_bin,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,50.87956698240866,35.002555307552065,L1,53.78890392422192,False
+homology,0,nacl_bin,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",1.0,0.05,54.12719891745602,39.61833089145973,L1,53.78890392422192,True
+homology,0,nacl_bin,L5_lr,lr,"{""C"": 0.1}",0.1,0.0,53.99188092016238,36.22539167678477,L1,53.78890392422192,True
+homology,0,nacl_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",1.0,0.0,54.397834912043294,38.82499789985376,L1,53.78890392422192,True
+homology,0,nacl_bin,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,51.3531799729364,33.82986165213395,L1,53.78890392422192,False
+homology,0,ph_bin,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.5,0.75,60.17214397496088,39.2229748370622,L1,59.076682316118934,True
+homology,0,ph_bin,L3_lr,lr,"{""C"": 0.1}",0.0,0.0,57.90297339593115,37.88087431693989,L1,59.076682316118934,False
+homology,0,ph_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.2,0.0,58.2942097026604,38.232970597467826,L1,59.076682316118934,False
+homology,0,ph_bin,L3_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,57.90297339593115,36.29186096168879,L1,59.076682316118934,False
+homology,0,ph_bin,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.6,0.75,59.076682316118934,40.35420519787536,L1,59.076682316118934,True
+homology,0,ph_bin,L4_lr,lr,"{""C"": 10}",0.1,0.0,58.137715179968694,37.883595773483904,L1,59.076682316118934,False
+homology,0,ph_bin,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.0,0.0,52.816901408450704,34.576259453472474,L1,59.076682316118934,False
+homology,0,ph_bin,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.3,60.25039123630673,39.34479179904266,L1,59.076682316118934,True
+homology,0,ph_bin,L5_lr,lr,"{""C"": 0.01}",0.1,0.0,56.72926447574335,36.93827458449086,L1,59.076682316118934,False
+homology,0,ph_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.1,0.0,58.21596244131455,37.60340057726396,L1,59.076682316118934,False
+homology,0,ph_bin,L5_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,57.90297339593115,36.29186096168879,L1,59.076682316118934,False
+homology,0,lysis_detergent,L3,lr,"{""C"": 0.1}",0.1,0.5,82.61163734776726,9.857720714012599,L0,82.54397834912042,True
+homology,0,lysis_detergent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,82.00270635994588,9.409650657932087,L0,82.54397834912042,False
+homology,0,lysis_detergent,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.1,0.0,81.19079837618403,12.475117220017108,L0,82.54397834912042,False
+homology,0,lysis_detergent,L3_knn,knn,"{""alpha"": 2, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,82.13802435723952,9.428679400852,L0,82.54397834912042,False
+homology,0,lysis_detergent,L4,lr,"{""C"": 0.01}",0.3,0.1,82.61163734776726,9.334151973411995,L0,82.54397834912042,True
+homology,0,lysis_detergent,L4_lr,lr,"{""C"": 0.01}",0.2,0.0,82.54397834912042,9.328030544066179,L0,82.54397834912042,True
+homology,0,lysis_detergent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.1,0.0,81.3937753721245,12.192960099294412,L0,82.54397834912042,False
+homology,0,lysis_detergent,L5,lr,"{""C"": 0.01}",0.0,0.2,82.61163734776726,9.471205884444304,L0,82.54397834912042,True
+homology,0,lysis_detergent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,81.86738836265224,9.39625980940679,L0,82.54397834912042,False
+homology,0,lysis_detergent,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.2,0.0,81.19079837618403,13.270396276858614,L0,82.54397834912042,False
+homology,0,lysis_detergent,L5_knn,knn,"{""alpha"": 2, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,82.13802435723952,9.428679400852,L0,82.54397834912042,False
+homology,4,desalting_method,L3,lr,"{""C"": 10}",0.2,0.3,47.897362794012835,20.95313988837029,L0,47.897362794012835,True
+homology,4,desalting_method,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,47.82608695652174,20.758813461074148,L0,47.897362794012835,False
+homology,4,desalting_method,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,46.32929436920884,21.0386311497661,L0,47.897362794012835,False
+homology,4,desalting_method,L3_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,46.54312188168211,20.873419995590904,L0,47.897362794012835,False
+homology,4,desalting_method,L4,lr,"{""C"": 0.1}",0.2,0.15,47.897362794012835,15.584374242056755,L0,47.897362794012835,True
+homology,4,desalting_method,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,47.042052744119744,16.646251334409985,L0,47.897362794012835,False
+homology,4,desalting_method,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,45.54526015680685,21.73859214228387,L0,47.897362794012835,False
+homology,4,desalting_method,L5,lr,"{""C"": 0.1}",0.0,0.15,47.897362794012835,20.805581553645876,L0,47.897362794012835,True
+homology,4,desalting_method,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,47.61225944404847,20.37099385694599,L0,47.897362794012835,False
+homology,4,desalting_method,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,45.54526015680685,19.942577769243712,L0,47.897362794012835,False
+homology,4,desalting_method,L5_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,46.54312188168211,20.873419995590904,L0,47.897362794012835,False
+homology,3,desalting_method,L3,lr,"{""C"": 10}",0.1,0.1,47.60900140646976,26.554845299696943,L0,47.46835443037975,True
+homology,3,desalting_method,L3_lr,lr,"{""C"": 0.01}",0.3,0.0,47.46835443037975,24.56732351111336,L0,47.46835443037975,True
+homology,3,desalting_method,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,47.60900140646976,23.138741743556377,L0,47.46835443037975,True
+homology,3,desalting_method,L3_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.76511954992968,21.061073369325385,L0,47.46835443037975,False
+homology,3,desalting_method,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.4,47.53867791842475,15.554426740867418,L0,47.46835443037975,True
+homology,3,desalting_method,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,47.04641350210971,17.5213575569157,L0,47.46835443037975,False
+homology,3,desalting_method,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,44.163150492264414,20.342159623387346,L0,47.46835443037975,False
+homology,3,desalting_method,L5,lr,"{""C"": 0.01}",0.3,0.0,47.67932489451477,25.43620696131797,L0,47.46835443037975,True
+homology,3,desalting_method,L5_lr,lr,"{""C"": 0.01}",0.3,0.0,47.67932489451477,25.43620696131797,L0,47.46835443037975,True
+homology,3,desalting_method,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.1,0.0,47.46835443037975,23.293093235524825,L0,47.46835443037975,True
+homology,3,desalting_method,L5_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.76511954992968,21.061073369325385,L0,47.46835443037975,False
+homology,1,desalting_method,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.3,0.05,46.86609686609687,22.542401860741172,L0,46.794871794871796,True
+homology,1,desalting_method,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,47.64957264957265,20.1317244238676,L0,46.794871794871796,True
+homology,1,desalting_method,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.1,0.0,47.293447293447294,22.363827423111164,L0,46.794871794871796,True
+homology,1,desalting_method,L3_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.225071225071225,20.452892321205002,L0,46.794871794871796,False
+homology,1,desalting_method,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.5,0.4,47.008547008547005,21.30290322073663,L0,46.794871794871796,True
+homology,1,desalting_method,L4_lr,lr,"{""C"": 0.01}",0.2,0.0,46.65242165242166,17.884921727897535,L0,46.794871794871796,False
+homology,1,desalting_method,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,44.37321937321938,20.15713755495308,L0,46.794871794871796,False
+homology,1,desalting_method,L5,lr,"{""C"": 0.01}",0.3,0.05,46.86609686609687,21.28171325821194,L0,46.794871794871796,True
+homology,1,desalting_method,L5_lr,lr,"{""C"": 0.01}",0.1,0.0,46.93732193732193,20.373378778510222,L0,46.794871794871796,True
+homology,1,desalting_method,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,46.50997150997151,19.906635542158867,L0,46.794871794871796,False
+homology,1,desalting_method,L5_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.225071225071225,20.452892321205002,L0,46.794871794871796,False
+homology,4,lysis_buffer,L3,lr,"{""C"": 0.1}",1.0,0.75,62.623951182303585,23.81065991419214,L0,62.623951182303585,True
+homology,4,lysis_buffer,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,54.46224256292906,18.692206445302837,L0,62.623951182303585,False
+homology,4,lysis_buffer,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,60.48817696414951,21.59628754766975,L0,62.623951182303585,False
+homology,4,lysis_buffer,L3_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,61.098398169336384,16.947317155685923,L0,62.623951182303585,False
+homology,4,lysis_buffer,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.4,0.5,62.7765064836003,22.377585010892517,L0,62.623951182303585,True
+homology,4,lysis_buffer,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,62.31884057971014,16.067813086618393,L0,62.623951182303585,False
+homology,4,lysis_buffer,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,58.886346300533944,25.532532391618822,L0,62.623951182303585,False
+homology,4,lysis_buffer,L5,lr,"{""C"": 0.1}",0.9,0.75,62.623951182303585,24.814345118101834,L0,62.623951182303585,True
+homology,4,lysis_buffer,L5_lr,lr,"{""C"": 0.01}",0.1,0.0,54.46224256292906,20.62503397224304,L0,62.623951182303585,False
+homology,4,lysis_buffer,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,58.50495804729214,22.31637865493832,L0,62.623951182303585,False
+homology,4,lysis_buffer,L5_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,61.098398169336384,16.947317155685923,L0,62.623951182303585,False
+homology,4,reducing_agent,L3,lr,"{""C"": 0.01}",1.0,0.5,67.55829903978052,29.10609295480692,L1,67.55829903978052,True
+homology,4,reducing_agent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,66.52949245541838,24.216163424545446,L1,67.55829903978052,False
+homology,4,reducing_agent,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,66.59807956104252,24.252765269267197,L1,67.55829903978052,False
+homology,4,reducing_agent,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,67.62688614540467,27.283862463234666,L1,67.55829903978052,True
+homology,4,reducing_agent,L4,lr,"{""C"": 0.1}",0.7,0.3,67.76406035665295,28.088306294602095,L1,67.55829903978052,True
+homology,4,reducing_agent,L4_lr,lr,"{""C"": 0.1}",0.1,0.0,67.55829903978052,23.3229050960848,L1,67.55829903978052,True
+homology,4,reducing_agent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,64.67764060356653,24.716259837878134,L1,67.55829903978052,False
+homology,4,reducing_agent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.9,0.75,67.55829903978052,28.119791615835897,L1,67.55829903978052,True
+homology,4,reducing_agent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,66.32373113854595,24.499677599246265,L1,67.55829903978052,False
+homology,4,reducing_agent,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.94101508916323,25.30280671326528,L1,67.55829903978052,False
+homology,4,reducing_agent,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,67.62688614540467,27.283862463234666,L1,67.55829903978052,True
+homology,4,nacl_bin,L3,lr,"{""C"": 1}",0.4,0.2,53.97805212620027,37.0137677285624,L1,53.77229080932785,True
+homology,4,nacl_bin,L3_lr,lr,"{""C"": 0.01}",0.4,0.0,53.90946502057613,34.81885833418166,L1,53.77229080932785,True
+homology,4,nacl_bin,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.3,0.0,55.6241426611797,36.5290701357516,L1,53.77229080932785,True
+homology,4,nacl_bin,L3_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,52.674897119341566,35.528487106094644,L1,53.77229080932785,False
+homology,4,nacl_bin,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.75,55.144032921810705,36.7862433602606,L1,53.77229080932785,True
+homology,4,nacl_bin,L4_lr,lr,"{""C"": 0.1}",0.3,0.0,54.6639231824417,36.33170114551595,L1,53.77229080932785,True
+homology,4,nacl_bin,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,51.508916323731135,33.92481914677293,L1,53.77229080932785,False
+homology,4,nacl_bin,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.7,0.0,53.84087791495199,38.87583258529869,L1,53.77229080932785,True
+homology,4,nacl_bin,L5_lr,lr,"{""C"": 0.01}",0.4,0.0,54.11522633744856,35.183572682200904,L1,53.77229080932785,True
+homology,4,nacl_bin,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.7,0.0,53.84087791495199,38.87583258529869,L1,53.77229080932785,True
+homology,4,nacl_bin,L5_knn,knn,"{""alpha"": 0.5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,52.674897119341566,35.528487106094644,L1,53.77229080932785,False
+homology,4,ph_bin,L3,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.3,61.26482213438735,40.16118977647164,L1,60.47430830039525,True
+homology,4,ph_bin,L3_lr,lr,"{""C"": 1}",0.0,0.0,56.996047430830046,37.803803532560096,L1,60.47430830039525,False
+homology,4,ph_bin,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.3,0.0,58.418972332015805,37.8264661469877,L1,60.47430830039525,False
+homology,4,ph_bin,L3_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,60.0,39.41366711922028,L1,60.47430830039525,False
+homology,4,ph_bin,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.7,0.75,61.26482213438735,39.80275970924871,L1,60.47430830039525,True
+homology,4,ph_bin,L4_lr,lr,"{""C"": 1}",0.0,0.0,58.57707509881423,37.64478023033156,L1,60.47430830039525,False
+homology,4,ph_bin,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,57.15415019762846,37.60024334937227,L1,60.47430830039525,False
+homology,4,ph_bin,L5,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.3,61.26482213438735,40.16118977647164,L1,60.47430830039525,True
+homology,4,ph_bin,L5_lr,lr,"{""C"": 0.1}",0.0,0.0,57.23320158102767,37.818127123241055,L1,60.47430830039525,False
+homology,4,ph_bin,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,57.4703557312253,37.07981665876403,L1,60.47430830039525,False
+homology,4,ph_bin,L5_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,60.0,39.41366711922028,L1,60.47430830039525,False
+homology,4,lysis_detergent,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.3,82.3045267489712,10.570173320131056,L0,82.3045267489712,True
+homology,4,lysis_detergent,L3_lr,lr,"{""C"": 0.01}",0.1,0.0,82.3045267489712,9.322000088656413,L0,82.3045267489712,True
+homology,4,lysis_detergent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,82.03017832647463,10.646310117370165,L0,82.3045267489712,False
+homology,4,lysis_detergent,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,81.82441700960219,9.15067122310583,L0,82.3045267489712,False
+homology,4,lysis_detergent,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.75,82.37311385459533,10.335633163440896,L0,82.3045267489712,True
+homology,4,lysis_detergent,L4_lr,lr,"{""C"": 0.01}",0.2,0.0,82.3045267489712,9.322000088656413,L0,82.3045267489712,True
+homology,4,lysis_detergent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,81.06995884773663,12.644972637425466,L0,82.3045267489712,False
+homology,4,lysis_detergent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.0,0.75,82.51028806584361,9.632998209613001,L0,82.3045267489712,True
+homology,4,lysis_detergent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,82.1673525377229,9.167405470100624,L0,82.3045267489712,False
+homology,4,lysis_detergent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,82.09876543209876,9.710575139146568,L0,82.3045267489712,False
+homology,4,lysis_detergent,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,81.82441700960219,9.15067122310583,L0,82.3045267489712,False
+homology,1,elution_class,L3,knn,"{""alpha"": 2, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,66.9753086419753,22.862265207156202,L1,65.27777777777779,True
+homology,1,elution_class,L3_lr,lr,"{""C"": 0.1}",0.4,0.0,66.9753086419753,14.451543750101568,L1,65.27777777777779,True
+homology,1,elution_class,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",1.0,0.0,67.51543209876543,17.221354148749157,L1,65.27777777777779,True
+homology,1,elution_class,L3_knn,knn,"{""alpha"": 2, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,66.9753086419753,22.862265207156202,L1,65.27777777777779,True
+homology,1,elution_class,L4,lr,"{""C"": 1}",0.5,0.15,68.67283950617285,26.161028258548274,L1,65.27777777777779,True
+homology,1,elution_class,L4_lr,lr,"{""C"": 1}",0.4,0.0,68.51851851851852,25.782965413553267,L1,65.27777777777779,True
+homology,1,elution_class,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.6,0.0,65.35493827160494,19.178113692925322,L1,65.27777777777779,True
+homology,1,elution_class,L5,knn,"{""alpha"": 2, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,66.9753086419753,22.862265207156202,L1,65.27777777777779,True
+homology,1,elution_class,L5_lr,lr,"{""C"": 1}",0.2,0.0,66.74382716049382,13.756789293522726,L1,65.27777777777779,True
+homology,1,elution_class,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.7,0.0,69.98456790123457,17.571714881554083,L1,65.27777777777779,True
+homology,1,elution_class,L5_knn,knn,"{""alpha"": 2, ""k"": 5, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,66.9753086419753,22.862265207156202,L1,65.27777777777779,True
+homology,3,elution_class,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",1.0,0.5,70.39937353171496,30.624951171621117,L1,67.65857478465152,True
+homology,3,elution_class,L3_lr,lr,"{""C"": 0.1}",0.2,0.0,68.7548942834769,13.70487864069381,L1,67.65857478465152,True
+homology,3,elution_class,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.6,0.0,70.32106499608457,22.313076235944084,L1,67.65857478465152,True
+homology,3,elution_class,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,68.59827721221613,28.964108214637385,L1,67.65857478465152,True
+homology,3,elution_class,L4,lr,"{""C"": 1}",0.6,0.3,68.05011746280346,30.183375566462857,L1,67.65857478465152,True
+homology,3,elution_class,L4_lr,lr,"{""C"": 10}",0.3,0.0,67.89350039154269,25.90014589800808,L1,67.65857478465152,True
+homology,3,elution_class,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.5,0.0,67.65857478465152,21.128506579962227,L1,67.65857478465152,True
+homology,3,elution_class,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",1.0,0.75,69.92952231793265,30.786547512568607,L1,67.65857478465152,True
+homology,3,elution_class,L5_lr,lr,"{""C"": 0.1}",0.1,0.0,67.81519185591229,12.767132767243064,L1,67.65857478465152,True
+homology,3,elution_class,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.7,0.0,69.06812842599844,22.459129718750553,L1,67.65857478465152,True
+homology,3,elution_class,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,68.59827721221613,28.964108214637385,L1,67.65857478465152,True
+homology,0,elution_class,L3,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.1,68.9601250977326,24.777714780601748,L1,65.98905394839718,True
+homology,0,elution_class,L3_lr,lr,"{""C"": 0.1}",0.4,0.0,67.31821735731039,15.254403386837586,L1,65.98905394839718,True
+homology,0,elution_class,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",1.0,0.0,66.61454261141517,18.888275338922746,L1,65.98905394839718,True
+homology,0,elution_class,L3_knn,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,68.41282251759186,24.582729133817967,L1,65.98905394839718,True
+homology,0,elution_class,L4,lr,"{""C"": 1}",0.5,0.2,68.25645035183737,25.02769227963619,L1,65.98905394839718,True
+homology,0,elution_class,L4_lr,lr,"{""C"": 10}",0.3,0.0,67.08365910867865,24.227728495373402,L1,65.98905394839718,True
+homology,0,elution_class,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.5,0.0,67.70914777169665,16.989224100515372,L1,65.98905394839718,True
+homology,0,elution_class,L5,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.1,68.9601250977326,24.777714780601748,L1,65.98905394839718,True
+homology,0,elution_class,L5_lr,lr,"{""C"": 1}",0.0,0.0,66.06724003127444,14.673952829932945,L1,65.98905394839718,True
+homology,0,elution_class,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.9,0.0,68.10007818608288,19.476050254096748,L1,65.98905394839718,True
+homology,0,elution_class,L5_knn,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,68.41282251759186,24.582729133817967,L1,65.98905394839718,True
+homology,4,elution_class,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.9,0.4,71.36186770428016,26.771550961861397,L1,66.77042801556419,True
+homology,4,elution_class,L3_lr,lr,"{""C"": 1}",0.2,0.0,67.00389105058365,15.0112211320806,L1,66.77042801556419,True
+homology,4,elution_class,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",1.0,0.0,66.9260700389105,20.481027044580024,L1,66.77042801556419,True
+homology,4,elution_class,L3_knn,knn,"{""alpha"": 2, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,70.35019455252919,25.394762932588687,L1,66.77042801556419,True
+homology,4,elution_class,L4,lr,"{""C"": 1}",0.5,0.2,69.3385214007782,26.34647557696827,L1,66.77042801556419,True
+homology,4,elution_class,L4_lr,lr,"{""C"": 10}",0.2,0.0,69.57198443579766,24.048102621540256,L1,66.77042801556419,True
+homology,4,elution_class,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.0,67.47081712062257,20.594946695654347,L1,66.77042801556419,True
+homology,4,elution_class,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.9,0.5,71.43968871595331,26.320263333783366,L1,66.77042801556419,True
+homology,4,elution_class,L5_lr,lr,"{""C"": 0.1}",0.4,0.0,68.09338521400778,16.7054315382033,L1,66.77042801556419,True
+homology,4,elution_class,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.8,0.0,69.64980544747081,19.973500720285482,L1,66.77042801556419,True
+homology,4,elution_class,L5_knn,knn,"{""alpha"": 2, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,70.35019455252919,25.394762932588687,L1,66.77042801556419,True
+homology,2,elution_class,L3,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.1,70.64,30.21523098395708,L1,66.88,True
+homology,2,elution_class,L3_lr,lr,"{""C"": 0.1}",0.4,0.0,67.2,18.848649894445067,L1,66.88,True
+homology,2,elution_class,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.9,0.0,66.96,18.53429681888252,L1,66.88,True
+homology,2,elution_class,L3_knn,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,70.56,29.679066961231037,L1,66.88,True
+homology,2,elution_class,L4,lr,"{""C"": 1}",0.6,0.2,67.60000000000001,30.019251180839586,L1,66.88,True
+homology,2,elution_class,L4_lr,lr,"{""C"": 1}",0.5,0.0,66.88,27.07026765178451,L1,66.88,True
+homology,2,elution_class,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.5,0.0,67.12,20.662236579114023,L1,66.88,True
+homology,2,elution_class,L5,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.1,70.64,30.21523098395708,L1,66.88,True
+homology,2,elution_class,L5_lr,lr,"{""C"": 0.1}",0.2,0.0,67.52,18.10722880797403,L1,66.88,True
+homology,2,elution_class,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.8,0.0,67.52,18.980589810478595,L1,66.88,True
+homology,2,elution_class,L5_knn,knn,"{""alpha"": 0.5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,70.56,29.679066961231037,L1,66.88,True
+homology,2,desalting_method,L3,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.8,0.4,48.62385321100918,24.149952549270175,L0,47.87322768974145,True
+homology,2,desalting_method,L3_lr,lr,"{""C"": 0.01}",0.1,0.0,48.04003336113428,20.625024945947157,L0,47.87322768974145,True
+homology,2,desalting_method,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,47.372810675562974,22.996031816358972,L0,47.87322768974145,False
+homology,2,desalting_method,L3_knn,knn,"{""alpha"": 5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.038365304420346,20.149265754499037,L0,47.87322768974145,False
+homology,2,desalting_method,L4,lr,"{""C"": 0.01}",0.0,0.05,47.87322768974145,16.092160383004188,L0,47.87322768974145,True
+homology,2,desalting_method,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,47.289407839866556,17.303443794671864,L0,47.87322768974145,False
+homology,2,desalting_method,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,45.37114261884904,20.685913335319096,L0,47.87322768974145,False
+homology,2,desalting_method,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.5,48.29024186822352,20.105542605542603,L0,47.87322768974145,True
+homology,2,desalting_method,L5_lr,lr,"{""C"": 0.01}",0.1,0.0,47.456213511259385,20.459504075798446,L0,47.87322768974145,False
+homology,2,desalting_method,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,46.705587989991656,22.537192245272514,L0,47.87322768974145,False
+homology,2,desalting_method,L5_knn,knn,"{""alpha"": 5, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,46.038365304420346,20.149265754499037,L0,47.87322768974145,False
+homology,1,lysis_buffer,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.4,0.5,65.16746411483254,24.289973592299173,L0,65.16746411483254,True
+homology,1,lysis_buffer,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,62.48803827751196,19.614088471407804,L0,65.16746411483254,False
+homology,1,lysis_buffer,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.2,0.0,63.44497607655503,27.05792684417353,L0,65.16746411483254,False
+homology,1,lysis_buffer,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,64.49760765550239,17.013732545973266,L0,65.16746411483254,False
+homology,1,lysis_buffer,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.4,0.75,65.16746411483254,16.427432521458513,L0,65.16746411483254,True
+homology,1,lysis_buffer,L4_lr,lr,"{""C"": 0.01}",0.0,0.0,65.26315789473685,16.121147070036937,L0,65.16746411483254,True
+homology,1,lysis_buffer,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,61.4354066985646,23.537173473408632,L0,65.16746411483254,False
+homology,1,lysis_buffer,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.6,0.2,65.26315789473685,30.50510197990589,L0,65.16746411483254,True
+homology,1,lysis_buffer,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,62.58373205741626,19.456169511378125,L0,65.16746411483254,False
+homology,1,lysis_buffer,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,65.16746411483254,24.48306993828865,L0,65.16746411483254,True
+homology,1,lysis_buffer,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.0,64.49760765550239,17.013732545973266,L0,65.16746411483254,False
+homology,1,reducing_agent,L3,lr,"{""C"": 0.1}",0.9,0.75,68.59861591695503,22.017022260926357,L0,68.59861591695503,True
+homology,1,reducing_agent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,67.90657439446368,24.010190950827248,L0,68.59861591695503,False
+homology,1,reducing_agent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.26297577854672,25.979330467119123,L0,68.59861591695503,False
+homology,1,reducing_agent,L3_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,68.16608996539793,26.33303616178551,L0,68.59861591695503,False
+homology,1,reducing_agent,L4,lr,"{""C"": 1}",0.2,0.15,68.68512110726644,25.641931029066228,L0,68.59861591695503,True
+homology,1,reducing_agent,L4_lr,lr,"{""C"": 0.1}",0.0,0.0,68.9446366782007,21.862281773596465,L0,68.59861591695503,True
+homology,1,reducing_agent,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,65.91695501730104,24.833481702532463,L0,68.59861591695503,False
+homology,1,reducing_agent,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.9,0.75,68.59861591695503,23.003398081363517,L0,68.59861591695503,True
+homology,1,reducing_agent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,67.56055363321799,24.124241995899936,L0,68.59861591695503,False
+homology,1,reducing_agent,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,66.78200692041523,27.07558954581414,L0,68.59861591695503,False
+homology,1,reducing_agent,L5_knn,knn,"{""alpha"": 5, ""k"": 50, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,68.16608996539793,26.33303616178551,L0,68.59861591695503,False
+homology,1,nacl_bin,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.9,0.2,54.23875432525952,40.26638484939016,L1,53.46020761245674,True
+homology,1,nacl_bin,L3_lr,lr,"{""C"": 0.1}",0.0,0.0,53.20069204152249,36.093960172047126,L1,53.46020761245674,False
+homology,1,nacl_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.8,0.0,53.89273356401384,38.89965132273375,L1,53.46020761245674,True
+homology,1,nacl_bin,L3_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,50.086505190311414,34.05675736661785,L1,53.46020761245674,False
+homology,1,nacl_bin,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",1.0,0.75,54.15224913494809,38.106842283965065,L1,53.46020761245674,True
+homology,1,nacl_bin,L4_lr,lr,"{""C"": 1}",0.4,0.0,54.23875432525952,36.24752953184508,L1,53.46020761245674,True
+homology,1,nacl_bin,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.1,0.0,52.50865051903114,35.43770236807753,L1,53.46020761245674,False
+homology,1,nacl_bin,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",1.0,0.15,54.58477508650519,41.53025323032439,L1,53.46020761245674,True
+homology,1,nacl_bin,L5_lr,lr,"{""C"": 0.1}",0.0,0.0,53.806228373702425,37.752250879250155,L1,53.46020761245674,True
+homology,1,nacl_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",0.9,0.0,53.806228373702425,40.80792917694568,L1,53.46020761245674,True
+homology,1,nacl_bin,L5_knn,knn,"{""alpha"": 5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""similarity""}",0.0,0.0,50.086505190311414,34.05675736661785,L1,53.46020761245674,False
+homology,1,ph_bin,L3,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.3,58.10276679841897,40.76261839945727,L1,57.509881422924906,True
+homology,1,ph_bin,L3_lr,lr,"{""C"": 0.1}",0.0,0.0,56.62055335968379,37.568802681019605,L1,57.509881422924906,False
+homology,1,ph_bin,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.8,0.0,57.608695652173914,37.862476686006104,L1,57.509881422924906,True
+homology,1,ph_bin,L3_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,58.201581027667984,38.84736064968624,L1,57.509881422924906,True
+homology,1,ph_bin,L4,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.1,0.75,58.69565217391305,38.641974169079404,L1,57.509881422924906,True
+homology,1,ph_bin,L4_lr,lr,"{""C"": 0.01}",0.3,0.0,57.41106719367589,37.74374517437945,L1,57.509881422924906,False
+homology,1,ph_bin,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,54.051383399209485,36.01431378316056,L1,57.509881422924906,False
+homology,1,ph_bin,L5,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""mmseqs"", ""weights"": ""uniform""}",0.0,0.05,59.48616600790514,39.68312019610036,L1,57.509881422924906,True
+homology,1,ph_bin,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,56.32411067193676,37.28735688264377,L1,57.509881422924906,False
+homology,1,ph_bin,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.0,0.0,56.81818181818182,37.12564018652229,L1,57.509881422924906,False
+homology,1,ph_bin,L5_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,58.201581027667984,38.84736064968624,L1,57.509881422924906,True
+homology,1,lysis_detergent,L3,knn,"{""alpha"": 2, ""k"": 5, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.4,86.85121107266436,10.41537827252113,L0,86.85121107266436,True
+homology,1,lysis_detergent,L3_lr,lr,"{""C"": 0.01}",0.0,0.0,86.85121107266436,9.296296296296296,L0,86.85121107266436,True
+homology,1,lysis_detergent,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.1,0.0,86.93771626297578,9.79995363931386,L0,86.85121107266436,True
+homology,1,lysis_detergent,L3_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,86.50519031141869,10.760886409421975,L0,86.85121107266436,False
+homology,1,lysis_detergent,L4,lr,"{""C"": 0.1}",0.0,0.0,86.85121107266436,9.548808671883249,L0,86.85121107266436,True
+homology,1,lysis_detergent,L4_lr,lr,"{""C"": 0.1}",0.0,0.0,86.85121107266436,9.548808671883249,L0,86.85121107266436,True
+homology,1,lysis_detergent,L4_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.0,0.0,86.07266435986159,10.940169458583505,L0,86.85121107266436,False
+homology,1,lysis_detergent,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.4,0.05,86.85121107266436,11.345310837513301,L0,86.85121107266436,True
+homology,1,lysis_detergent,L5_lr,lr,"{""C"": 0.01}",0.0,0.0,86.85121107266436,9.296296296296296,L0,86.85121107266436,True
+homology,1,lysis_detergent,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.2,0.0,86.85121107266436,11.12768297477394,L0,86.85121107266436,True
+homology,1,lysis_detergent,L5_knn,knn,"{""alpha"": 0.5, ""k"": 25, ""nb"": ""prott5"", ""weights"": ""similarity""}",0.0,0.0,86.50519031141869,10.760886409421975,L0,86.85121107266436,False
+homology,0,iex_type,L3,lr,"{""C"": 0.01}",0.8,0.1,90.57471264367815,75.77589134125637,L0,88.04597701149424,True
+homology,0,iex_type,L3_lr,lr,"{""C"": 0.01}",0.8,0.0,88.50574712643679,75.48909123692751,L0,88.04597701149424,True
+homology,0,iex_type,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.9,0.0,88.27586206896552,69.86757215619694,L0,88.04597701149424,True
+homology,0,iex_type,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,88.96551724137932,54.19445419445419,L0,88.04597701149424,True
+homology,0,iex_type,L4,lr,"{""C"": 0.01}",1.0,0.3,91.72413793103448,83.72141372141373,L0,88.04597701149424,True
+homology,0,iex_type,L4_lr,lr,"{""C"": 0.01}",0.7,0.0,91.49425287356323,83.3744796454875,L0,88.04597701149424,True
+homology,0,iex_type,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.0,90.57471264367815,81.3419954178828,L0,88.04597701149424,True
+homology,0,iex_type,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.0,91.72413793103448,83.07100233503417,L0,88.04597701149424,True
+homology,0,iex_type,L5_lr,lr,"{""C"": 0.01}",0.6,0.0,91.95402298850574,82.20151740101238,L0,88.04597701149424,True
+homology,0,iex_type,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.0,91.72413793103448,83.07100233503417,L0,88.04597701149424,True
+homology,0,iex_type,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,88.96551724137932,54.19445419445419,L0,88.04597701149424,True
+homology,0,iex_type,rule_pI,rule,"{""cutoff"": 7.8}",,,91.95402298850574,84.07243511282678,train,88.04597701149424,True
+homology,1,iex_type,L3,lr,"{""C"": 10}",0.0,0.1,87.82608695652175,74.25132941505737,L0,87.17391304347825,True
+homology,1,iex_type,L3_lr,lr,"{""C"": 10}",0.0,0.0,87.39130434782608,73.68213383838385,L0,87.17391304347825,True
+homology,1,iex_type,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.6,0.0,87.17391304347825,68.2851300029214,L0,87.17391304347825,True
+homology,1,iex_type,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.39130434782608,52.66482151728054,L0,87.17391304347825,True
+homology,1,iex_type,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.7,0.0,91.95652173913044,85.49650194715,L0,87.17391304347825,True
+homology,1,iex_type,L4_lr,lr,"{""C"": 0.1}",0.6,0.0,90.43478260869566,83.51737841623506,L0,87.17391304347825,True
+homology,1,iex_type,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 400}",0.7,0.0,91.95652173913044,85.49650194715,L0,87.17391304347825,True
+homology,1,iex_type,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.9,0.0,91.30434782608695,83.53379152348224,L0,87.17391304347825,True
+homology,1,iex_type,L5_lr,lr,"{""C"": 0.01}",0.8,0.0,88.26086956521739,81.50629857946932,L0,87.17391304347825,True
+homology,1,iex_type,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.9,0.0,91.30434782608695,83.53379152348224,L0,87.17391304347825,True
+homology,1,iex_type,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.39130434782608,52.66482151728054,L0,87.17391304347825,True
+homology,1,iex_type,rule_pI,rule,"{""cutoff"": 7.8}",,,91.30434782608695,84.56168613236676,train,87.17391304347825,True
+homology,2,iex_type,L3,lr,"{""C"": 0.01}",1.0,0.3,87.52886836027713,72.31195528609322,L0,87.52886836027713,True
+homology,2,iex_type,L3_lr,lr,"{""C"": 0.1}",0.2,0.0,88.45265588914549,71.23458758503402,L0,87.52886836027713,True
+homology,2,iex_type,L3_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 400}",0.9,0.0,88.2217090069284,68.68769939737682,L0,87.52886836027713,True
+homology,2,iex_type,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.99076212471132,51.95459201092524,L0,87.52886836027713,True
+homology,2,iex_type,L4,lr,"{""C"": 0.1}",1.0,0.4,87.99076212471132,78.8112625159979,L0,87.52886836027713,True
+homology,2,iex_type,L4_lr,lr,"{""C"": 1}",0.5,0.0,87.99076212471132,78.8112625159979,L0,87.52886836027713,True
+homology,2,iex_type,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 400}",0.3,0.0,88.45265588914549,76.14798166754804,L0,87.52886836027713,True
+homology,2,iex_type,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.0,89.60739030023095,78.67905327774677,L0,87.52886836027713,True
+homology,2,iex_type,L5_lr,lr,"{""C"": 0.01}",0.5,0.0,89.14549653579677,75.71624604737188,L0,87.52886836027713,True
+homology,2,iex_type,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 5, ""max_iter"": 200}",1.0,0.0,89.60739030023095,78.67905327774677,L0,87.52886836027713,True
+homology,2,iex_type,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.99076212471132,51.95459201092524,L0,87.52886836027713,True
+homology,2,iex_type,rule_pI,rule,"{""cutoff"": 7.8}",,,89.37644341801386,80.62602132129794,train,87.52886836027713,True
+homology,3,iex_type,L3,lr,"{""C"": 0.1}",1.0,0.4,88.61607142857143,77.20101781170483,L0,87.94642857142857,True
+homology,3,iex_type,L3_lr,lr,"{""C"": 0.1}",0.4,0.0,89.50892857142857,76.55625452318655,L0,87.94642857142857,True
+homology,3,iex_type,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 400}",1.0,0.0,89.95535714285714,75.72692793931732,L0,87.94642857142857,True
+homology,3,iex_type,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,88.61607142857143,53.733066034870305,L0,87.94642857142857,True
+homology,3,iex_type,L4,lr,"{""C"": 0.01}",0.9,0.15,89.50892857142857,80.44558363283463,L0,87.94642857142857,True
+homology,3,iex_type,L4_lr,lr,"{""C"": 0.1}",0.4,0.0,89.95535714285714,79.8832510103278,L0,87.94642857142857,True
+homology,3,iex_type,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.0,0.0,89.0625,76.59077579312184,L0,87.94642857142857,True
+homology,3,iex_type,L5,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.9,0.0,91.74107142857143,83.45956194182507,L0,87.94642857142857,True
+homology,3,iex_type,L5_lr,lr,"{""C"": 0.01}",0.7,0.0,90.40178571428571,82.10978928110401,L0,87.94642857142857,True
+homology,3,iex_type,L5_hgb,hgb,"{""l2_regularization"": 0.001, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.9,0.0,91.74107142857143,83.45956194182507,L0,87.94642857142857,True
+homology,3,iex_type,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,88.61607142857143,53.733066034870305,L0,87.94642857142857,True
+homology,3,iex_type,rule_pI,rule,"{""cutoff"": 8.4}",,,91.51785714285714,83.72528775190241,train,87.94642857142857,True
+homology,4,iex_type,L3,lr,"{""C"": 0.01}",0.9,0.15,88.61607142857143,74.56104214218115,L0,86.83035714285714,True
+homology,4,iex_type,L3_lr,lr,"{""C"": 0.1}",0.2,0.0,89.50892857142857,73.77669842455944,L0,86.83035714285714,True
+homology,4,iex_type,L3_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",1.0,0.0,86.83035714285714,68.17530552043827,L0,86.83035714285714,True
+homology,4,iex_type,L3_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.72321428571429,54.38304174766269,L0,86.83035714285714,True
+homology,4,iex_type,L4,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.0,89.73214285714286,82.99389338174616,L0,86.83035714285714,True
+homology,4,iex_type,L4_lr,lr,"{""C"": 0.1}",0.4,0.0,89.95535714285714,81.48675329445796,L0,86.83035714285714,True
+homology,4,iex_type,L4_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""max_iter"": 200}",0.7,0.0,89.73214285714286,82.99389338174616,L0,86.83035714285714,True
+homology,4,iex_type,L5,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.05, ""max_depth"": 3, ""max_iter"": 200}",0.6,0.15,91.51785714285714,84.45296803652968,L0,86.83035714285714,True
+homology,4,iex_type,L5_lr,lr,"{""C"": 0.01}",0.7,0.0,89.50892857142857,81.47766957837419,L0,86.83035714285714,True
+homology,4,iex_type,L5_hgb,hgb,"{""l2_regularization"": 1.0, ""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.7,0.0,91.29464285714286,84.13122258249095,L0,86.83035714285714,True
+homology,4,iex_type,L5_knn,knn,"{""alpha"": 0.5, ""k"": 10, ""nb"": ""prott5"", ""weights"": ""uniform""}",0.0,0.0,87.72321428571429,54.38304174766269,L0,86.83035714285714,True
+homology,4,iex_type,rule_pI,rule,"{""cutoff"": 7.8}",,,90.84821428571429,83.84222239815621,train,86.83035714285714,True
